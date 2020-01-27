@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="UTF-8">
+	<meta name="description" content="La forme de yoga pratiquée à l'école d'aikido et de yoga (Etude japonaise) est appelée seitai et a été inventée par NOGUCHI Haruchika. Par des mouvements simples de relaxation et de respiration, cette pratique vise un mouvement spontané.">
+	<meta name="keywords" content="ecole,club,etude,cours,entrainement,ascese,japonaise,japonais,japon,aikido,ki,chi,energie,esprit,spirituel,spirituelle,âme,technique,corporelle,seitai,yoga,katsugen,undo,harmonie,bo,noguchi,haruchika,dojo,nord,lille,roubaix,lens,villeneuve d'ascq,universite,fac,faculte,lille3,recherche,geste,respiration,spontané,corps,structure,insconscient,jung,pauli,psychologie,philosophie,physique,physicien,psychologue,sensei,morihei,ueshiba,goi,masahisa,voie,traversi,bruno,blaize,fondateur,ffab,takemusu,aiki,paix,art,martial,martiaux,traditionnel,kagura,mai,danse,hikitsuchi,michio,bu,budo,edition,cenacle,psychique,psyche,alexandre,mercier,clemence,janvre,stephanie,ribery,joffrey,chassat,marielle,sirgue,seiichi,kurihara,jean,françois,bossaert,robin,delanssays,takahashi,hideo" lang="fr">
+	<meta name="author" content="Joffrey CHASSAT">
+	
+	<link href="style.css" rel="stylesheet" type="text/css" title="Style par défaut">
+	<script src="script.js"></script> 
+	
+	<title>Etude japonaise - Seitai (Yoga)</title>
+</head>
+
+<body>
+			
+<?php include('menu.php') ?>
+
+    <div id="corps">
+		<h1>Yoga (seitai)</h1>
+			
+			<h5>Pratiquez le Yoga Seitai pour apprendre à lâcher-prise</h5>
+			
+			<p><span class="lettrine">D</span>ans le Yoga Seitai nous travaillons sur un relâchement tant physique que psychique. Par des exercices simples accessibles à tous, exercices de contrôle du souffle et de visualisations, le Yoga Seitai vise à induire un état de non-penser et de non-faire.  Ce qui permet de nous libérer de l’emprise du mental, des soucis quotidiens, des tracas journaliers que le travail et le rythme de la vie moderne nous imposent. Il s’agit ainsi de retrouver un état d’être naturel, et finalement de retrouver l’unité avec son corps, et avec soi-même. 
+				<br><br>
+				Les exercices respiratoires simples du Yoga Seitai permettent au corps de s’exprimer librement, en libérant les tensions accumulées au quotidien. Ce «&nbsp;lâcher-prise&nbsp;» se traduit par des mouvements spontané que le corps a «&nbsp;besoin&nbsp;» de faire pour libérer ses tensions, libérez l’énergie vitale (ki).  
+				<br><br>
+				<span class="gras souligne">Bienfaits</span><br><br>
+				<span class="gras">Les bienfaits immédiats</span> du Yoga Seitai : relaxation physique et psychique ; amélioration de la concentration ; libération des affects ; une nouvelle relation avec autrui et son entourage.
+				<br><span class="gras">Avec plus de pratique :</span> travail sur l’inconscient et le mouvement spontané, et expériences d’états modifiés de conscience. 
+			<!--<br><br>
+				<span class="souligne">Pour aller plus loin :</span> <a href="http://livres-aikido.blogspot.fr/search/label/Yoga%20et%20Seita" target="_blank">http://livres-aikido.blogspot.fr/</a>-->
+			<br><br>	
+				<span class="gras souligne">Déroulement et contenus des cours :</span><br><br>
+				Les cours se déroulent en petit groupe, généralement de 6 à 12 personnes.<br><br>
+
+				Tout d’abord, les exercices de base se font seul (travail sur la respiration, visualisations) ; 
+			</p>
+			
+			<div class="centre"><img src="images/image_seitai.png" title="Pratiquante de seitaï" alt="Pratiquante de seitaï"></div>
+			
+			<p>Ensuite, d’autres exercices se font par deux, afin de se sensibiliser mutuellement et, en travaillant sur la sensation, de cheminer vers le « non-mental », le lâcher-prise ; 
+			</p>
+			
+			<!--<div class="centre"><img src="images/photo_tsuda.png" title="Pratiquante de seitaï" alt="Pratiquante de seitaï"></div>-->
+			<div class="centre"><img src="images/photo_seitai2.png" title="Pratiquante de seitaï" alt="Pratiquante de seitaï"></div>
+			
+			<p>Enfin, un travail sur le mouvement spontané afin de laisser le corps bouger selon ses besoins du moment et de libérer les tensions physiques et psychiques profondes. 
+			</p>
+			
+			<div class="centre"><img src="images/photo_seitai1.png" title="Pratiquante de seitaï" alt="Pratiquante de seitaï"></div>
+			
+			<p><span class="gras">Remarque :</span> La saison de yoga est ouverte de début mai à fin août. Les exercices sont accessibles à tous : associant postures simples, respiration et visualisation, respectent le corps et ne demandent aucune prédisposition particulière.
+			</p>
+			
+			<p class="pageup"><a href="#en_tete">haut de page</a></p>
+
+	</div>
+
+<?php include('bas.php') ?>

@@ -1,0 +1,53 @@
+-- phpMyAdmin SQL Dump
+-- version 3.1.0-rc1
+-- http://www.phpmyadmin.net
+--
+-- Serveur: mysql10
+-- Généré le : Jeu 03 Octobre 2013 à 23:49
+-- Version du serveur: 5.1.66
+-- Version de PHP: 5.2.6-1+lenny16
+
+SET SQL_MODE="NO_AUTO_VALUE_ON_ZERO";
+
+--
+-- Base de données: `user3934a1`
+--
+
+-- --------------------------------------------------------
+
+--
+-- Structure de la table `news`
+--
+
+CREATE TABLE IF NOT EXISTS `news` (
+  `num_news` smallint(1) NOT NULL AUTO_INCREMENT,
+  `contenu_news` varchar(1200) NOT NULL,
+  `date_news` datetime NOT NULL DEFAULT '0000-00-00 00:00:00',
+  `photo_news` varchar(50) NOT NULL,
+  `titre_photo_news` varchar(50) NOT NULL,
+  PRIMARY KEY (`num_news`)
+) ENGINE=InnoDB  DEFAULT CHARSET=utf8 AUTO_INCREMENT=21 ;
+
+--
+-- Contenu de la table `news`
+--
+
+INSERT INTO `news` (`num_news`, `contenu_news`, `date_news`, `photo_news`, `titre_photo_news`) VALUES
+(2, 'La rentrée du dojo de Lens aura lieu le <span class="italique">mercredi 18 septembre de 18h à 19h (cours enfants) et de 19h à 20h (cours adultes)</span>. Vous pouvez vous reporter au calendrier des cours sur la page de <a href="lens.php">Lens</a> pour plus de détails.', '2013-08-22 00:00:00', '', ''),
+(4, 'Le calendrier des cours de Lens est disponible <a href="documents/calendrier_lens.pdf" target="_blank">ici</a>.', '2013-08-25 00:00:00', '', ''),
+(5, '<span class="gras">Le dossier d''inscription pour l''année 2013-2014</span> est téléchargeable <a href="documents/dossier_inscription_2013-2014.pdf" target="_blank">ici</a>.<br><br>Chaque membre recevra lors de son inscription un exemplaire des <a href="bibliographie.php#carnets">Carnets de Takemusu Aiki Volume 1</a>, livre regroupant des articles d''étude fondamentale sur la pensée du fondateur de l''aikidô, présentant un texte intitulé "Ma Méthode de Sabre de Shôchikubai".<br>Cet ouvrage est en vente en librairies.', '2013-08-26 00:00:00', 'mini-carnet-01.png', 'Carnets de Takemusu Aiki Vol.1'),
+(6, 'Vous pouvez désormais suivre l''actualité du club sur <a href="https://www.facebook.com/aikido.vieuxlille" target="_blank">facebook</a>', '2011-09-01 00:00:00', '', ''),
+(7, 'C''est les vacances ! Reprise des cours le vendredi 4 novembre à Lille et le samedi 5 novembre à Lens', '2011-10-22 00:00:00', '', ''),
+(8, 'Venez visiter le <a href="http://takemusulille.blogspot.fr/" target="_blank">Blog de Bruno Traversi</a>', '2011-11-08 00:00:00', '', ''),
+(9, 'Conférence le vendredi 16 décembre à la Halle, à Lille, de 21h à 22h - <span class="italique">La place de la mythologie dans la pensée de Ueshiba</span><br><br>Entrée à 5 euros (gratuite pour les adhérents du club)', '2011-12-14 00:00:00', '', ''),
+(10, 'La rentrée aura lieu le mercredi 4 janvier. Bonnes fêtes de fin d''année à tous ! ', '2011-12-28 00:00:00', '', ''),
+(11, 'Séminaire d’aikido de Brest : <span class="italique">La nature et l''action selon Me Ueshiba Morihei</span> - <span class="souligne">du 13 au 16 juillet 2012</span>', '2012-06-10 00:00:00', '', ''),
+(12, 'Nouveau compte Twitter sur Takemusu Aiki : <a href="https://twitter.com/#!/AikiTakemusu" target="_blank">https://twitter.com/#!/AikiTakemusu</a>', '2012-06-17 00:00:00', '', ''),
+(13, 'Dates de rentrée : les 17 et 19 septembre à Lille - les 15 et 19 septembre à Lens', '2012-09-05 00:00:00', '', ''),
+(14, 'Le dossier d''inscription est téléchargeable <a href="http://www.etude-japonaise.com/documents/dossier_inscription_2012-2013.pdf" target="_blank">ici</a>', '2012-09-23 00:00:00', '', ''),
+(15, 'Journée d''étude le 29 octobre de 14h à 18h à Lille3 - <span class="italique">D''une révolution esthétique</span> - Réflexion sur les modalités de l''agir et ses traces entre l''Orient et l''Occident autour de l''oeuvre de UESHIBA Morihei. (télécharger le <a href="documents/JE_ueshiba_2012_depliant.pdf" target="_blank">programme</a> au format pdf)', '2012-10-17 00:00:00', '', ''),
+(16, 'Stage de yoga (seitai) en 3 séances les lundi 4, mercredi 6 et vendredi 8 mars 2013 de 21h à 22h30 à Lille / <span class="souligne">inscription</span> : 40 euros', '2013-02-18 00:00:00', '', ''),
+(17, 'Regroupement à Lens le samedi 9 mars : stage d''aikido de 12h30 à 14h, puis visite du Louvres-Lens. Départ de Lille à 11h30 devant le dojo de la Halle aux Sucres', '2013-03-01 00:00:00', '', ''),
+(18, 'SÉMINAIRE D''AIKIDO à Brest : "Geste, temps et insconscient"<br>(En vue de la préparation du séminaire qui se déroulera au Louvres-Lens en septembre 2013).<br><br>Voir le <a href="documents/brest_2013_Annonce_de_stage_AIKIDO_140613.pdf" target="_blank">programme</a> au format pdf<br><br>Du vendredi 12 au lundi 15 juillet 2013<br><br>Vendredi :<br>18h30 - 19h30 : exposé introductif<br>19h30 - 21h00 : pratique<br><br>Samedi et dimanche :<br>10h00 – 11h00 : exposé – étude de textes<br>11h00 – 12h30 : entraînement aikido<br>18h00 – 19h00 : exposé – étude de textes<br>19h00 – 20h30 : entraînement aïkido<br><br>Lundi :<br>9h30 – 10h30 : exposé – étude de textes<br>10h30 – 12h00 : entraînement aikido.<br><br><span class="souligne">Tarif</span> :<br><br>Séminaire complet (cours et conférences) : 80 euros<br>(40 euros pour les pratiquants du Club)<br><br>Possibilité de dormir au dojo : 7 €/nuit.<br>Dojo Brestois, 51, rue du Château, BREST<br><br>Renseignements et inscription :<br>traversi.bruno@free.fr<br>ou au 06 62 34 40 64', '2013-06-14 00:00:00', '', ''),
+(19, '<span class="gras">La rentrée de Lille est repoussée</span> pour cause de modifications de dernières minutes. Pour plus d''informations, n''hésitez pas à nous contacter par e-mail : contact@etude-japonaise.com', '2013-09-28 00:00:00', '', ''),
+(20, 'La rentrée du dojo de Lille aura lieu le <span class="italique">lundi 30 septembre de 21h à 22h</span>.', '2013-08-22 00:00:00', '', '');

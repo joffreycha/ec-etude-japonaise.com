@@ -1,0 +1,64 @@
+
+	<!--INSCRIPTION NEWSLETTER-->
+	<div id="newsletter">
+		<form method="post">
+			<p>
+				<label for="mail">Newsletter « Les mots de Ueshiba »</label>
+				<input id="mail" name="mail" value="Votre adresse e-mail"
+				onfocus="this.oldvalue=this.value;this.value='';"
+				onblur="if (this.value=='') this.value=this.oldvalue;" />
+				<input type="submit" value="S&rsquo;inscrire" />
+			</p>
+		</form>
+		
+		
+		<?php
+			if (isset($_POST['mail'])) // Clic sur le bouton "S'inscrire"
+			{
+				$_POST['mail'] = htmlspecialchars($_POST['mail']); // On rend inoffensives les balises HTML que le visiteur a pu rentrer
+
+				if (preg_match("#^[a-z0-9._-]+@[a-z0-9._-]{2,}\.[a-z]{2,4}$#", $_POST['mail'])) // On vérifie si l'adresse mail est valide
+				{
+					mysql_connect("mysql.oxyd.fr", "user_3934", "ikumusubi");
+					mysql_select_db("user_3934a");
+				
+					//Vérification d'un éventuel doublon (adresse e-mail) dans la bd
+					$query = sprintf("SELECT mail FROM newsletter WHERE mail = '" . $_POST['mail'] . "'"); // Formulation de la requête
+					$result = mysql_query($query); // Exécution de la requête
+										
+					// Vérification du résultat
+					if (!$result)	
+					{
+						$message  = 'Requ&ecirc;te invalide&nbsp;:&nbsp;' . mysql_error() . "\n";
+						$message .= 'Requ&ecirc;te compl&egrave;te&nbsp;:&nbsp;' . $query;
+						die($message);
+					}
+					
+					if (mysql_num_rows($result) == null) // si l'adresse mail ne figure pas déjà dans la BD
+					{
+						// On l'ajoute à la table
+						mysql_query("INSERT INTO newsletter (mail) VALUES ('" . $_POST['mail'] . "')"); // Formulation et exécution de la requête
+						echo '<p class="valide">L&rsquo;adresse &laquo;&nbsp;' . $_POST['mail'] . '&nbsp;&raquo; est maintenant inscrite &agrave; la newsletter « Les mots de Ueshiba ».</p>';
+						?>
+						<p>Vous pouvez vous <a href='desinscrire.php'>d&eacute;sinscrire</a> &agrave; tout moment.</p>
+						<?php
+					}
+					else
+					{
+						echo '<p class="erreur">L&rsquo;adresse &laquo;&nbsp;' . $_POST['mail'] . '&nbsp;&raquo; est d&eacute;j&agrave; inscrite &agrave; la newsletter.</p>';
+						?>
+						<p><a href='desinscrire.php'>Se d&eacute;sinscrire</a></p>
+						<?php
+					}
+					mysql_free_result($result);	// Libération des ressources associées au jeu de résultats
+					mysql_close();
+				}
+				else
+				{
+					echo '<p class="erreur">Veuillez saisir une adresse e-mail valide.</p>';
+				}
+			}
+		?>
+		
+		
+	</div>	

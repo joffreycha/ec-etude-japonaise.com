@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="UTF-8">
+	<meta name="description" content="Bruno Traversi est également enseignant d'aikidô à l'université Lille3. A l'instar des cours qu'il donne à l'Ecole d'Aikido, son enseignement lie à la fois une approche physique et spirituelle des cultures du Japon. Enseignement de l'aikido et du seitai (forme de yoga), étude des textes du fondateur Morihei Ueshiba">
+	<meta name="keywords" content="ecole,club,etude,cours,entrainement,ascese,japonaise,japonais,japon,aikido,ki,chi,energie,esprit,spirituel,spirituelle,âme,technique,corporelle,seitai,yoga,katsugen,undo,harmonie,bo,noguchi,haruchika,dojo,nord,lille,roubaix,lens,villeneuve d'ascq,universite,fac,faculte,lille3,recherche,geste,respiration,spontané,corps,structure,insconscient,jung,pauli,psychologie,philosophie,physique,physicien,psychologue,sensei,morihei,ueshiba,goi,masahisa,voie,traversi,bruno,blaize,fondateur,ffab,takemusu,aiki,paix,art,martial,martiaux,traditionnel,kagura,mai,danse,hikitsuchi,michio,bu,budo,edition,cenacle,psychique,psyche,alexandre,mercier,clemence,janvre,stephanie,ribery,joffrey,chassat,marielle,sirgue,seiichi,kurihara,jean,françois,bossaert,robin,delanssays,takahashi,hideo" lang="fr">
+	<meta name="author" content="Joffrey CHASSAT">
+	<link rel="shortcut icon" href="favicon.ico">
+		
+	<link href="style.css" rel="stylesheet" type="text/css" title="Style par défaut">
+	<script src="script.js"></script> 
+	
+	<title>Etude japonaise - Universite Lille 3</title>
+</head>
+
+<body>
+	
+<?php include('menu.php') ?>
+
+	<div id="corps">	
+
+			<h1>Université Lille 3</h1>
+			
+			<div class="flottantL"><img src="images/entree_lille3.png" title="Université Charles-de-Gaulle - Lille 3" alt="Photo Université Charles-de-Gaulle - Lille 3"></div>
+			
+				<p><strong>Université Charles-de-Gaulle - Lille III</strong><br>
+					Domaine universitaire du "Pont de Bois"<br>
+					rue du Barreau - BP 60149<br>
+					59653 Villeneuve d'Ascq<br>
+					<i>salle de sport ESUM 2 (Dojo)</i>
+				</p>
+				
+				<h2>Horaires</h2>
+				
+				<p><span class="gras">Aikido</span></p>
+				<ul>
+				<li>vendredi : 10h30 - 12h00</li>
+				</ul>
+				
+				<p><span class="gras">Yoga Seïtaï</span></p>
+				<ul>
+				<li>vendredi : 12h00 - 13h30</li>
+				</ul>
+					
+				<p>Inscription gratuite, il faut être étudiant à Lille3. Vous pouvez obtenir un kimono en prêt contre
+				une caution.<br>
+				
+					Renseignements au service des sports de l'université (bâtiment A).<br>
+					Tél. : 03 20 41 62 69<br>
+					site internet : <a href="http://www.univ-lille3.fr/" target="_blank">http://www.univ-lille3.fr/</a><br>
+					e-mail : 
+					
+			<script type="text/javascript">
+			
+			var name = "sports";
+			var domain = "univ-lille3.fr";
+			document.write('<a href=\"mailto:' + name + '@' + domain + '\">' + name + '@' + domain + '</a>');
+			
+			</script>
+			
+				</p>
+					<br>
+					
+	</div>
+
+<?php include('bas.php') ?>

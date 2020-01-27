@@ -1,99 +1,109 @@
-<?php include('haut.php') ?>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="UTF-8">
+	<meta name="description" content="Liens en relation avec l'Ecole d'Aikido.">
+	<meta name="keywords" content="ecole,club,etude,cours,entrainement,ascese,japonaise,japonais,japon,aikido,ki,chi,energie,esprit,spirituel,spirituelle,âme,technique,corporelle,seitai,yoga,katsugen,undo,harmonie,bo,noguchi,haruchika,dojo,nord,lille,roubaix,lens,villeneuve d'ascq,universite,fac,faculte,lille3,recherche,geste,respiration,spontané,corps,structure,insconscient,jung,pauli,psychologie,philosophie,physique,physicien,psychologue,sensei,morihei,ueshiba,goi,masahisa,voie,traversi,bruno,blaize,fondateur,ffab,takemusu,aiki,paix,art,martial,martiaux,traditionnel,kagura,mai,danse,hikitsuchi,michio,bu,budo,edition,cenacle,psychique,psyche,alexandre,mercier,clemence,janvre,stephanie,ribery,joffrey,chassat,marielle,sirgue,seiichi,kurihara,jean,françois,bossaert,robin,delanssays,takahashi,hideo" lang="fr">
+	<meta name="author" content="Joffrey CHASSAT">
+	<link rel="shortcut icon" href="favicon.ico">
+		
+	<link href="style.css" rel="stylesheet" type="text/css" title="Style par défaut">
+	<script src="script.js"></script> 
 	
+	<title>Etude japonaise - Liens</title>
+</head>
+
+<body>
+	
+<?php include('menu.php') ?>
+
 	<div id="corps">
-		<h1>Liens</h1><br />
+		<h1>Liens</h1>
 	
-			<h2>Aikidoka Magazine&nbsp;:</h2>
-				<h3><a href="http://www.aikidoka.fr/" target="_blank">www.aikidoka.fr</a></h3>
-
-			<h2>Zanshin, la boutique d&rsquo;Aikidoka Magazine&nbsp;:</h2>
-				<h3><a href="http://www.zanshin.fr/" target="_blank">www.zanshin.fr</a></h3>
-	  
-			<h2>Les Editions du C&eacute;nacle&nbsp;:</h2>
-				<h3><a href="http://www.editionsducenacle.com" target="_blank">www.editionsducenacle.com</a></h3>
-    
-			<h2>Association Japon et Culture&nbsp;:</h2>
-				<h3><a href="http://www.japon-culture.com/" target="_blank">www.japon-culture.com/</a></h3>
+			<h4>Livres AIKIDO - Takemusu Aiki</h4>
+				<div class="flottantL"><a href="http://livres-aikido.blogspot.fr/" target="_blank"><img src="images/partenaires/livres-aikido.png" title="Livres AIKIDO - Takemusu Aiki" alt="aperçu site livres-aikido"></a></div>
+				<p>Blog qui regroupe les livres en rapport avec l'aikido de Ueshiba Morihei (et particulièrement son seul écrit <span class="italique">Takemusu Aiki</span>), et qui en propose une présentation détaillée.<br>
+				On y retrouve aussi bien des livres de Tamura Nobuyoshi, que des études autour de la pensée du fondateur ou sur la pensée japonaise qui permettent de mieux comprendre son art, tant sur le plan pratique que sur le plan théorique.</p>
+				<h3><a href="http://livres-aikido.blogspot.fr/" target="_blank">www.livres-aikido.blogspot.fr</a></h3>
 			
-			<h2>Ishibashi&nbsp;:</h2>
-				<h3><a href="http://www.ishibashi.eu/" target="_blank">www.ishibashi.eu</a></h3>   
-			
-			<h2>Kendo&nbsp;:</h2>
-				<h3><a href="http://www.kenseikai-nancy.com/welcome/index.php?accueil=1" target="_blank">www.kenseikai-nancy.com</a></h3>     
+			<hr>			
+			<h4>La Librairie du cercle</h4>
+				<div class="flottantR"><a href="http://librairie-du-cercle.fr/" target="_blank"><img src="images/partenaires/librairieducercle.png" title="La Librairie du cercle" alt="logo La Librairie Circulaire"></a></div>
+				<p>Les publications de La Librairie Circulaire visent à diffuser auprès d'un public francophone la langue japonaise et la richesse de sa culture dans la multiplicité de ses aspects tant traditionnelle que moderne, sociale, spirituelle ou philosophique.<br>
+				Les ouvrages sont en vente en librairies, sur Amazon, à la FNAC, Le furet du Nord, le groupe Decitre, etc. mais aussi les grandes libraires indépendantes, comme la librairie japonaise Junkudo à Paris, en France et en Europe.</p>
+				<h3><a href="http://librairie-du-cercle.fr/" target="_blank">www.librairie-du-cercle.fr</a></h3>
+				<br>
+			<hr>
+			<h4>Association Japon et Culture</h4>
+				<div class="flottantL"><a href="http://www.japon-culture.com/" target="_blank"><img src="images/partenaires/japon-culture.png" title="Association Japon et Culture" alt="logo Association Japon et Culture"></a></div>
+				<p>L’Association Japon et Culture a pour objet de promouvoir la culture japonaise, elle propose dans le centre de Lille des cours de japonais accessibles à tous. L’association organise également le test de langue « Kanji Kentei » reconnu par le Ministère Japonais de l’Education (Monbushô)</p>
+				<h3><a href="http://www.japon-culture.com/" target="_blank">www.japon-culture.com</a></h3>
 				
-			<h2>Karate&nbsp;:</h2>
-				<h3><a href="http://kccolombes.free.fr" target="_blank">Karat&eacute; Club Colombes</a></h3>
+			<!--<hr>
+			<h4>E-Zanshin, la boutique d'Aikidoka Magazine</h4>
+				<p>Boutique en ligne Zanshin spécialisée en Aïkido, Judo, Kendo et Iaïdo. Que vous pratiquiez les arts martiaux occasionnelement ou de manière intensive, en compétition ou en loisir, vous trouverez dans cette boutique une multitude de produits et accessoires pour le pratiquant principalement en Aïkido, Judo, Kendo et Iaïdo mais également pour les autres disciplines.</p>
+				<h3><a href="http://www.e-zanshin.fr/" target="_blank">www.e-zanshin.fr</a></h3>-->
 			
-			<h2>Japanveo&nbsp;:</h2>
-				<h3><a href="http://voyage.japanveo.com" target="_blank">Agence de voyage sp&eacute;cialiste du  s&eacute;jour & circuit au Japon : Tokyo, Osaka, Kyoto</a></h3>
-				
-			<h2>Divers&nbsp;:</h2>
+			<hr>
+			<h4>Babelio</h4>
+				<div class="flottantR"><a href="http://www.babelio.com/" target="_blank"><img src="http://www.babelio.com/images/logo2.GIF" title="Babelio" alt="logo babelio"></a></div>
+				<p>Babelio est un réseau social dédié aux livres et aux lecteurs. Il permet de créer et d’organiser sa bibliothèque en ligne, d’obtenir des informations sur des oeuvres, de partager et d’échanger ses goûts et impressions littéraires avec d’autres lecteurs.</p>
+				<h3><a href="http://www.babelio.com" target="_blank">http://www.babelio.com</a></h3>
+			
+			<!--
+			<p>Karate :</p>
+				<h3><a href="http://karatecolombes.free.fr/" target="_blank">Karate Club Colombes</a></h3>
+	
+			<p>Japanveo :</p>
+				<h3><a href="http://voyage.japanveo.com" target="_blank">Agence de voyage spécialiste du  séjour & circuit au Japon : Tokyo, Osaka, Kyoto</a></h3>
+-->					
+			<hr>
+			<h4>Everything... But Architecture</h4>
+				<div class="flottantL"><a href="http://www.eba-architectes.com" target="_blank"><img src="images/partenaires/eba.jpg" title="EBA" alt="logo eba"></a></div>
+				<p>Site créé par trois étudiants en architecture à l’école de Lille. Ayant constitué un groupe à l’occasion de leur TPFE (travail personnel de fin d’études) pour le réaliser en commun. EBA est l’acronyme d’Everything... But Architecture : tout... mais l’architecture ou tout... sauf l’architecture. Pour eux, c’était l’occasion d’apprendre à travailler ensemble et de tester des méthodes de travail, en vue d’une possible collaboration professionnelle.</p>
 				<h3><a href="http://www.eba-architectes.com" target="_blank">www.eba-architectes.com</a></h3>
+			
+			<hr>
+			<h4>Annuaires</h4>
+
+				<h3><a href="https://www.gralon.net/annuaire/sports-et-loisirs/sports-de-combat/aikido.htm" target="_blank"><img src="https://www.gralon.net/plogo-gralon-173668.gif" alt="Aïkido"></a></h3>
 				
-			<h2>Annuaires&nbsp;:</h2>
+				<h3><a title="Le meilleur site web de qualité" href="http://www.urban78killer.com/trouver" target="_blank">Annuaire Easy Web</a></h3>
+							
+				<h3><a href="http://www.budoo.net" target="_blank"><img src="http://www.budoo.net/img/liens/budoo.png" width="80" height="15" alt="Annuaire arts martiaux et sports de combats"></a></h3>
 
-				<h3><a href="http://www.scratch-web.com" title="Scratch-web directory">Scratch-web.com</a></h3>
+				<h3><a href="http://www.el-annuaire.com" target="_blank" title="El Annuaire gratuit">El Annuaire gratuit</a></h3>
 
-				<h3><div style="margin:5px;padding:3px;width:170px;height:20px;background-color:#DFDFDF;font-size:12px;font-family:verdana, sans-serif;text-align:center;border:2px solid #5F5F5F;color:#5F5F5F;"><a href="http://www.sinuscom.com/annuaire" target="_blank" alt="SinusComC-Network Help Annuaire Lien en Dur"><font color="#5F5F5F">SinusComC-Network Help Annuaire Lien en Dur</font></a><br><a href="http://www.sinuscom.com/annuaire/Art.martial-0-0-0-759.html" target="_blank" alt="Art martial"><font color="#5F5F5F">Art martial</font></a><br></div></h3>
+				<h3><a href="http://www.wannonce.com" target="_blank">Petites annonces gratuites - passer annonce gratuite</a></h3>
 				
-				<h3><a href="http://www.linkannuaire.info">Annuaire generaliste gratuit</a></h3>
+				<h3><a href="http://www.sites-internationaux.com/francophone/liste_sites/theme_region/martiaux-nordpasdecalais-0.html" target="_blank">Site inscrit dans la thématique Arts martiaux dans le Nord-Pas-de-Calais</a></h3>
+
+				<h3><a href="http://www.directory.conua.com/" target="_blank" title="annuaire gratuit"><img src="http://www.directory.conua.com/images/partenaires/logo/conua_directory.gif" width="80" height="15" alt="Annuaire Gratuit - Guide Web : Directory.Conua.com"></a></h3>
+
+				<h3><a href='http://les-plantes-medicinales.net/' target="_blank"><img src='http://www.aquadesign.be/im1.gif' alt="plante medicinales"></a><a href="http://www.aquadesign.be/cat1827.htm" target="_blank"><img src='http://www.aquadesign.be/im2.gif' alt="Blog Aïkido"></a></h3>
+
+				<h3><a href="http://www.l-internet-facile.com/hit.php?num=138901" target="_blank"><img src="http://www.l-internet-facile.com/im/lo88.jpg" width="88" height="31" alt="L'annuaire régional"></a></h3>
+
+				<h3><a href="http://www.annonces-de-france.net" target="_blank">Annonces de France, Petites annonces gratuites...Référencement gratuit sur nos annuaires...</a></h3>
+
+				<h3><a href="http://www.looking.fr/" target="_blank"><img src="http://www.looking.fr/theme/images/partenaires/looking-annuaire-2.gif" alt="Annuaire Gratuit" width="80" height="30"></a></h3>
+
+				<h3><a href="http://www.eso-pages.com" style="text-decoration:none" target="_blank"><img src="http://www.eso-pages.com/images/partenaires/logos/eso-pages-ob.gif" title="Spiritualité, Bien-Etre, annonces gratuites,actualités,agenda des praticiens et thérapeutes" alt="Spiritualité, Bien-Etre, annonces gratuites,actualités,agenda des praticiens et thérapeutes"></a></h3>
 				
-				<h3><a title="Le meilleur site web de qualit�" href="http://www.urban78killer.com/trouver" target="_blank">Annuaire Easy Web</a></h3>
+				<h3><a href="http://www.koifaire.com/nord-pas-de-calais/roubaix/59100/" target="_blank">Koifaire</a></h3>
 				
-				<h3><a href="http://www.coach-gym.com/annuaire/">Annuaire </a><a href="http://www.coach-gym.com/annuaire/aikido-p1-178.html" >Aikido</a></h3>
+				<h3><a href="http://www.sports-et-loisirs.fr/resultats-clubs-de-Yoga.php" target="_blank">Annuaire des clubs de Yoga</a></h3>
 				
-				<h3><a href="http://www.afimark.com" title="annuaire referencement web" target="_blank">annuaire referencement web</a></h3>
+				<h3><a href="http://www.sports-et-loisirs.fr/resultats-clubs-de-Aikido.php" target="_blank">Annuaire des clubs de Aikido</a></h3>
 				
-				<h3><a href="http://www.budoo.net"><img src="http://www.budoo.net/img/liens/budoo.png" width="80" height="15" border="0" alt="Annuaire arts martiaux et sports de combats"></a></h3>
-
-				<h3><a href="http://www.tootrouver.fr" target="blank">annuaire internet</a></h3>
-
-				<h3><a title="Arts martiaux  sur RefKool" href="http://refkool.free.fr/cat/sports/arts-martiaux/arts-martiaux-65.php" target="_blank">Arts martiaux  sur RefKool</a></h3>
-
-				<h3><a HREF="http://www.el-annuaire-gratuit.com" TARGET="blank" TITLE="el-annuaire-gratuit">el-annuaire-gratuit</a></h3>
-
-				<h3><a href="http://www.annuaire-public.com" target="_blank"><img border="0" src="http://www.annuaire-public.com/logos/logo-annuaire-public-88x31.gif" alt="Annuaire public : annuaire g�n�raliste francophone tout public"></a></h3>
-
-				<h3><div style="width: 107px; height: 30px; overflow: hidden; text-align: center; border: 1px solid #B7B7B7; cursor: pointer; background-color: #FFFFFF"><div style="padding: 1px;"><a href="http://www.hit-annuaire.com" style="text-decoration:none; color: #003399; font-size: 9px; font-family: Arial, Helvetica, sans-serif"><img src="http://www.hit-annuaire.com/images/hitannu2.gif" width="101" height="17" alt="" title="Annuaire de sites Web francophones avec liens en dur" style="border: 0px; margin: 0px; padding: 0px" /><br />Annuaire de sites</a><br /><a href="http://www.wannonce.com">Petites annonces gratuites - passer annonce gratuite</a></div></div></h3>
+				<h3><a href="http://www.citesport.com/fr/aikido.html" target="_blank">Cité sport - rubrique Aikido</a></h3>
 				
-				<h3><a href="http://www.sites-internationaux.com" target="_blank">Sites-Internationaux</a></h3>
+				<h3><a href="http://www.pages24.fr/roubaix/aikido" target="_blank">Pages24</a></h3>
+				
+				<h3><a href="http://limonads.com/sports/" target="_blank">Répertoire web sports et loisirs</a></h3>
+				
+				<p class="pageup"><a href="#en_tete">haut de page</a></p>
 
-				<h3><a href="http://www.directory.conua.com/" target="_blank" title="annuaire gratuit"><img src="http://www.directory.conua.com/images/logo/conua_directory.gif" width="80" height="15" border="0"></a></h3>
-
-				<h3><a href="http://www.directory.conua.com" target="_blank" title="annuaire gratuit">Annuaire Gratuit - Guide Web : Directory.Conua.com</a></h3>
-
-				<h3><a href='http://www.aquadesign.be/news/article-506.php' target="_blank"><img src='http://www.aquadesign.be/im1.gif' alt="Horoscope" border=0></a><a href="http://www.aquadesign.be/cat626.htm"><img src='http://www.aquadesign.be/im2.gif' alt="Arts martiaux" border=0></a></h3>
-
-				<h3><a href="http://www.big-annuaire.com/Martiaux.php" target="_blank">Martiaux sur BIG-annuaire</a></h3>
-
-				<h3><a href="http://www.l-internet-facile.com/hit.php?num=138901" target="_blank"><img src="http://www.l-internet-facile.com/im/lo88.jpg" width="88" height="31" border="0"></a></h3>
-
-				<h3>
-					<a href="http://www.annonces-de-france.net"  target="_blank"></a>
-					<b>Annonces de</b><br />
-					<b>France</b></font><br /><marquee scrolldelay="120" width="88">
-					Petites annonces gratuites...R&eacute;f&eacute;rencement gratuit sur nos annuaires....</marquee>
-				</h3>
-
-				<h3><a href="http://www.looking.fr/" target="_blank"><img src="http://www.looking.fr/theme/images/looking-annuaire-2.gif" alt="Annuaire Gratuit" width="80" height="30" border="0" /></a></h3>
-
-				<h3><a href="http://www.looking.fr/-p1-.html" target="_blank">Annuaire gratuit</a></h3>
-
-				<h3><a href="http://www.eso-pages.com" style="text-decoration:none" target="_blank"><img src="http://www.eso-pages.com/images/logos/eso-pages-ob.gif" border="0" title="Spiritualit&eacute;, Bien-Etre, annonces gratuites,actualit&eacute;s,agenda des praticiens et th&eacute;rapeutes" alt="Spiritualit&eacute;, Bien-Etre, annonces gratuites,actualit&eacute;s,agenda des praticiens et th&eacute;rapeutes" /></a></h3>
-
-				<h3><a href="http://www.acontrario.biz" target="_blank">Annuaire Shopping</a> <a href="http://www.acontrario.biz/spiritualite,5631.html" target="_blank">Spiritualit&eacute;</a></h3>
-
-				<h3><!--code banniere http://jokconcept.net/ -->
-					<a href="http://www.jokconcept.net/" target="_blank"><img src="http://www.jokconcept.net/images/jok-annuaire-referencement.gif" border="0" alt="Jok Concept Annuaire R&eacute;f&eacute;rencement Gratuit Recherche et D&eacute;veloppement liens en dur"></a>
-					<!--fin code banniere http://jokconcept.net/-->
-				</h3>
-
-				<h3><a title="Annuaire nature" href="http://musky.quoi2neuf.fr/">Annuaire nature</a></h3>
-
-				<h3><a href="http://www.net-femme.com/guide" target="_blank"><img src="http://www.net-femme.com/guide/images/annuaire.jpg" style="width:80px; height:15px; border:0;" title="Annuaire" alt="Annuaire"></a></h3>
-
-				<h3><a href="http://www.meditationfrance.com" target="_blank">meditationfrance.com</a>, le portail web de la spiritualit&eacute; aujourd&rsquo;hui !<br />
-					Le journal Meditationfrance est le Premier journal en ligne sur la connaissance de soi, la th&eacute;rapie, le tantra, les m&eacute;decines douces, la spiritualit&eacute; et la m&eacute;ditation ! Il couvre tous les sujets auxquels se trouve confront&eacute;e la soci&eacute;t&eacute; actuelle. Son objectif  est d&rsquo;offrir aux lecteurs une vision moderne du d&eacute;veloppement personnel, de la m&eacute;ditation et de la spiritualit&eacute; qui tient compte du rythme acc&eacute;l&eacute;r&eacute; de la vie contemporaine.</h3>
-	</div>
+				</div>
 
 <?php include('bas.php') ?>

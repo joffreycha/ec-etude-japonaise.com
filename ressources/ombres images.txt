@@ -1,0 +1,17 @@
+D'abord redimensionner l'image en 200x300
+
+Agrandir zone de travail de 10 px droite et bas
+
+option de fusion (ombre portée) :
+
+opacité 40%
+angle 145°
+distance 10px
+grossi 0px
+taille 5px
+
+
+------
+
+miniature à partir d'image avec ombre
+largeur 110

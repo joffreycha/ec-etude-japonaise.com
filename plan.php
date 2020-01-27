@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="UTF-8">
+	<meta name="description" content="Plan du site Etude japonaise, site de l'Ecole d'Aikido traditionnel du Nord, qui propose une approche à la fois physique et spirituelle des cultures du Japon. Enseignement de l'aikidô et du seitai (forme de yoga), étude des textes du fondateur Morihei Ueshiba">
+	<meta name="keywords" content="ecole,club,etude,cours,entrainement,ascese,japonaise,japonais,japon,aikido,ki,chi,energie,esprit,spirituel,spirituelle,âme,technique,corporelle,seitai,yoga,katsugen,undo,harmonie,bo,noguchi,haruchika,dojo,nord,lille,roubaix,lens,villeneuve d'ascq,universite,fac,faculte,lille3,recherche,geste,respiration,spontané,corps,structure,insconscient,jung,pauli,psychologie,philosophie,physique,physicien,psychologue,sensei,morihei,ueshiba,goi,masahisa,voie,traversi,bruno,blaize,fondateur,ffab,takemusu,aiki,paix,art,martial,martiaux,traditionnel,kagura,mai,danse,hikitsuchi,michio,bu,budo,edition,cenacle,psychique,psyche,alexandre,mercier,clemence,janvre,stephanie,ribery,joffrey,chassat,marielle,sirgue,seiichi,kurihara,jean,françois,bossaert,robin,delanssays,takahashi,hideo" lang="fr">
+	<meta name="author" content="Joffrey CHASSAT">
+	<link rel="shortcut icon" href="favicon.ico">
+		
+	<link href="style.css" rel="stylesheet" type="text/css" title="Style par défaut">
+	<script src="script.js"></script> 
+	
+	<title>Etude japonaise - Lens</title>
+</head>
+
+<body>
+
+<?php include('menu.php') ?>
+
+	<div id="corps">
+	
+	<h1>Plan du site</h1>
+		
+		<dl id="plan_site">
+			<dt><a href="accueil.php" title="Page d'accueil">Accueil</a></dt><!-- n1 -->
+			<dd>Page d'accueil du site</dd>
+			
+			<dt><a href="actualite.php" title="L'actualité de l'école">Actualité</a></dt><!-- n1 -->
+			<dd>Toutes les actualités de l'Ecole d'Aikido</dd>
+			
+			<dt><a href="aikido.php" title="Qu'est-ce que l'aikidô">Aikidô</a></dt><!-- n1 -->
+			<dd>Présentation de la discipline</dd>
+			
+			<dt><a href="enseignement.php" title="Les enseignants">Enseignement</a></dt><!-- n1 -->
+			<dd>Présentation des enseignants, du fondateur à nos jours</dd>
+			
+			<dt><a href="stages.php" title="Conférences">Conférences</a> :</dt><!-- n1 -->
+			<dd>Dates des stages d'aikidô et des conférences en relation avec la pensée de Ueshiba Morihei</dd>
+			
+			<dt><span class="souligne">Recherche</span></dt><!-- n1 -->
+				<dd>
+					<dl>
+						<dt><a href="recherche.php" title="Le groupe de recherche">Le groupe de recherche</a></dt><!-- n2 -->
+						<dd>Présentation du groupe de recherche "Correspondantia" en collaboration avec l'Ecole d'Aïkido et de Yoga Seitai</dd>
+						
+						<dt><a href="experiences.php" title="Comptes rendus d'expériences">Comptes rendus d'expériences</a></dt><!-- n2 -->
+						<dd>Comptes rendus d'expériences autour de l'aikidô par les membres de l'école</dd>
+					</dl>
+				</dd>
+						
+			<dt><a href="bibliographie.php" title="Publications autour de Ueshiba">Bibliographie</a></dt><!-- n1 -->
+			<dd>Bibliographie autour de l'oeuvre de Ueshiba Moriheï</dd>
+			
+			<dt><a href="partenaires.php" title="Nos partenaires">Partenaires</a></dt><!-- n1 -->
+			<dd>Les partenaires de l'école</dd>
+			
+			<dt><a href="liens.php" title="Liens utiles">Liens</a></dt><!-- n1 -->
+			<dd>Liens utiles</dd>
+			
+			<dt><a href="plan.php" title="Plan du site">Plan du site</a></dt><!-- n1 -->
+			<dd>Plan du site</dd>
+		</dl>
+		
+		<p class="pageup"><a href="#en_tete">haut de page</a></p>
+	</div>
+	
+
+<?php include('bas.php') ?>

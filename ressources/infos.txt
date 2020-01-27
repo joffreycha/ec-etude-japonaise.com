@@ -1,0 +1,24 @@
+SITE SIM
+
+menu <a> marron
+A52A2A
+
+a bleu 
+0066CC
+
+texte principal
+gris
+2B2B2C
+
+
+****************
+
+SITE AIKIDO
+
+**** menu ****
+
+DCDEE0; /*même gris que le fond site*/
+
+7D7D7D /*gris foncé*/
+
+E7E5E5 /*gris clair*/

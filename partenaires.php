@@ -1,55 +1,91 @@
-<?php include('haut.php') ?>
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="UTF-8">
+	<meta name="description" content="Les partenaires de l'Ecole d'Aikido traditionnel du Nord.">
+	<meta name="keywords" content="ecole,club,etude,cours,entrainement,ascese,japonaise,japonais,japon,aikido,ki,chi,energie,esprit,spirituel,spirituelle,âme,technique,corporelle,seitai,yoga,katsugen,undo,harmonie,bo,noguchi,haruchika,dojo,nord,lille,roubaix,lens,villeneuve d'ascq,universite,fac,faculte,lille3,recherche,geste,respiration,spontané,corps,structure,insconscient,jung,pauli,psychologie,philosophie,physique,physicien,psychologue,sensei,morihei,ueshiba,goi,masahisa,voie,traversi,bruno,blaize,fondateur,ffab,takemusu,aiki,paix,art,martial,martiaux,traditionnel,kagura,mai,danse,hikitsuchi,michio,bu,budo,edition,cenacle,psychique,psyche,alexandre,mercier,clemence,janvre,stephanie,ribery,joffrey,chassat,marielle,sirgue,seiichi,kurihara,jean,françois,bossaert,robin,delanssays,takahashi,hideo" lang="fr">
+	<meta name="author" content="Joffrey CHASSAT">
+	<link rel="shortcut icon" href="favicon.ico">
+		
+	<link href="style.css" rel="stylesheet" type="text/css" title="Style par défaut">
+	<script src="script.js"></script> 
+	
+	<title>Etude japonaise - Partenaires</title>
+</head>
 
-<?php
-	switch ($_GET['langue'])
-		{
-		case 'anglais':
-			echo '<p>site en anglais</p>';
-			break;
-		case 'japonais':
-			echo '<p>site en japonais</p>';
-			break;
-		default://fran�ais
-?>   
+<body>
+	
+<?php include('menu.php') ?>
+
     <div id="corps">
 		<div id="editions">
-			<h1>Les &Eacute;ditions du C&eacute;nacle de France</h1>
-				<p>&nbsp;</p>
-				<p>Les &Eacute;ditions du C&eacute;nacle sont une maison d&rsquo;&eacute;ditions lilloise sp&eacute;cialis&eacute;e sur le Japon. Elles
-				sont directement attach&eacute;es au club d&rsquo;aikido. Bruno Traversi, responsable du club est &eacute;galement directeur de la
-				maison d&rsquo;&eacute;dition. Les &Eacute;ditions du C&eacute;nacle ont en charge de traduire et de publier
-				<a href="bibliographie.php#takemusuI">Takemusu Aiki</a>, unique ouvrage du fondateur de l&rsquo;aikido non encore traduit.
+			<h1>La Librairie du cercle</h1>
+
+				<div class="flottantL"><a href="http://librairie-du-cercle.fr/" target="_blank"><img src="images/partenaires/librairieducercle.png" title="Le site de la Librairie Circulaire" alt="Librairie du cercle"></a></div>
+				
+				<p>La Librairie du cercle propose des ouvrages en relation avec la culture japonaise, la spiritualité extrême-orientale, la mythologie, la philosophie, la psychanalyse jungienne. Elle a pour objectif principal de publier en français des ouvrages originaux en langue japonaise. Elle se centre cependant sur l'édition des écrits du fondateur de l'aikido, Ueshiba Morihei.
 				</p>
-				<p>Pour plus d&rsquo;informations consulter le site des <a href="http://www.editionsducenacle.com" target="_blank">&Eacute;ditions du C&eacute;nacle</a>.</p>
+				
+				
+				<p>Pour plus d'informations consulter le site de la <a href="http://librairie-du-cercle.fr/" target="_blank" class="lien">Librairie du cercle</a>.</p>
 
 			<p>Contact : 
         
-			<script language="JavaScript">
-			<!--
+			<script>
+			
 			var name = "professionnel";
-			var domain = "editionsducenacle.com";
-			document.write('<a href=\"mailto:' + name + '@' + domain + '\">');
-			document.write(name + '@' + domain + '</a>');
-			// -->
+			var domain = "librairiecirculaire.com";
+			document.write('<a href=\"mailto:' + name + '@' + domain + '\" class="lien">' + name + '@' + domain + ' </a>');
+			
 			</script>
-		<p>&nbsp;</p>
+		<br><br>
 		</div>
 		
-		<hr />
+		<hr>
+		<div id="livres-aikido">
+			<h1>Livres AIKIDO - Takemusu Aiki</h1>
+				
+				<div class="flottantL"><a href="http://livres-aikido.blogspot.fr/" target="_blank"><img src="images/partenaires/livres-aikido.png" title="Livres AIKIDO - Takemusu Aiki" alt="aperçu site livres-aikido"></a></div>
+				
+				<p>Blog qui regroupe les livres en rapport avec l'aikido de Ueshiba Morihei (et particulièrement son seul écrit <span class="italique">Takemusu Aiki</span>), et qui en propose une présentation détaillée.<br>
+				On y retrouve aussi bien des livres de Tamura Nobuyoshi, que des études autour de la pensée du fondateur ou sur la pensée japonaise qui permettent de mieux comprendre son art, tant sur le plan pratique que sur le plan théorique.
+				</p>
+				
+				<p><a href="http://livres-aikido.blogspot.fr/" target="_blank">Livres AIKIDO - Takemusu Aiki</a></p>	
+		<br><br>
+		</div>
+		
+		<hr>
+		<div id="correspondentia">
+			<h1>Correspondentia – Association Jung-Pauli du Nord</h1>
+				
+				<div class="flottantL"><a href="https://correspondentia.blog/" target="_blank"><img src="images/partenaires/correspondentia.png" title="Livres AIKIDO - Takemusu Aiki" alt="aperçu site livres-aikido"></a></div>
+				
+				<p>Association ayant pour objectif l'étude théorique et pratique du travail commun de Carl Gustav Jung, fondateur de la psychologie des profondeurs, et de Wolfgang Pauli, l'un des pères de la physique quantique.
+				Par une approche transdisciplinaire, les membres de l'association étudient particulièrement la notion d'inconscient neutre que les deux hommes théorisent à partir de leur correspondance, fruit d'une collaboration de plus de 25 ans.				
+				</p>
+				
+				<p><a href="https://correspondentia.blog/" target="_blank">Correspondentia – Association Jung-Pauli du Nord</a></p>	
+		<br><br>
+		</div>
+		
+		<hr>
 		<div id="japon_culture">
 			<h1>Japon & Culture</h1>
-				<p>&nbsp;</p>
-				<p>Pour tous ceux, enfants ou adultes, qui cherchent &agrave; apprendre le japonais, l&rsquo;Association Japon et Culture propose des
-				cours de japonais originaux et sympathiques pour tous niveaux. L&rsquo;association organise aussi le test de kanji <em>kanji kentei</em>
-				reconnu par le minist&egrave;re japonais de l&rsquo;&eacute;ducation et de la culture. Des soir&eacute;es franco-japonaises sont
-				&eacute;galement organis&eacute;es pour favoriser les rencontres et les &eacute;changes entre Fran�ais et Japonais de la r&eacute;gion
+
+				<div class="flottantL"><a href="http://www.japon-culture.com/" target="_blank"><img src="images/partenaires/japon-culture.png" title="Le site de l'association" alt="Association Japon & Culture"></a></div>
+				
+				<p>Pour tous ceux, enfants ou adultes, qui cherchent à apprendre le japonais, l'Association Japon et Culture propose des
+				cours de japonais originaux et sympathiques pour tous niveaux. L'association organise aussi le test de kanji <span class="italique">kanji kentei</span>
+				reconnu par le ministère japonais de l'éducation et de la culture. Des soirées franco-japonaises sont
+				également organisées pour favoriser les rencontres et les échanges entre Français et Japonais de la région
 				lilloise.
 				</p>
-				<p><a href="http://www.japon-culture.com" target="_blank">Association Japon & Culture</a></p>
+				<p><a href="http://www.japon-culture.com/" target="_blank">Association Japon & Culture</a></p>
 
-		<p>&nbsp;</p>
+		<br><br>
 		</div>
+		<p class="pageup"><a href="#en_tete">haut de page</a></p>
 	</div>
-<?php }//fin switch langues ?>
 
 <?php include('bas.php') ?>

@@ -1,73 +1,64 @@
-<?php include('haut.php') ?>
+﻿<!DOCTYPE html>
+<html lang="fr">
+<head>
+	<meta charset="UTF-8">
+	<meta name="description" content="La forme d'aikidô pratiquée à l'école d'aikido (Etude japonaise) est une approche à la fois physique et spirituelle de la discipline. L'enseignement passe par des entrainements pratiques, aux armes (sabre, bâton) et à mains nues, par l'étude des textes du fondateur UESHIBA Morihei et par des exercices de concentration et de relation.">
+	<meta name="keywords" content="ecole,club,etude,cours,entrainement,ascese,japonaise,japonais,japon,aikido,ki,chi,energie,esprit,spirituel,spirituelle,âme,technique,corporelle,seitai,yoga,katsugen,undo,méditation,harmonie,bo,dojo,théorie,théorique,recherche,geste,respiration,spontané,corps,structure,insconscient,sensei,morihei,ueshiba,voie,fondateur,ffab,takemusu,aiki,paix,art,martial,martiaux,traditionnel,kagura,mai,danse,bu,budo,psychique,psyche," lang="fr">
+	<meta name="author" content="Joffrey CHASSAT">
+	<link rel="shortcut icon" href="favicon.ico">
+		
+	<link href="style.css" rel="stylesheet" type="text/css" title="Style par défaut">
+	<script src="script.js"></script> 
+	
+	<title>Etude japonaise - Aikido</title>
+</head>
 
-<?php
-	switch ($_GET['langue'])
-		{
-		case 'anglais':
-?>
-	<div id="corps">
-		<h1>Aikid&ocirc;</h1>
-			<p>&nbsp;</p>
-			<p><strong>L&rsquo;aikido est une discipline japonaise fond&eacute;e par <a href="ueshiba.php" title="Ueshiba Morihei">Ueshiba Morihei</a>.
-			Etymologiquement ai-ki-do signifie : &laquo; la voie de l&rsquo;union avec le Ki &raquo;, le Ki &eacute;tant l&rsquo;&eacute;nergie
-			spirituelle et vitale.</strong><br>
-			L&rsquo;aikido vise donc l&rsquo;accomplissement de l&rsquo;&ecirc;tre humain, le d&eacute;veloppement de ses capacit&eacute;s tant sur
-			le plan physique que sur celui de l&rsquo;esprit.<br />
-			Son entra&icirc;nement est bas&eacute; sur l&rsquo;apprentissage d&rsquo;une gestuelle fluide, un travail sur la relaxation et la
-			concentration.<br />
-			L&rsquo;aikido ne demande aucune comp&eacute;tence particuli&egrave;re. Il peut &ecirc;tre abord&eacute; &agrave; tout &acirc;ge.
-			</p>
-	</div>
-<?php
-		break;
-		case 'japonais':
-?>
-	<div id="corps">
-		<h1>Aikid�</h1>
-			<p>&nbsp;</p>
-			<p>L&rsquo;aikido est une
-					discipline japonaise fond&eacute;e par <a href="ueshiba.php" title="Ueshiba Morihei">Ueshiba Morihei</a>.
-					Etymologiquement ai-ki-do signifie&nbsp;: &laquo;&nbsp;la voie de
-					l&rsquo;union avec le Ki&nbsp;&raquo;, le Ki &eacute;tant l&rsquo;&eacute;nergie
-					spirituelle et vitale.<br />
+<body>
+			
+<?php include('menu.php') ?>
 
-				L&rsquo;aikido vise donc
-					l&rsquo;accomplissement de l&rsquo;&ecirc;tre humain, le d&eacute;veloppement
-					de ses capacit&eacute;s tant sur le plan physique que sur celui de
-					l&rsquo;esprit.<br />
-
-				Son entra&icirc;nement est bas&eacute;
-					sur l&rsquo;apprentissage d&rsquo;une gestuelle fluide, un travail sur la
-					relaxation et la concentration.<br />
-
-				L&rsquo;aikido ne
-					demande aucune comp&eacute;tence particuli&egrave;re. Il peut &ecirc;tre
-					abord&eacute; &agrave; tout &acirc;ge.</p>
-	</div>
-<?php
-		break;
-		default://fran�ais
-?>
     <div id="corps">
-		<h1>Aikid&ocirc;</h1>
-			<p>&nbsp;</p>
-			<p><strong>L&rsquo;aikido est une discipline japonaise fond&eacute;e par Ueshiba Morihei.
-			Etymologiquement ai-ki-do signifie&nbsp;:&nbsp;&laquo;&nbsp;la voie de l&rsquo;union avec le Ki&nbsp;&raquo;, le Ki &eacute;tant l&rsquo;&eacute;nergie
-			spirituelle et vitale.</strong><br /><br />
+		<h1 id="aikido">Aikido</h1>
 			
-			L&rsquo;aikido vise donc l&rsquo;accomplissement de l&rsquo;&ecirc;tre humain, le d&eacute;veloppement de ses capacit&eacute;s tant sur
-			le plan physique que sur celui de l&rsquo;esprit.<br /><br />
+			<div class="flottantL"><img src="images/aikido.png" title="Calligraphie Aïkido" alt="Calligraphie Aïkido"></div>
 			
-			Son entra&icirc;nement est bas&eacute; sur l&rsquo;apprentissage d&rsquo;une gestuelle fluide, un travail sur la relaxation et la
-			concentration.<br /><br />
-			
-			L&rsquo;aikido ne demande aucune comp&eacute;tence particuli&egrave;re. Il peut &ecirc;tre abord&eacute; &agrave; tout &acirc;ge.<br /><br />
-			
-			<a href="club.php#clubs_horaires" title="horaires">Voir les horaires d&rsquo;aikido</a>
+			<p><span class="lettrine">L'</span>aikidô est un art martial japonais non compétitif.
+Conformément à l'enseignement de son fondateur, <a href="enseignement.php#ueshiba" title="Les enseignants"><span class="petite_maj">Ueshiba</span> Morihei</a>,
+il comporte à la fois une dimension physique et une dimension psychique (spirituelle) indissociables.
+<!--Par certains de ses aspects, l'aikidô
+renvoie au <a href="seitai.php" title="yoga seitai" class="yoga">yoga</a> et au Chi
+Gong, quoique l'étude se fasse toujours en
+mouvement et à travers la relation avec autrui.-->
+<br><br>
+La pratique de l'aikidō vise le « geste vrai », ce que Me Ueshiba appelle « l'agissement merveilleux », c'est-à-dire la réalisation de
+mouvements à la fois naturels (spontanés) et ordonnés.
+<br><br>
+La pratique se fait à mains nues essentiellement,
+mais également avec le <span class="italique">bô</span> (bâton long). La
+pratique du <span class="italique">bô</span> est tout d'abord un moyen de
+travailler sur la coordination motrice.	
+<br>A l'entrainement physique proprement dit viennent s'ajouter des exercices spirituels de 
+préparation (forme de méditation) qui doivent permettre de modifier l'état d'esprit du pratiquant
+afin qu'il atteigne « l'esprit vide » nécessaire à la réalisation des techniques : ce principe, de
+manière semblable au Zen, doit permettre une
+action juste au-delà de tout raisonnement, de
+toute analyse, autrement dit une action spontanée (différente du reflexe et de l'automatisme).
+<br><br>
+Par la suite, l'entrainement s'établit à partir de trois principes de base : ne pas regarder, commencer avant et ne pas avoir de garde. 
+Consignes difficiles à appréhender car elles semblent contradictoires avec la notion d'art martial telle que nous nous la représentons habituellement.
+C'est pourquoi il est nécessaire d'accompagner les exercices pratiques et spirituels de cours théoriques permettant d'approcher la pensée du fondateur et ainsi comprendre pourquoi 
+ils donnaient ces consignes et en quoi elles sont essentielles à la pratique de l'aikidô.		
 			</p>
-			<p>&nbsp;</p>
+			<br><br>
+			
+			<div class="centre"><img src="images/ueshiba_famille.png" title="Maitre Ueshiba et sa famille" alt="Photo Maitre Ueshiba et sa famille"></div>
+			<div class="centre"><span class="italique">Le fondateur, <span class="petite_maj">Ueshiba</span> Morihei, avec sa famille</span></div>
+			
+			<!--<div class="centre"><img src="images/photo_aikido.png" title="Photo d'une technique d'aïkidô" alt="Photo d'une technique d'aïkidô"></div>-->
+			
+			<p class="pageup"><a href="#en_tete">haut de page</a></p>
+			
 	</div>
 	
-<?php }//fin switch langues ?>
 
 <?php include('bas.php') ?>

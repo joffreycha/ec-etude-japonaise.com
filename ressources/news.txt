@@ -1,0 +1,33 @@
+
+	<h3>Actualités</h3>
+	
+	<?php
+		
+					mysql_connect("localhost", "root", "");
+					mysql_select_db("AIKIDO");
+					
+					//prend les 5 dernières news
+					$requete = mysql_query('SELECT * FROM NEWS ORDER BY num_news DESC LIMIT 0, 5');
+				
+					mysql_close();
+			
+					$mois_francais = array ('janvier', 'février', 'mars', 'avril', 'mai', 'juin', 'juillet', 'août', 'setpembre', 'octobre', 'novembre', 'décembre');
+					
+					while ($donnees = mysql_fetch_array($requete))
+						{
+				?>
+							<dl>
+								<p>&nbsp;</p>
+								<dt><i>Le <?php echo date('d ') . $mois_francais[date('m')-1] . date(' Y', $donnees['timestamp_news']); ?></i></dt><br>
+								<dd>
+									<?php
+										// On enlève les éventuels antislash PUIS on crée les entrées en HTML (<br>)
+										$contenu_news = nl2br(stripslashes($donnees['contenu_news']));
+										echo $contenu_news;
+									?>
+								</dd><p>&nbsp;</p><hr />
+							</dl>
+				<?php
+									}
+		
+				?>
