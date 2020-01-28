@@ -1,12 +1,12 @@
 	
-<div id="pied_de_page">
+<footer>
 	
 	<!--MENU-->
-	<div id="menu_bas">
+	<nav id="footer_nav">
 		<ul class="niveau1">
-			<li><a href="plan.php" title="Plan du site">Plan du site</a></li>
+			<li><a href="map.php" title="Plan du site">Plan du site</a></li>
 			
-			<li><a href="liens.php" title="Liens utiles">Liens</a>
+			<li><a href="links.php" title="Liens utiles">Liens</a>
 				<!--<ul class="niveau2">
 					<li><a href="telechargements.php">T&eacute;l&eacute;chargements</a></li>
 					<li><a href="liens.php">Liens utiles</a></li>
@@ -15,12 +15,15 @@
 			</li>
 			
 		</ul>
-	</div>
+	</nav>
+
 	
-		<hr>
+	<hr>
 	
+
+	<section id="contact">
 		<p>
-			<span class="souligne gras">Renseignements et inscriptions</span><br>
+			<span class="underline bold">Renseignements et inscriptions</span><br>
 			Bruno Traversi<br>
 			Téléphone : 06 62 34 40 64<br>
 			e-mail : 
@@ -60,7 +63,9 @@
 			<a href="http://validator.w3.org/check?uri=referer" target="_blank"><img src="http://www.w3.org/Icons/valid-html40" title="Validation HTML 4.0 (W3C)" alt="Valid HTML 4.0 Transitional" height="31" width="88"></a>
 		</p>
 		
-</div>
+	</section>
+
+</footer>
 
 </body>
 </html>

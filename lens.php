@@ -15,63 +15,72 @@
 
 <body>
 
-<?php include('menu.php') ?>
+	<?php include('header.php') ?>
+	<?php include('menu.php') ?>
 
-	<div id="corps">	
-	
-			<p class="lien_fb"><a href="http://www.facebook.com/profile.php?id=100002892683949" target="_blank">Suivre le club de Lens sur facebook <img src="images/icoFB.gif" title="Facebook de Lens" alt="Icone Facebook"></a></p>
-			
-			<h1 id="lens">Lens</h1>
-				<p><span class="gras">Salle Hochman</span><br>
-					Avenue Alfred Maës - en face de l'école Ste Thérèse<br>
-					Arrêt de bus "Ecole Maës"<br>
-					<a href="https://goo.gl/maps/394g7" target="_blank">voir le plan</a>
-				</p>
-				
-				
-				<span class="souligne">L'inscription permet de participer à tous les cours de la semaine</span>
-				<!--et donne accès aux <a href="https://www.facebook.com/events/1504420086471771/" title="page facebook des conferences" target="_blank">conférences</a> dispensées tout au long de l'année-->
-				
-				<p><a href="documents/dossier_inscription_2018-2019.pdf" target="_blank">Télécharger le dossier d'inscription 2018-2019</a> (à compléter et à remettre directement au professeur)</p>
-				
-				<div class="flottantR"><img src="images/dojo_lens.png" title="Dojo Municipal de Lens" alt="Photo Dojo de Lens"></div>
-				
-				<h2>Horaires des cours d'aikidô</h2>
-												
-				<ul>
-						<span class="gras">Jeudi :</span><br>
-							<li>18h - 19h (enfants et adultes)</li>	
-							<li>19h - 19h30</li>
-							<br>
-						<span class="gras">Dimanche :</span><br>
-							<li>9h30 - 10h30</li>
-							<li>10h30 - 12h00</li>
-							<br>
-					</ul>
-					
-					<hr>
-				
-				<h2 id="tafis_lens">Cotisation et licence</h2>
-				
-				<ul>
-					<li>Tarif plein : 160 euros / an</li>
-					<li>Tarif réduit (étudiant, sans emploi) : 80 euros / an</li>
-					<li>Tarif enfant : 70 euros / an</li>
-				</ul>
-				
-				<span class="souligne">Pour les deux dojos</span> : ajouter 20 € au <a href="roubaix.php#tarifs_roubaix">tarif de Roubaix</a><br>
-				<span class="italique">Exemple : 1 étudiant pour les deux dojos : 90 + 20 €</span><br>
-				<span class="souligne">Membres d'une même famille</span> : +35 € par personne en plus<br>
-				<span class="italique">Exemple : 1 adulte + 1 enfant à Roubaix : 180 + 35 €</span><br>
-				Possibilité de régler en 3 fois avec 3 chèques à remettre le jour de l'inscription.<br><br>
-				
-				<!--<span class ="gras"> Attention :</span> pour une raison d'assurance, il est maintenant obligatoire de rendre le dossier dès le premier jour.</p>
-				-->
-				<p>&nbsp;</p>				
-				
-				<div class="centre"><img src="images/photo_enfants.png" title="Enfants pratiquant l'aïkidô" alt="Enfants pratiquant l'aïkidô"></div>
-			
-			<p class="pageup"><a href="#en_tete">haut de page</a></p>
-	</div>
+	<section id="bloc_content">
 
-<?php include('bas.php') ?>
+		<p class="lien_fb">
+			<a href="http://www.facebook.com/profile.php?id=100002892683949" target="_blank">Suivre le club de Lens sur facebook <img src="images/icoFB.gif" title="Facebook de Lens" alt="Icone Facebook"></a>
+		</p>
+		
+		<h1 id="lens">Lens</h1>
+			<p>
+				<span class="bold">Salle Hochman</span><br>
+				Avenue Alfred Maës - en face de l'école Ste Thérèse<br>
+				Arrêt de bus "Ecole Maës"<br>
+				<a href="https://goo.gl/maps/394g7" target="_blank">voir le plan</a>
+			</p>
+			
+			
+			<span class="underline">L'inscription permet de participer à tous les cours de la semaine</span>
+			<!--et donne accès aux <a href="https://www.facebook.com/events/1504420086471771/" title="page facebook des conferences" target="_blank">conférences</a> dispensées tout au long de l'année-->
+			
+			<p>
+				<a href="docs/dossier_inscription_2018-2019.pdf" target="_blank">Télécharger le dossier d'inscription 2018-2019</a> (à compléter et à remettre directement au professeur)
+			</p>
+			
+			<div class="floatR">
+				<img src="images/dojo_lens.png" title="Dojo Municipal de Lens" alt="Photo Dojo de Lens">
+			</div>
+			
+			<h2>Horaires des cours d'aikidô</h2>
+											
+			<ul>
+				<span class="bold">Jeudi :</span><br>
+					<li>18h - 19h (enfants et adultes)</li>	
+					<li>19h - 19h30</li>
+					<br>
+				<span class="bold">Dimanche :</span><br>
+					<li>9h30 - 10h30</li>
+					<li>10h30 - 12h00</li>
+					<br>
+			</ul>
+			
+			<hr>
+			
+			<h2 id="tafis_lens">Cotisation et licence</h2>
+			
+			<ul>
+				<li>Tarif plein : 160 euros / an</li>
+				<li>Tarif réduit (étudiant, sans emploi) : 80 euros / an</li>
+				<li>Tarif enfant : 70 euros / an</li>
+			</ul>
+			
+			<span class="underline">Pour les deux dojos</span> : ajouter 20 € au <a href="roubaix.php#tarifs_roubaix">tarif de Roubaix</a><br>
+			<span class="italic">Exemple : 1 étudiant pour les deux dojos : 90 + 20 €</span><br>
+			<span class="underline">Membres d'une même famille</span> : +35 € par personne en plus<br>
+			<span class="italic">Exemple : 1 adulte + 1 enfant à Roubaix : 180 + 35 €</span><br>
+			Possibilité de régler en 3 fois avec 3 chèques à remettre le jour de l'inscription.<br><br>
+			
+			<!--<span class ="gras"> Attention :</span> pour une raison d'assurance, il est maintenant obligatoire de rendre le dossier dès le premier jour.</p>
+			-->
+			<p>&nbsp;</p>				
+			
+			<div class="center"><img src="images/photo_enfants.png" title="Enfants pratiquant l'aïkidô" alt="Enfants pratiquant l'aïkidô"></div>
+		
+		<p class="page_up"><a href="#header">haut de page</a></p>
+
+	</section>
+
+	<?php include('footer.php') ?>
