@@ -17,9 +17,6 @@
 		</ul>
 	</nav>
 
-	
-	<hr>
-	
 
 	<section id="contact">
 		<p>
@@ -57,7 +54,7 @@
 		
 			<br><br>
 			<!--logo facebook-->
-			<a href="https://www.facebook.com/people/Aikido-Roubaix/100006753946375" target="_blank"><img src="images/logoFB.png" title="Page facebook de l'ecole d'aikido" alt="Logo Facebook"></a>
+			<a href="https://www.facebook.com/people/Aikido-Roubaix/100006753946375" target="_blank"><img src="design/images/logoFB.png" title="Page facebook de l'ecole d'aikido" alt="Logo Facebook"></a>
 			<br>
 			<!--Validation HTML-->
 			<a href="http://validator.w3.org/check?uri=referer" target="_blank"><img src="http://www.w3.org/Icons/valid-html40" title="Validation HTML 4.0 (W3C)" alt="Valid HTML 4.0 Transitional" height="31" width="88"></a>

@@ -1,9 +1,18 @@
 
 <header>
 
-	<!--bannière-->
 	<div id="header">
-		<a href="index.php"><img src="images/banniere.jpg" title="Retour à l'accueil" alt="Etude japonaise - Ecole d'Aikido Traditionnel et de Yoga Seitai"></a>
+		<a href="index.php">
+
+			<div id="banner">
+				<h1>
+					etude-japonaise.com<br>
+					Ecole d'Aikidô
+				</h1>
+			</div>
+			
+		</a>
 	</div>
+	
 
 </header>

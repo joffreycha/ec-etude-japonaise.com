@@ -1,29 +1,28 @@
+
+
+
+
+/*************************************************/
+/******************** GLOBAL *********************/
+/*************************************************/
+
+
 body
 {
-	/*background: #D7C1CB url("images/bg.gif") repeat left top fixed;/*fond dégradé*/
-	background-color: #DCDEE0;/*gris clair*/
-
+	/*background: #D7C1CB url("images/design/bg.gif") repeat left top fixed;/*fond dégradé*/
+	
+	/*
+	background-color: #DCDEE0;/*light grey*/
+	
+	/*
 	width: 976px;
-
+	*/
 	margin: auto;
-	position: relative;
 
+	max-width: 1200px;
 	font-family: Arial, Calibri, "Times New Roman", serif;
 	font-size: 1em;
-	color: #2B2B2C;/*gris foncé*/
-
-	text-align: center;
-}
-
-
-body a
-{
-	color: #5255A6; /*bleu*/
-}
-
-body a:visited
-{
-	color: #FF6600;/*orange foncé*/
+	color: #2B2B2C;/*dark grey*/	
 }
 
 body img
@@ -31,21 +30,47 @@ body img
 	border-style: none;
 }
 
-/*BANNIERE*/
-#header
+
+
+
+
+
+/*************************************************/
+/******************** HEADER *********************/
+/*************************************************/
+
+
+header
 {
 	text-align: center;
 	margin: auto;
+	max-width: 1150px;
+}
+
+header #banner
+{
+	background-image: url('design/images/banner.jpg');
+	background-repeat: no-repeat;
+
+}
+
+header h1
+{
+	font-size: 2em;
+	text-align: left;
+	color: white;
 }
 
 
+
+
 /*************************************************/
-/*********************MENU**********************/
+/********************* MENU **********************/
 /*************************************************/
 
+
 #menu {
-	font: normal .8em/0.6em Arial, Helvetica, sans-serif;
-	/*background: #D7C1CB url("images/bg.gif") repeat left top fixed;/*fond dégradé*/
+	font: normal .9em/0.7em Arial, Helvetica, sans-serif;
 	background-color: #DCDEE0;/*gris clair*/
 	width: 900px;
 	margin: auto;
@@ -54,7 +79,7 @@ body img
 #nav {
 	margin: 0;
 	padding: 7px 6px 0;
-	background: #7D7D7D url(images/gradient.png) repeat-x 0 -110px; /*gris foncé*/
+	background: #7D7D7D url(images/design/gradient.png) repeat-x 0 -110px; /*gris foncé*/
 	line-height: 100%;
 		border-radius: 2em;
 		-webkit-border-radius: 2em;
@@ -73,9 +98,9 @@ body img
 
 /* main level link */
 #nav a {
+	text-decoration: none;
 	font-weight: bold;
 	color: #E7E5E5; /*gris clair*/
-	text-decoration: none;
 	display: block;
 	padding:  8px 20px;
 	margin: 0;
@@ -85,14 +110,14 @@ body img
 }
 
 #nav a:hover {
-	background: #7D7D7D url(images/gradient.png) repeat-x 0 -40px;
+	background: #7D7D7D url(images/design/gradient.png) repeat-x 0 -40px;
 	color: #444444;
 }
 
 /* main level link hover */
 #nav li:hover > a
 {
-	background: #666666 url(images/gradient.png) repeat-x 0 -40px;
+	background: #666666 url(images/design/gradient.png) repeat-x 0 -40px;
 	color: #444444;
 	border-top: solid 0px #F8F8F8;
 		-webkit-box-shadow: 0 1px 1px rgba(0,0,0, .2);
@@ -103,7 +128,7 @@ body img
 /*Pour IE*/
 #nav li.sfhover > a
 {
-	background: #666666 url(images/gradient.png) repeat-x 0 -40px;
+	background: #666666 url(images/design/gradient.png) repeat-x 0 -40px;
 	color: #444444;
 	border-top: solid 0px #F8F8F8;
 		-webkit-box-shadow: 0 1px 1px rgba(0,0,0, .2);
@@ -133,7 +158,7 @@ body img
 	
 #nav ul a:hover
 {
-	background: #0078FF url(images/gradient.png) repeat-x 0 -100px !important;
+	background: #0078FF url(images/design/gradient.png) repeat-x 0 -100px !important;
 	color: #FFFFFF !important;
 	-webkit-border-radius: 0;
 	-moz-border-radius: 0;
@@ -142,7 +167,7 @@ body img
 /*Pour IE*/
 #nav ul a.sfhover
 {
-	background: #0078FF url(images/gradient.png) repeat-x 0 -100px !important;
+	background: #0078FF url(images/design/gradient.png) repeat-x 0 -100px !important;
 	color: #FFFFFF !important;
 	-webkit-border-radius: 0;
 	-moz-border-radius: 0;
@@ -171,7 +196,7 @@ body img
 	position: absolute;
 	top: 35px;
 	left: 0;
-	background: #ddd url(images/gradient.png) repeat-x 0 0;
+	background: #ddd url(images/design/gradient.png) repeat-x 0 0;
 	border: solid 1px #B4B4B4;
 		-webkit-border-radius: 10px;
 		-moz-border-radius: 10px;
@@ -226,44 +251,67 @@ height: 0;
 	display: inline-block;
 } 
 
-/*
-html[xmlns] #nav {display: block;}
-* html #nav {height: 1%;}
 
-==========================
-*/
+
+
 
 
 /*****************************************************/
-				/*CORPS DU SITE*/
+/******************* PAGE CONTENT ********************/
 /*****************************************************/
-#bloc_content
+
+
+
+#bloc_page
 {
+	/*
 	width: 750px;
+	
 	min-height: 500px;
-
+	*/
 	padding: 20px 20px 20px 20px;
 
 	margin-left: 5px;
 
-	/*background: #D7C1CB url("images/bg.gif") repeat left top fixed;/*fond dégradé*/
-	background-color: #DCDEE0;/*gris clair*/
-
-	border-left: 1px #2B2B2C solid; /*gris foncé*/
-	border-right: 1px #2B2B2C solid; /*gris foncé*/
-
-	line-height: 1.6em;
-	font-size: 0.9em;
 	text-align: justify;
-	margin: 5px auto;
 }
 
-#bloc_content p
+#bloc_page p
 {
+	line-height: 1.6em;
 	text-align: justify;
 }
 
-/*notes de bas de page*/
+
+
+/*****************************************************/
+/*************** BLOC CONTENT SECTION ****************/
+/*****************************************************/
+
+
+
+
+#bloc_content a
+{
+	color: #5255A6; /*blue*/
+	text-decoration: none;
+}
+
+#bloc_content a:visited
+{
+	color: #FF6600;/*dark orange*/
+}
+
+
+
+
+
+
+/*****************************************************/
+/*************** EXPERIENCES SECTION *****************/
+/*****************************************************/
+
+/*footnotes*/
 a.chiffre_note
 {
 	color: #2B2B2C;/*gris foncé*/
@@ -286,12 +334,20 @@ blockquote
 	font-style: italic;
 }
 
+
+
+
+
+
+
 /*****************************************************/
-/*********************TITRES************************/
+/********************* TITLES ************************/
 /*****************************************************/
 
+
+
 /*titres des pages*/
-#bloc_content h1
+#bloc_page h1
 {
 	font-family: Arial, "Monotype Corsiva", "Cataneo BT", Andalus, serif;
 	font-size: 1.9em;
@@ -305,7 +361,7 @@ blockquote
 }
 
 /*sous-titres*/
-#bloc_content h2
+#bloc_page h2
 {
 	font-family: Arial, "Monotype Corsiva", "Cataneo BT", Andalus, serif;
 	font-size: 1.2em;
@@ -316,7 +372,7 @@ blockquote
 }
 
 /*liens de la page LIENS*/
-#bloc_content h3
+#bloc_page h3
 {
 	font-size: 1em;
 	color: #5255A6; /*bleu*/
@@ -326,7 +382,7 @@ blockquote
 }
 
 /*titres des liens de la page LIENS*/
-#bloc_content h4
+#bloc_page h4
 {
 	font-size: 1.2em;
 	color: #5255A6; /*bleu*/
@@ -336,7 +392,7 @@ blockquote
 }
 
 /*noms enseignants*/
-#bloc_content h5
+#bloc_page h5
 {
 	font-family: Arial, "Monotype Corsiva", "Cataneo BT", Andalus, serif;
 	font-size: 1.2em;
@@ -346,7 +402,7 @@ blockquote
 	margin-bottom: 1.8em;
 }
 
-#bloc_content h6
+#bloc_page h6
 {
 	font-size: 1.1em;
 	color: #5255A6; /*bleu*/
@@ -357,35 +413,6 @@ blockquote
 	text-align: center;
 }
 
-/************INSCRIPTION NEWSLETTER*************/
-#newsletter p
-{
-	font-size: 1em;
-	font-weight: normal;
-
-	text-align: center;
-	margin-bottom: 2em;
-}
-
-#newsletter.erreur p
-{
-	font-size: 1em;
-	font-weight: normal;
-	color: #f51414; /*rouge*/
-
-	text-align: center;
-	margin-bottom: 2em;
-}
-
-#newsletter.valide p
-{
-	font-size: 1em;
-	font-weight: normal;
-	color: #45c50c; /*vert*/
-
-	text-align: center;
-	margin-bottom: 2em;
-}
 
 
 /************TABLEAU ACTUALITES*************/
@@ -420,8 +447,12 @@ td.image_news
 	width: auto;
 }
 
-/*BALISES DE MISE EN FORME*/
-.lettrine
+
+
+
+
+/* TEXT FORMAT TAGS */
+.dropcap
 {
 	float: left;
 	font-size: 3em;
@@ -448,32 +479,19 @@ td.image_news
 	font-variant: small-caps;
 }
 
-body #bloc_content h1.alerte
+body #bloc_page h1.alerte
 {
 	color: #FF6600;/*orange foncé*/
 	margin-bottom: -0.8em;
 }
 
-body #bloc_content h4.alerte
+body #bloc_page h4.alerte
 {
 	color: #FF6600;/*orange foncé*/
 }
 
 
-/*
-#galerie  img
-{
-text-align: center;
-line-height: 22px;
-font-size: 3em;
-
-vertical-align: middle;
-padding: 10px;
-border: 1px solid white;
-}
-*/
-
-#bloc_content .lien_fb
+#bloc_page .lien_fb
 {
 	margin: auto;
 	text-align: right;
@@ -481,37 +499,50 @@ border: 1px solid white;
 
 }
 
-#bloc_content p.page_up
+#bloc_page p.page_up
 {
 	text-align: right;
 	margin: 2em 1em 0 0;
 }
 
-/********POSITIONNEMENT DES IMAGES********/
-/*image à gauche*/
-.floatL img
+
+
+
+
+
+/******** FLOATING ********/
+
+.floatL
 {
 	float: left;
 	margin: 4px 25px 2px 0px;
 }
 
-/*image à droite*/
-.floatR img
+
+.floatR
 {
 	float: right;
 	margin: 4px 0px 2px 10px;
 }
 
-/*image à droite*/
-div.center
+
+.center
 {
 	display: block;
 	text-align: center;
 	margin: 4px 0px 2px 10px;
 }
 
+
+.clear_float
+{
+	clear: both;
+}
+
+
+
 /********LISTE DES AUTEURS DANS LA BIBLIO********/
-#bloc_content ul.auteurs
+#bloc_page ul.auteurs
 {
 	list-style-type: none;
 	font-size: 1.1em;
@@ -519,17 +550,20 @@ div.center
 	width: 100% ;
 }
 
-#bloc_content ul.auteurs li
+#bloc_page ul.auteurs li
 {
 	width: 33%;
 	height: 1.5em;
 	float: left;
 }
 
-#bloc_content ul.auteurs li[float="left"] + li
+#bloc_page ul.auteurs li[float="left"] + li
 {
 	float: none;
 }
+
+
+
 
 /*******TABLEAU DE LA PAGE RECHERCHE*******/
 table.research td
@@ -542,17 +576,20 @@ table.research li
 	list-style-type: none;
 }
 
-/*légendes des photos*/
-#bloc_content ul.legend li
+/*légende des photos*/
+#bloc_page ul.legend li
 {
 	margin-bottom: 2.8em;
 }
 
+
+
+
+
 /*****************************************************/
-/*******************PLAN DU SITE*******************/
+/********************* SITE MAP **********************/
 /*****************************************************/
 
-/*rubriques plan du site*/
 #site_map dt
 {
 	margin-bottom: 0.8em;
@@ -586,20 +623,20 @@ table.research li
 	color: #5255A6; /*bleu*/
 }
 
+
+
+
 /*****************************************************/
-/*******************PIED DE PAGE********************/
+/********************* FOOTER ************************/
 /*****************************************************/
 
 footer
 {
+	/*
 	width: 750px;
 
 	margin: 1px auto;
-
-	/*background: #D7C1CB url("images/bg.gif") repeat left top fixed;/*fond dégradé*/
-	background-color: #DCDEE0;/*gris clair*/
-
-	line-height: 1.4em;
+*/
 	font-size: 0.9em;
 	text-align: center;
 }
@@ -618,5 +655,5 @@ footer
 
 #footer_nav a
 {
-	color: black;
+	color: #2B2B2C;/*dark grey*/
 }

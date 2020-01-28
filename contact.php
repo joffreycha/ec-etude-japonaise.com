@@ -15,11 +15,15 @@
 
 <body>
 
-<?php include('menu.php') ?>
+	<?php include('header.php') ?>
+	<?php include('menu.php') ?>
+
+	<section id="bloc_content">
 	
-	<div id="corps">
-	<hr>
+		<hr>
+
 		<h1>Contact</h1>
+
 		<p class="contact">
 			Bruno Traversi<br>
 			Téléphone : 06 62 34 40 64<br><br>
@@ -33,12 +37,18 @@
 			document.write('<a href=\"mailto:' + name + '@' + domain + '\">' + name + '@' + domain + '</a>');
 			
 			</script>
-
 		</p>
-		<div class="centre"><a href="http://www.facebook.com/profile.php?id=100002840243649" target="_about_blank"><img src="images/logo_facebook.png" title="Suivre l'école d'aikido sur Facebook" alt="Logo Facebook"></a></div><br><br>
+
+		<div class="center">
+			<a href="http://www.facebook.com/profile.php?id=100002840243649" target="_about_blank"><img src="images/design/logo_facebook.png" title="Suivre l'école d'aikido sur Facebook" alt="Logo Facebook"></a>
+		</div>
+		<br><br>
 		
-		<div class="centre"><img src="images/photo_contact.png" title="Photo contacter l'ecole d'aikido" alt="Photo contacter l'ecole d'aikido"></div><br>
+		<div class="center">
+			<img src="images/design/photo_contact.png" title="Photo contacter l'ecole d'aikido" alt="Photo contacter l'ecole d'aikido">
+		</div>
+		<br>
 			
 	</div>
 	
-<?php include('bas.php') ?>
+	<?php include('footer.php') ?>

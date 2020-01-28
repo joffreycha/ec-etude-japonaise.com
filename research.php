@@ -15,46 +15,51 @@
 
 <body>
 	
-	<?php include('header.php') ?>
-	<?php include('menu.php') ?>
+	<section id="bloc_page">
 
-    <section id="bloc_content">
-		<h1>Le groupe de recherche</h1>
-		
-		<table class="research">	
-			<tr>
-				<td><img src="images/photo_recherche01.png" title="Universite de Bergame, Italie" alt="Photo Universite de Bergame, Italie"></td>
-				
-				<td rowspan=3>L'Ecole d'<a href="aikido.php#aikido" title="Qu'est-ce que l'aikidô">Aikidô</a> est adossée à l'association <a href="https://correspondentia.blog/" target="_blank">Correspondentia Jung-Pauli du Nord</a>.<br><br>
-			
-				En se référant aux travaux communs du psychologue Carl Gustav <span class="small_caps">Jung</span> et du physicien Wolfgang <span class="small_caps">Pauli</span> ainsi qu'aux écrits de <a href="teaching.php#ueshiba" title="O'Sensei"><span class="small_caps">Ueshiba</span> Morihei</a>, le groupe de recherche s'attache notamment à étudier les états modifiés de conscience et leurs effets physiques et psychiques lors de la pratique de l'aikido et de la danse japonaise <span class="italic">kagura</span>. <br><br>
-			
-				Ces recherches donnent lieu à des communications et à des <a href="bibliography.php#bibliographie" title="Publications autour de Ueshiba">publications</a>, dont les ouvrages de référence sont <cite class="book"><a href="bibliography.php#carnets04">Transe et gouvernement de soi et du monde</a></cite>, <cite class="book"><a href="bibliography.php#corps_inconscient">Le Corps inconscient selon Carl Gustav Jung et Wolfgang Pauli</a></cite> (Ed. Harmattan) et <cite class="book"><a href="bibliography.php#arriere_monde">L'Arrière monde ou l'inconscient neutre</a></cite>.<br><br>
-				
-				<ul class="legend">
-					<li class="italic">Photo 1 : trois membres de l'école donnant une conférence à l'université de Bergame, en Italie. (Bruno <span class="small_caps">Traversi</span>, Stéphanie <span class="small_caps">Ribery</span> et Alexandre <span class="small_caps">Mercier</span>)</li>
-				
-					<li class="italic">Photo 2 : lors d'un après-midi de travail. (Bruno <span class="small_caps">Traversi</span>, Alexandre <span class="small_caps">Mercier</span> et Aurélien <span class="small_caps">Brulois</span>)</li>
-				
-					<li class="italic">Photo 3 : lors d'une conférence donnée à l'Hôtel de ville de Nancy.</li>
-				</ul>
-				
-				</td>
-			</tr>			
-			
-			<tr>
-				<td><img src="images/photo_recherche02.png" title="Séance de travail" alt="Séance de travail à Lens"></td>
-			</tr>
-			
-			<tr>	
-				<td><img src="images/photo_recherche03.png" title="Conférence à Nancy" alt="Conference à Nancy"></td>
-			</tr>	
-				
-		</table>
-		
-		<p class="page_up"><a href="#header">haut de page</a></p>
+		<?php include('header.php') ?>
+		<?php include('menu.php') ?>
 
-	</section>
+		<section class="bloc_content">
+		
+			<h1>Le groupe de recherche</h1>
+		
+				<table class="research">	
+					<tr>
+						<td><img src="design/images/photo_recherche01.png" title="Universite de Bergame, Italie" alt="Photo Universite de Bergame, Italie"></td>
+						
+						<td rowspan=3>L'Ecole d'<a href="aikido.php#aikido" title="Qu'est-ce que l'aikidô">Aikidô</a> est adossée à l'association <a href="https://correspondentia.blog/" target="_blank">Correspondentia Jung-Pauli du Nord</a>.<br><br>
+					
+						En se référant aux travaux communs du psychologue Carl Gustav <span class="small_caps">Jung</span> et du physicien Wolfgang <span class="small_caps">Pauli</span> ainsi qu'aux écrits de <a href="teaching.php#ueshiba" title="O'Sensei"><span class="small_caps">Ueshiba</span> Morihei</a>, le groupe de recherche s'attache notamment à étudier les états modifiés de conscience et leurs effets physiques et psychiques lors de la pratique de l'aikido et de la danse japonaise <span class="italic">kagura</span>. <br><br>
+					
+						Ces recherches donnent lieu à des communications et à des <a href="bibliography.php#bibliographie" title="Publications autour de Ueshiba">publications</a>, dont les ouvrages de référence sont <cite class="book"><a href="bibliography.php#carnets04">Transe et gouvernement de soi et du monde</a></cite>, <cite class="book"><a href="bibliography.php#corps_inconscient">Le Corps inconscient selon Carl Gustav Jung et Wolfgang Pauli</a></cite> (Ed. Harmattan) et <cite class="book"><a href="bibliography.php#arriere_monde">L'Arrière monde ou l'inconscient neutre</a></cite>.<br><br>
+						
+						<ul class="legend">
+							<li class="italic">Photo 1 : trois membres de l'école donnant une conférence à l'université de Bergame, en Italie. (Bruno <span class="small_caps">Traversi</span>, Stéphanie <span class="small_caps">Ribery</span> et Alexandre <span class="small_caps">Mercier</span>)</li>
+						
+							<li class="italic">Photo 2 : lors d'un après-midi de travail. (Bruno <span class="small_caps">Traversi</span>, Alexandre <span class="small_caps">Mercier</span> et Aurélien <span class="small_caps">Brulois</span>)</li>
+						
+							<li class="italic">Photo 3 : lors d'une conférence donnée à l'Hôtel de ville de Nancy.</li>
+						</ul>
+						
+						</td>
+					</tr>			
+					
+					<tr>
+						<td><img src="design/images/photo_recherche02.png" title="Séance de travail" alt="Séance de travail à Lens"></td>
+					</tr>
+					
+					<tr>	
+						<td><img src="design/images/photo_recherche03.png" title="Conférence à Nancy" alt="Conference à Nancy"></td>
+					</tr>	
+						
+				</table>
+				
+				<p class="page_up"><a href="#header">haut de page</a></p>
+
+		
+		</section>		
+		
+	</section> <!-- end bloc_page -->
 	
-
-<?php include('footer.php') ?>
+	<?php include('footer.php') ?>

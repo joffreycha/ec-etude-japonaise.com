@@ -15,25 +15,28 @@
 
 <body>
 
-	<?php include('header.php') ?>
-	<?php include('menu.php') ?>
+	<section id="bloc_page">
 
-    <section id="bloc_content">
-		<h1 id="aikido">Aikido</h1>
+		<?php include('header.php') ?>
+		<?php include('menu.php') ?>
+
+    	<section class="bloc_content">
+
+			<h1 id="aikido">Aikido</h1>
 			
-			<div class="floatL"><img src="images/aikido.png" title="Calligraphie Aïkido" alt="Calligraphie Aïkido"></div>
+			<div class="floatL"><img src="design/images/aikido.png" title="Calligraphie Aïkido" alt="Calligraphie Aïkido"></div>
 			
-			<p><span class="lettrine">L'</span>aikidô est un art martial japonais non compétitif.
-				Conformément à l'enseignement de son fondateur, <a href="teaching.php#ueshiba" title="Les enseignants"><span class="small_caps">Ueshiba</span> Morihei</a>,
-				il comporte à la fois une dimension physique et une dimension psychique (spirituelle) indissociables.
-				<!--Par certains de ses aspects, l'aikidô
-				renvoie au <a href="seitai.php" title="yoga seitai" class="yoga">yoga</a> et au Chi
-				Gong, quoique l'étude se fasse toujours en
-				mouvement et à travers la relation avec autrui.-->
-				<br><br>
+			<p>
+				<span class="dropcap">L'</span>aikidô est un art martial japonais non compétitif.
+				Conformément à l'enseignement de son fondateur, <a href="teaching.php#ueshiba" title="Les enseignants"><span class="small_caps">Ueshiba</span> Morihei</a>, il comporte à la fois une dimension physique et une dimension psychique (spirituelle) indissociables.	
+			</p>
+
+			<p>
 				La pratique de l'aikidō vise le « geste vrai », ce que Me Ueshiba appelle « l'agissement merveilleux », c'est-à-dire la réalisation de
 				mouvements à la fois naturels (spontanés) et ordonnés.
-				<br><br>
+			</p>
+
+			<p>
 				La pratique se fait à mains nues essentiellement,
 				mais également avec le <span class="italic">bô</span> (bâton long). La
 				pratique du <span class="italic">bô</span> est tout d'abord un moyen de
@@ -44,25 +47,23 @@
 				manière semblable au Zen, doit permettre une
 				action juste au-delà de tout raisonnement, de
 				toute analyse, autrement dit une action spontanée (différente du reflexe et de l'automatisme).
-				<br><br>
+			</p>
+
+			<p>
 				Par la suite, l'entrainement s'établit à partir de trois principes de base : ne pas regarder, commencer avant et ne pas avoir de garde. 
 				Consignes difficiles à appréhender car elles semblent contradictoires avec la notion d'art martial telle que nous nous la représentons habituellement.
-				C'est pourquoi il est nécessaire d'accompagner les exercices pratiques et spirituels de cours théoriques permettant d'approcher la pensée du fondateur et ainsi comprendre pourquoi 
-				ils donnaient ces consignes et en quoi elles sont essentielles à la pratique de l'aikidô.		
+				C'est pourquoi il est nécessaire d'accompagner les exercices pratiques et spirituels de cours théoriques permettant d'approcher la pensée du fondateur et ainsi comprendre pourquoi ils donnaient ces consignes et en quoi elles sont essentielles à la pratique de l'aikidô.		
 			</p>
-			<br><br>
 			
-			<div class="center">
-				<img src="images/ueshiba_famille.png" title="Maitre Ueshiba et sa famille" alt="Photo Maitre Ueshiba et sa famille">
-			</div>
+			<figure class="center">
+				<img src="design/images/ueshiba_famille.png" title="Maitre Ueshiba et sa famille" alt="Photo Maitre Ueshiba et sa famille">
+				<figcaption>Le fondateur, <span class="small_caps">Ueshiba</span> Morihei, avec sa famille</figcaption>
+			</figure>
 
-			<div class="center">
-				<span class="italic">Le fondateur, <span class="small_caps">Ueshiba</span> Morihei, avec sa famille</span>
-			</div>
-			
 			<p class="page_up"><a href="#header">haut de page</a></p>
-			
-	</section>
-	
+		
+		</section>
 
-<?php include('footer.php') ?>
+	</section> <!-- end bloc_page -->
+	
+	<?php include('footer.php') ?>

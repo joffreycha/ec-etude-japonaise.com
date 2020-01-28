@@ -15,55 +15,74 @@
 
 <body>
 	
-	<?php include('header.php') ?>
-	<?php include('menu.php') ?>
+	<section id="bloc_page">
 
-	<section id="bloc_content">
-	
-		<h1>Plan du site</h1>
-			
-			<dl id="site_map">
-				<dt><a href="index.php" title="Page d'accueil">Accueil</a></dt><!-- n1 -->
-				<dd>Page d'accueil du site</dd>
-				
-				<dt><a href="news.php" title="L'actualité de l'école">Actualité</a></dt><!-- n1 -->
-				<dd>Toutes les actualités de l'Ecole d'Aikido</dd>
-				
-				<dt><a href="aikido.php" title="Qu'est-ce que l'aikidô">Aikidô</a></dt><!-- n1 -->
-				<dd>Présentation de la discipline</dd>
-				
-				<dt><a href="teaching.php" title="Les enseignants">Enseignement</a></dt><!-- n1 -->
-				<dd>Présentation des enseignants, du fondateur à nos jours</dd>
-				
-				<dt><a href="stages.php" title="Conférences">Conférences</a> :</dt><!-- n1 -->
-				<dd>Dates des stages d'aikidô et des conférences en relation avec la pensée de Ueshiba Morihei</dd>
-				
-				<dt><span class="underline">Recherche</span></dt><!-- n1 -->
-					<dd>
-						<dl>
-							<dt><a href="research.php" title="Le groupe de recherche">Le groupe de recherche</a></dt><!-- n2 -->
-							<dd>Présentation du groupe de recherche "Correspondantia" en collaboration avec l'Ecole d'Aïkido et de Yoga Seitai</dd>
-							
-							<dt><a href="experiences.php" title="Comptes rendus d'expériences">Comptes rendus d'expériences</a></dt><!-- n2 -->
-							<dd>Comptes rendus d'expériences autour de l'aikidô par les membres de l'école</dd>
-						</dl>
-					</dd>
-							
-				<dt><a href="bibliography.php" title="Publications autour de Ueshiba">Bibliographie</a></dt><!-- n1 -->
-				<dd>Bibliographie autour de l'oeuvre de Ueshiba Moriheï</dd>
-				
-				<dt><a href="parters.php" title="Nos partenaires">Partenaires</a></dt><!-- n1 -->
-				<dd>Les partenaires de l'école</dd>
-				
-				<dt><a href="links.php" title="Liens utiles">Liens</a></dt><!-- n1 -->
-				<dd>Liens utiles</dd>
-				
-				<dt><a href="map.php" title="Plan du site">Plan du site</a></dt><!-- n1 -->
-				<dd>Plan du site</dd>
-			</dl>
-			
-			<p class="page_up"><a href="#header">haut de page</a></p>
-	</section>
-	
+		<?php include('header.php') ?>
+		<?php include('menu.php') ?>
 
-<?php include('footer.php') ?>
+		<section class="bloc_content">
+	
+			<h1>Plan du site</h1>
+			
+				<dl id="site_map">
+
+					<dt><a href="index.php" title="Page d'accueil">Accueil</a></dt><!-- n1 -->
+					<dd>Page d'accueil du site</dd>
+					
+					<dt><a href="news.php" title="L'actualité de l'école">Actualité</a></dt><!-- n1 -->
+					<dd>Toutes les actualités de l'Ecole d'Aikido</dd>
+					
+					<dt><a href="aikido.php" title="Qu'est-ce que l'aikidô">Aikidô</a></dt><!-- n1 -->
+					<dd>Présentation de la discipline</dd>
+					
+					<dt><a href="teaching.php" title="Les enseignants">Enseignement</a></dt><!-- n1 -->
+					<dd>Présentation des enseignants, du fondateur à nos jours</dd>
+					
+					<dt><span class="underline">Cours</span></dt><!-- n1 -->
+						<dd>
+							<dl>
+								<dt><a href="lens.php" title="Club de Lens">Lens</a></dt><!-- n2 -->
+								<dd>Informations sur le dojo de Lens</dd>
+								
+								<dt><a href="roubaix.php" title="Club de Roubaix">Roubaix</a></dt><!-- n2 -->
+								<dd>Informations sur le dojo de Roubaix</dd>
+
+								<dt><a href="brest.php" title="Club de Brest">Brest</a></dt><!-- n2 -->
+								<dd>Informations sur le dojo de Brest</dd>
+							</dl>
+						</dd>
+
+					<dt><a href="stages.php" title="Conférences">Conférences</a> :</dt><!-- n1 -->
+					<dd>Dates des stages d'aikidô et des conférences en relation avec la pensée de Ueshiba Morihei</dd>
+					
+					<dt><span class="underline">Recherche</span></dt><!-- n1 -->
+						<dd>
+							<dl>
+								<dt><a href="research.php" title="Le groupe de recherche">Le groupe de recherche</a></dt><!-- n2 -->
+								<dd>Présentation du groupe de recherche "Correspondantia" en collaboration avec l'Ecole d'Aïkido et de Yoga Seitai</dd>
+								
+								<dt><a href="experiences.php" title="Comptes rendus d'expériences">Comptes rendus d'expériences</a></dt><!-- n2 -->
+								<dd>Comptes rendus d'expériences autour de l'aikidô par les membres de l'école</dd>
+							</dl>
+						</dd>
+								
+					<dt><a href="bibliography.php" title="Publications autour de Ueshiba">Bibliographie</a></dt><!-- n1 -->
+					<dd>Bibliographie autour de l'oeuvre de Ueshiba Moriheï</dd>
+					
+					<dt><a href="parters.php" title="Nos partenaires">Partenaires</a></dt><!-- n1 -->
+					<dd>Les partenaires de l'école</dd>
+					
+					<dt><a href="links.php" title="Liens utiles">Liens</a></dt><!-- n1 -->
+					<dd>Liens utiles</dd>
+					
+					<dt><a href="map.php" title="Plan du site">Plan du site</a></dt><!-- n1 -->
+					<dd>Plan du site</dd>
+				</dl>
+				
+				<p class="page_up"><a href="#header">haut de page</a></p>
+	
+		</section>		
+		
+	</section> <!-- end bloc_page -->
+	
+	<?php include('footer.php') ?>
