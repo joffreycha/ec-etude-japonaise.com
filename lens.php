@@ -52,15 +52,8 @@
 				<h2>Horaires des cours d'aikidô</h2>
 												
 				<ul>
-					<span class="bold">Jeudi :</span>
-					<br>
-					<li>18h - 19h (enfants et adultes)</li>	
-					<li>19h - 19h30</li>
-					<br>
-
 					<span class="bold">Dimanche :</span>
 					<br>
-					<li>9h30 - 10h30</li>
 					<li>10h30 - 12h00</li>
 					<br>
 				</ul>
