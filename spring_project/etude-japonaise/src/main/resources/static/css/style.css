@@ -9,8 +9,6 @@
 
 body
 {
-	/*background: #D7C1CB url("images/assets/bg.gif") repeat left top fixed;/*fond dégradé*/
-	
 	/*
 	background-color: #DCDEE0;/*light grey*/
 	
@@ -21,7 +19,7 @@ body
 
 	max-width: 1200px;
 	font-family: Arial, Calibri, "Times New Roman", serif;
-	font-size: 1em;
+	font-size: 0.9em;
 	color: #2B2B2C;/*dark grey*/	
 }
 
@@ -79,7 +77,7 @@ header h1
 #nav {
 	margin: 0;
 	padding: 7px 6px 0;
-	background: #7D7D7D url(assets/images/gradient.png) repeat-x 0 -110px; /*gris foncé*/
+	background: #7D7D7D url(assets/images/gradient.png) repeat-x 0 -110px; /*gris foncï¿½*/
 	line-height: 100%;
 		border-radius: 2em;
 		-webkit-border-radius: 2em;
@@ -314,7 +312,7 @@ height: 0;
 /*footnotes*/
 a.chiffre_note
 {
-	color: #2B2B2C;/*gris foncé*/
+	color: #2B2B2C;/*gris foncï¿½*/
 	text-decoration: none;
 	font-size: 0.8em;
 }
@@ -437,7 +435,7 @@ td
 
 td.bordure
 {
-	border-top: 1px solid #2B2B2C;/*gris foncé*/
+	border-top: 1px solid #2B2B2C;/*gris foncï¿½*/
 }
 
 td.image_news
@@ -481,13 +479,13 @@ td.image_news
 
 body #bloc_page h1.alerte
 {
-	color: #FF6600;/*orange foncé*/
+	color: #FF6600;/*orange foncï¿½*/
 	margin-bottom: -0.8em;
 }
 
 body #bloc_page h4.alerte
 {
-	color: #FF6600;/*orange foncé*/
+	color: #FF6600;/*orange foncï¿½*/
 }
 
 
@@ -576,7 +574,7 @@ table.research li
 	list-style-type: none;
 }
 
-/*légende des photos*/
+/*lï¿½gende des photos*/
 #bloc_page ul.legend li
 {
 	margin-bottom: 2.8em;
@@ -615,7 +613,7 @@ table.research li
 
 #site_map a
 {
-	color: #2B2B2C;/*gris foncé*/
+	color: #2B2B2C;/*gris foncï¿½*/
 }
 
 #site_map a:hover
