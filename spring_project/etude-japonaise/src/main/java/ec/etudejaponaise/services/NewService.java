@@ -1,6 +1,6 @@
 package ec.etudejaponaise.services;
 
-import java.util.List;
+import org.springframework.data.domain.Page;
 
 import ec.etudejaponaise.models.News;
 
@@ -8,7 +8,7 @@ public interface NewService {
 
 	public News save(News n);
 	
-	public List<News> findAll();
+	public Page<News> findPartial(int page);
 	public News findById(Long id);
 	
 	public News update(News n);

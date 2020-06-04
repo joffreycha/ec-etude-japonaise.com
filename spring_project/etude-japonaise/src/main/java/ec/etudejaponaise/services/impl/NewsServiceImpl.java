@@ -1,9 +1,10 @@
 package ec.etudejaponaise.services.impl;
 
-import java.util.List;
 import java.util.Optional;
 
 import org.springframework.beans.factory.annotation.Autowired;
+import org.springframework.data.domain.Page;
+import org.springframework.data.domain.PageRequest;
 import org.springframework.stereotype.Service;
 
 import ec.etudejaponaise.models.News;
@@ -21,23 +22,19 @@ public class NewsServiceImpl implements NewService {
 	}
 	
 	@Override
-	public List<News> findAll() {
-		return this.newsRepository.findAll();
+	public Page<News> findPartial(int page) {
+		return this.newsRepository.findAll(PageRequest.of(0, 10));
 	}
 
 	@Override
 	public News findById(Long id) {
-		System.out.println("id = " + id);
-		System.out.println("début service");
 		 Optional<News> optN = this.newsRepository.findById(id);
 		 if (!optN.isPresent())
 		 {
 			 System.out.println("opt null");
 			 throw new ec.etudejaponaise.exceptions.NotFoundException(id, News.class.getSimpleName());
 		 }
-		
-		 System.out.println("contenu récupéré = " + optN.get());
-		 
+				 
 		 return optN.get();
 	}
 
