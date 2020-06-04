@@ -7,8 +7,8 @@
 	<meta name="author" content="Joffrey CHASSAT">
 	<link rel="shortcut icon" href="favicon.ico">
 		
-	<link href="style.css" rel="stylesheet" type="text/css" title="Style par défaut">
-	<script src="script.js"></script> 
+	<link href="assets/css/style.css" rel="stylesheet" type="text/css" title="Style par défaut">
+	<script src="assets/js/script.js"></script> 
 	
 	<title>Etude japonaise - Bibliographie</title>
 </head>
@@ -24,8 +24,7 @@
 
 			<h1 id="bibliography">Bibliographie de l'Ecole d'Aikido</h1>
 
-				<p>Tous les ouvrages présentés ci-dessous ont été écrits ou traduits par les membres de l'école.<br>
-					Ils sont en vente en librairies (Furet, Fnac, etc.) et sur <cite><a href="https://www.amazon.fr/s/ref=sr_il_ti_merchant-items?me=A2T8IMQCIYZWQO&rh=i%3Amerchant-items&ie=UTF8&" target="_blank" title="Boutique Amazon">Amazon</a></cite>
+				<p>Tous les ouvrages présentés ci-dessous sont en vente en librairies (Furet, Fnac, etc.) et sur <cite><a href="https://www.amazon.fr/s/ref=sr_il_ti_merchant-items?me=A2T8IMQCIYZWQO&rh=i%3Amerchant-items&ie=UTF8&" target="_blank" title="Boutique Amazon">Amazon</a></cite>
 				</p>
 
 
@@ -37,7 +36,7 @@
 					</h4>
 						
 					<div class="floatR">
-						<img src="images/bibliography/education-jung.png" title="L'éducation selon Jung" alt="Image L'éducation selon Jung">
+						<img src="assets/images/bibliography/education-jung.png" title="L'éducation selon Jung" alt="Image L'éducation selon Jung">
 					</div>
 					
 					<p>
@@ -55,7 +54,7 @@
 						<br>Editions du Cénacle, 2018 (ISBN-13 : 978-2916537238)
 					</h4>
 						
-					<div class="floatL"><img src="images/bibliography/arriere-monde.png" title="L'Arrière-monde et l'inconcient neutre" alt="Image L'Arrière-monde"></div>
+					<div class="floatL"><img src="assets/images/bibliography/arriere-monde.png" title="L'Arrière-monde et l'inconcient neutre" alt="Image L'Arrière-monde"></div>
 					
 					<p>
 						<span class="dropcap">E</span>xiste-t-il un "arrière-monde" ? Peut-on y avoir accès ? De quelle nature est-il ? Les auteurs de cet essai, chercheurs en physique et en psychologie, tentent d'y répondre, en reprenant les travaux communs de Carl Gustav Jung et de Wolfgang Pauli, l'un des pères de la physique quantique. Ils découvrent un arrière monde "neutre", c'est-à-dire à la fois physique et psychique, et indifférent à la flèche du temps. La réalité de ce monde, ses lois, peut être approchée par la physique quantique, par la psychologie des profondeurs, mais aussi de manière corporelle à l'occasion de certains états modifiés de conscience lors desquelles cet arrière-monde "s'ouvre" pour apparaitre de manière très concrète, en modifiant l'environnement. Il devient alors possible d'y pénétrer, de l'éprouver par les sens. Cette étude nous conduit aux abords de la réalité, du visible et de l'invisible, en faisant le lien entre physique, psychologie, et alchimie. Elle s'inscrit à la suite du célèbre colloque de Cordoue qui avait réuni des scientifiques du monde entier (physiciens, psychologues, philosophes, chercheurs en neurosciences, en sciences des religions) pour tenter de comprendre ce qui relie les visions mystiques et les découvertes scientifiques. L'étude présente s'appuie aussi sur plusieurs témoignages de visions et d'expériences de cet "arrière monde" chez certains "visionnaires" comme Ueshiba Morihei, le soufi Ibn'Arabi (et Henri Corbin), ou encore Paracelse, C.G Jung, mais aussi de personnes "oridinaires", en les décrivant et en les analysant précisément, pour en expliquer le processus (Imaginatio vera) . Textes réunis par Bruno Traversi et Alexandre Mercier pour une approche transdisciplinaire. Avec une préface d'Antonio Sparzani, physicien théoricien à l'Institut national de Physique Nucléaire italien.
@@ -74,7 +73,7 @@
 					</h4>
 						
 					<div class="floatR">
-						<img src="images/bibliography/carnets-04.png" title="Les Carnets de Takemusu Aiki Vol. 4" alt="Image Les Carnets de Takemusu Aiki Vol. 4">
+						<img src="assets/images/bibliography/carnets-04.png" title="Les Carnets de Takemusu Aiki Vol. 4" alt="Image Les Carnets de Takemusu Aiki Vol. 4">
 					</div>
 					
 					<p>
@@ -93,7 +92,7 @@
 						<br>Editions du Cénacle, 2017 (ISBN-13 : 978-2916537214)
 					</h4>
 						
-					<div class="floatL"><img src="images/bibliography/carnets-03.png" title="Les Carnets de Takemusu Aiki Vol. 3" alt="Image Les Carnets de Takemusu Aiki Vol. 3"></div>
+					<div class="floatL"><img src="assets/images/bibliography/carnets-03.png" title="Les Carnets de Takemusu Aiki Vol. 3" alt="Image Les Carnets de Takemusu Aiki Vol. 3"></div>
 					
 					<p>
 						<span class="dropcap">U</span>ne étude complète sur le voyage initiatique de Ueshiba Morihei en compagnie de Deguchi Onisaburo en Mongolie.<br><br>
@@ -116,7 +115,7 @@
 					</h4>
 						
 					<div class="floatR">
-						<img src="images/bibliography/carnets-02.png" title="Les Carnets de Takemusu Aiki Vol. 2" alt="Image Les Carnets de Takemusu Aiki Vol. 2">
+						<img src="assets/images/bibliography/carnets-02.png" title="Les Carnets de Takemusu Aiki Vol. 2" alt="Image Les Carnets de Takemusu Aiki Vol. 2">
 					</div>
 					
 					<p>
@@ -138,7 +137,7 @@
 						</h4>	
 					
 					<div class="floatL">
-						<img src="images/bibliography/corps-inconscient.png" title="Le Corps inconcient" alt="Image Corp inconscient">
+						<img src="assets/images/bibliography/corps-inconscient.png" title="Le Corps inconcient" alt="Image Corp inconscient">
 					</div>
 					
 					<p>
@@ -164,7 +163,7 @@
 						</h4>	
 					
 					<div class="floatR">
-						<img src="images/bibliography/kojiki.png" title="Kojiki - Mythes choisis" alt="Image Kojiki">
+						<img src="assets/images/bibliography/kojiki.png" title="Kojiki - Mythes choisis" alt="Image Kojiki">
 					</div>
 					
 					<p>
@@ -192,7 +191,7 @@
 					</h4>
 						
 					<div class="floatL">
-						<img src="images/bibliography/takemusu-iii.png" title="Takemusu Aiki Vol. III" alt="Image Takemusu Aiki Vol. III">
+						<img src="assets/images/bibliography/takemusu-iii.png" title="Takemusu Aiki Vol. III" alt="Image Takemusu Aiki Vol. III">
 					</div>
 					
 					<p>
@@ -222,7 +221,7 @@
 					</h4>
 						
 					<div class="floatR">
-						<img src="images/bibliography/carnets-01.png" title="Les Carnets de Takemusu Aiki Vol. 1" alt="Image Les Carnets de Takemusu Aiki Vol. 1">
+						<img src="assets/images/bibliography/carnets-01.png" title="Les Carnets de Takemusu Aiki Vol. 1" alt="Image Les Carnets de Takemusu Aiki Vol. 1">
 					</div>
 					
 					<p>
@@ -259,7 +258,7 @@
 					</h4>
 						
 					<div class="floatL">
-						<img src="images/bibliography/takemusu-ii.png" title="Takemusu Aiki Vol. II" alt="Image Takemusu Aiki Vol. II">
+						<img src="assets/images/bibliography/takemusu-ii.png" title="Takemusu Aiki Vol. II" alt="Image Takemusu Aiki Vol. II">
 					</div>
 					
 					<p>
@@ -299,7 +298,7 @@
 					</h4>
 					
 					<div class="floatR">
-						<img src="images/bibliography/celui-qui.png" title="Celui qui unit le Ciel et la Terrre" alt="Image Celui qui unit le Ciel et la Terre">
+						<img src="assets/images/bibliography/celui-qui.png" title="Celui qui unit le Ciel et la Terrre" alt="Image Celui qui unit le Ciel et la Terre">
 					</div>
 						
 					<p>
@@ -330,7 +329,7 @@
 					</h4>
 						
 					<div class="floatL">
-						<img src="images/bibliography/takemusu-i.png" title="Takemusu Aiki Vol. I" alt="Image Takemusu Aiki Vol. I">
+						<img src="assets/images/bibliography/takemusu-i.png" title="Takemusu Aiki Vol. I" alt="Image Takemusu Aiki Vol. I">
 					</div>
 					
 					<p>

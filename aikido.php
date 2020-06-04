@@ -7,8 +7,8 @@
 	<meta name="author" content="Joffrey CHASSAT">
 	<link rel="shortcut icon" href="favicon.ico">
 		
-	<link href="style.css" rel="stylesheet" type="text/css" title="Style par défaut">
-	<script src="script.js"></script> 
+	<link href="assets/css/style.css" rel="stylesheet" type="text/css" title="Style par défaut">
+	<script src="assets/js/script.js"></script> 
 	
 	<title>Etude japonaise - Aikido</title>
 </head>
@@ -24,7 +24,7 @@
 
 			<h1 id="aikido">Aikido</h1>
 			
-			<div class="floatL"><img src="design/images/aikido.png" title="Calligraphie Aïkido" alt="Calligraphie Aïkido"></div>
+			<div class="floatL"><img src="assets/images/aikido.png" title="Calligraphie Aïkido" alt="Calligraphie Aïkido"></div>
 			
 			<p>
 				<span class="dropcap">L'</span>aikidô est un art martial japonais non compétitif.
@@ -56,7 +56,7 @@
 			</p>
 			
 			<figure class="center">
-				<img src="design/images/ueshiba_famille.png" title="Maitre Ueshiba et sa famille" alt="Photo Maitre Ueshiba et sa famille">
+				<img src="assets/images/ueshiba_famille.png" title="Maitre Ueshiba et sa famille" alt="Photo Maitre Ueshiba et sa famille">
 				<figcaption>Le fondateur, <span class="small_caps">Ueshiba</span> Morihei, avec sa famille</figcaption>
 			</figure>
 

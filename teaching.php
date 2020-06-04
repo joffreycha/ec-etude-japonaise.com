@@ -7,8 +7,8 @@
 	<meta name="author" content="Joffrey CHASSAT">
 	<link rel="shortcut icon" href="favicon.ico">
 		
-	<link href="style.css" rel="stylesheet" type="text/css" title="Style par défaut">
-	<script src="script.js"></script> 
+	<link href="assets/css/style.css" rel="stylesheet" type="text/css" title="Style par défaut">
+	<script src="assets/js/script.js"></script> 
 	
 	<title>Etude japonaise - Enseignement</title>
 </head>
@@ -27,7 +27,7 @@
 				<h5 id="ueshiba"><span class="small_caps">Ueshiba</span> Morihei</h5>
 
 					<div class="floatL">
-						<img src="images/teaching/portrait_ueshiba.png" title="UESHIBA Morihei" alt="Portrait de Ueshiba Moriheï">
+						<img src="assets/images/teaching/portrait_ueshiba.jpg" title="UESHIBA Morihei" alt="Portrait de Ueshiba Moriheï">
 					</div>
 							
 					<p>
@@ -49,7 +49,7 @@
 				<h5 id="hikitsuchi" class="clear_float"><span class="small_caps">Hikitsuchi</span> Michio</h5>
 
 					<div class="floatL">
-						<img src="images/teaching/portrait_hikitsuchi.png" title="HIKITSUCHI Michio" alt="Portrait de HIKITSUCHI Michio">
+						<img src="assets/images/teaching/portrait_hikitsuchi.jpg" title="HIKITSUCHI Michio" alt="Portrait de HIKITSUCHI Michio">
 					</div>
 					
 					<p>
@@ -74,7 +74,7 @@
 				<h5 id="bruno">Bruno <span class="small_caps">Traversi</span></h5>
 				
 					<div class="floatL">
-						<img src="images/teaching/portrait_bruno.png" title="Bruno TRAVERSI" alt="Portrait de Bruno Traversi">
+						<img src="assets/images/teaching/portrait_bruno.jpg" title="Bruno TRAVERSI" alt="Portrait de Bruno Traversi">
 					</div>
 			
 					<p>
@@ -95,7 +95,7 @@
 				<h5 id="clémence">Clémence <span class="small_caps">Janvre</span></h5>
 			
 					<div class="floatL">
-						<img src="images/teaching/portrait_clemence.png" title="Clémence JANVRE" alt="Portrait de Clémence Janvre">
+						<img src="assets/images/teaching/portrait_clemence.jpg" title="Clémence JANVRE" alt="Portrait de Clémence Janvre">
 					</div>
 				
 					<p>
@@ -110,7 +110,7 @@
 				<h5 id="bernard" class="clear_float">Bernard <span class="small_caps">Laurent</span></h5>
 			
 					<div class="floatL">
-						<img src="images/teaching/portrait_bernard.png" title="Bernard LAURENT" alt="Portrait de Bernard Laurent">
+						<img src="assets/images/teaching/portrait_bernard.jpg" title="Bernard LAURENT" alt="Portrait de Bernard Laurent">
 					</div>
 				
 						<p>
@@ -125,7 +125,7 @@
 				<h5 id="joffrey" class="clear_float">Joffrey <span class="small_caps">Chassat</span></h5>
 			
 					<div class="floatL">
-						<img src="images/teaching/portrait_joffrey.png" title="Joffrey CHASSAT" alt="Portrait de Joffrey Chassat">
+						<img src="assets/images/teaching/portrait_joffrey.jpg" title="Joffrey CHASSAT" alt="Portrait de Joffrey Chassat">
 					</div>
 				
 						<p>
@@ -140,7 +140,7 @@
 				<h5 id="olivier" class="clear_float">Olivier <span class="small_caps">Taffin</span></h5>
 			
 					<div class="floatL">
-						<img src="images/teaching/portrait_olivier.png" title="Olivier TAFFIN" alt="Portrait d'Olivier Taffin">
+						<img src="assets/images/teaching/portrait_olivier.jpg" title="Olivier TAFFIN" alt="Portrait d'Olivier Taffin">
 					</div>
 				
 						<p>

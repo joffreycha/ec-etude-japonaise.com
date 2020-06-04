@@ -1,4 +1,4 @@
-package ec.etudejaponaise.services.impl;
+package ec.etudejaponaise.services;
 
 import java.util.List;
 

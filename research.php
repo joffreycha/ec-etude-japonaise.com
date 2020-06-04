@@ -7,8 +7,8 @@
 	<meta name="author" content="Joffrey CHASSAT">
 	<link rel="shortcut icon" href="favicon.ico">
 		
-	<link href="style.css" rel="stylesheet" type="text/css" title="Style par défaut">
-	<script src="script.js"></script> 
+	<link href="assets/css/style.css" rel="stylesheet" type="text/css" title="Style par défaut">
+	<script src="assets/js/script.js"></script> 
 	
 	<title>Etude japonaise - Recherche</title>
 </head>
@@ -26,7 +26,7 @@
 		
 				<table class="research">	
 					<tr>
-						<td><img src="design/images/photo_recherche01.png" title="Universite de Bergame, Italie" alt="Photo Universite de Bergame, Italie"></td>
+						<td><img src="assets/images/photo_recherche01.png" title="Universite de Bergame, Italie" alt="Photo Universite de Bergame, Italie"></td>
 						
 						<td rowspan=3>L'Ecole d'<a href="aikido.php#aikido" title="Qu'est-ce que l'aikidô">Aikidô</a> est adossée à l'association <a href="https://correspondentia.blog/" target="_blank">Correspondentia Jung-Pauli du Nord</a>.<br><br>
 					
@@ -46,11 +46,11 @@
 					</tr>			
 					
 					<tr>
-						<td><img src="design/images/photo_recherche02.png" title="Séance de travail" alt="Séance de travail à Lens"></td>
+						<td><img src="assets/images/photo_recherche02.png" title="Séance de travail" alt="Séance de travail à Lens"></td>
 					</tr>
 					
 					<tr>	
-						<td><img src="design/images/photo_recherche03.png" title="Conférence à Nancy" alt="Conference à Nancy"></td>
+						<td><img src="assets/images/photo_recherche03.png" title="Conférence à Nancy" alt="Conference à Nancy"></td>
 					</tr>	
 						
 				</table>

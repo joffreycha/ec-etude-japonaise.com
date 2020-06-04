@@ -14,7 +14,7 @@ import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
 import ec.etudejaponaise.models.News;
-import ec.etudejaponaise.services.impl.NewService;
+import ec.etudejaponaise.services.NewService;
 
 @RestController
 @CrossOrigin

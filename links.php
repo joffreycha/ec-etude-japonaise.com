@@ -7,8 +7,8 @@
 	<meta name="author" content="Joffrey CHASSAT">
 	<link rel="shortcut icon" href="favicon.ico">
 		
-	<link href="style.css" rel="stylesheet" type="text/css" title="Style par défaut">
-	<script src="script.js"></script> 
+	<link href="assets/css/style.css" rel="stylesheet" type="text/css" title="Style par défaut">
+	<script src="assets/js/script.js"></script> 
 	
 	<title>Etude japonaise - Liens</title>
 </head>
@@ -25,21 +25,21 @@
 			<h1>Liens</h1>
 		
 				<h4>Livres AIKIDO - Takemusu Aiki</h4>
-					<div class="floatL"><a href="http://livres-aikido.blogspot.fr/" target="_blank"><img src="images/partners/livres-aikido.png" title="Livres AIKIDO - Takemusu Aiki" alt="aperçu site livres-aikido"></a></div>
+					<div class="floatL"><a href="http://livres-aikido.blogspot.fr/" target="_blank"><img src="assets/images/partners/livres-aikido.png" title="Livres AIKIDO - Takemusu Aiki" alt="aperçu site livres-aikido"></a></div>
 					<p>Blog qui regroupe les livres en rapport avec l'aikido de Ueshiba Morihei (et particulièrement son seul écrit <span class="italique">Takemusu Aiki</span>), et qui en propose une présentation détaillée.<br>
 					On y retrouve aussi bien des livres de Tamura Nobuyoshi, que des études autour de la pensée du fondateur ou sur la pensée japonaise qui permettent de mieux comprendre son art, tant sur le plan pratique que sur le plan théorique.</p>
 					<h3><a href="http://livres-aikido.blogspot.fr/" target="_blank">www.livres-aikido.blogspot.fr</a></h3>
 				
 				<hr>			
 				<h4>La Librairie du cercle</h4>
-					<div class="floatR"><a href="http://librairie-du-cercle.fr/" target="_blank"><img src="images/partners/librairieducercle.png" title="La Librairie du cercle" alt="logo La Librairie Circulaire"></a></div>
+					<div class="floatR"><a href="http://librairie-du-cercle.fr/" target="_blank"><img src="assets/images/partners/librairieducercle.png" title="La Librairie du cercle" alt="logo La Librairie Circulaire"></a></div>
 					<p>Les publications de La Librairie Circulaire visent à diffuser auprès d'un public francophone la langue japonaise et la richesse de sa culture dans la multiplicité de ses aspects tant traditionnelle que moderne, sociale, spirituelle ou philosophique.<br>
 					Les ouvrages sont en vente en librairies, sur Amazon, à la FNAC, Le furet du Nord, le groupe Decitre, etc. mais aussi les grandes libraires indépendantes, comme la librairie japonaise Junkudo à Paris, en France et en Europe.</p>
 					<h3><a href="http://librairie-du-cercle.fr/" target="_blank">www.librairie-du-cercle.fr</a></h3>
 					<br>
 				<hr>
 				<h4>Association Japon et Culture</h4>
-					<div class="floatL"><a href="http://www.japon-culture.com/" target="_blank"><img src="images/partners/japon-culture.png" title="Association Japon et Culture" alt="logo Association Japon et Culture"></a></div>
+					<div class="floatL"><a href="http://www.japon-culture.com/" target="_blank"><img src="assets/images/partners/japon-culture.png" title="Association Japon et Culture" alt="logo Association Japon et Culture"></a></div>
 					<p>L’Association Japon et Culture a pour objet de promouvoir la culture japonaise, elle propose dans le centre de Lille des cours de japonais accessibles à tous. L’association organise également le test de langue « Kanji Kentei » reconnu par le Ministère Japonais de l’Education (Monbushô)</p>
 					<h3><a href="http://www.japon-culture.com/" target="_blank">www.japon-culture.com</a></h3>
 					
@@ -63,7 +63,7 @@
 	-->					
 				<hr>
 				<h4>Everything... But Architecture</h4>
-					<div class="floatL"><a href="http://www.eba-architectes.com" target="_blank"><img src="images/partners/eba.jpg" title="EBA" alt="logo eba"></a></div>
+					<div class="floatL"><a href="http://www.eba-architectes.com" target="_blank"><img src="assets/images/partners/eba.jpg" title="EBA" alt="logo eba"></a></div>
 					<p>Site créé par trois étudiants en architecture à l’école de Lille. Ayant constitué un groupe à l’occasion de leur TPFE (travail personnel de fin d’études) pour le réaliser en commun. EBA est l’acronyme d’Everything... But Architecture : tout... mais l’architecture ou tout... sauf l’architecture. Pour eux, c’était l’occasion d’apprendre à travailler ensemble et de tester des méthodes de travail, en vue d’une possible collaboration professionnelle.</p>
 					<h3><a href="http://www.eba-architectes.com" target="_blank">www.eba-architectes.com</a></h3>
 				
@@ -84,7 +84,7 @@
 
 					<h3><a href="http://www.directory.conua.com/" target="_blank" title="annuaire gratuit"><img src="http://www.directory.conua.com/images/partners/logo/conua_directory.gif" width="80" height="15" alt="Annuaire Gratuit - Guide Web : Directory.Conua.com"></a></h3>
 
-					<h3><a href='http://les-plantes-medicinales.net/' target="_blank"><img src='http://www.aquadesign.be/im1.gif' alt="plante medicinales"></a><a href="http://www.aquadesign.be/cat1827.htm" target="_blank"><img src='http://www.aquadesign.be/im2.gif' alt="Blog Aïkido"></a></h3>
+					<h3><a href='http://les-plantes-medicinales.net/' target="_blank"><img src='http://www.aquaassets.be/im1.gif' alt="plante medicinales"></a><a href="http://www.aquaassets.be/cat1827.htm" target="_blank"><img src='http://www.aquaassets.be/im2.gif' alt="Blog Aïkido"></a></h3>
 
 					<h3><a href="http://www.l-internet-facile.com/hit.php?num=138901" target="_blank"><img src="http://www.l-internet-facile.com/im/lo88.jpg" width="88" height="31" alt="L'annuaire régional"></a></h3>
 

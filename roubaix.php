@@ -7,8 +7,8 @@
 	<meta name="author" content="Joffrey CHASSAT">
 	<link rel="shortcut icon" href="favicon.ico">
 		
-	<link href="style.css" rel="stylesheet" type="text/css" title="Style par défaut">
-	<script src="script.js"></script> 
+	<link href="assets/css/style.css" rel="stylesheet" type="text/css" title="Style par défaut">
+	<script src="assets/js/script.js"></script> 
 	
 	<title>Etude japonaise - Roubaix</title>
 </head>
@@ -24,13 +24,17 @@
 	
 			<table>
 				<tr>
-					<td class="lien_fb"><a class="lien_fb" href="https://www.facebook.com/aikido.roubaix" target="_blank">Suivre le dojo d'aikido et de yoga seitai de Roubaix sur facebook <img src="design/images/icoFB.gif" title="Facebook de Roubaix" alt="Icône Facebook"></a></td>
+					<td class="lien_fb"><a class="lien_fb" href="https://www.facebook.com/aikido.roubaix" target="_blank">Suivre le dojo d'aikido et de yoga seitai de Roubaix sur facebook <img src="assets/images/icoFB.gif" title="Facebook de Roubaix" alt="Icône Facebook"></a></td>
 					<!--<td class="lien_fb"><a class="lien_fb" href="https://www.facebook.com/events/1520011684882281/" target="_blank">Le club de yoga de Roubaix sur facebook <img src="images/icoFB.gif" title="Facebook de Roubaix" alt="Icône Facebook"></a></td>	-->
 				</tr>
 			</table>
 			
 
 			<h1 id="roubaix">Roubaix</h1>
+
+				<div class="center">
+					<img src="assets/images/courses/roubaix.jpg" title="Roubaix" alt="Photo aikido roubaix">
+				</div>		
 
 				<iframe class="floatR" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2527.7909529860003!2d3.172191096949864!3d50.68670522889211!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c328f26d4113bb%3A0x3229cc454296db35!2sEcole%20d&#39;Aikido%20et%20de%20Yoga%20de%20Roubaix!5e0!3m2!1sfr!2sfr!4v1580234272421!5m2!1sfr!2sfr" width="600" height="300" frameborder="0" style="border:0;" allowfullscreen=""></iframe>
 
@@ -49,10 +53,6 @@
 
 
 				<h2>Horaires des cours d'aikidô</h2>
-
-					<div class="floatR">
-						<img src="design/images/photo_aikido.png" title="Roubaix" alt="Photo aikido roubaix">
-					</div>		
 
 					<ul>
 						<span class="bold">Lundi :</span>

@@ -7,8 +7,8 @@
 	<meta name="author" content="Joffrey CHASSAT">
 	<link rel="shortcut icon" href="favicon.ico">
 		
-	<link href="style.css" rel="stylesheet" type="text/css" title="Style par défaut">
-	<script src="script.js"></script> 
+	<link href="assets/css/style.css" rel="stylesheet" type="text/css" title="Style par défaut">
+	<script src="assets/js/script.js"></script> 
 	
 	<title>Etude japonaise - Stages</title>
 </head>
@@ -25,7 +25,7 @@
 			<h1 id="stages">Stages et conférences à venir</h1>
 		
 				<div class="center">
-					<img src="images/design/conference.png" title="Maitre Ueshiba en train de faire un cours" alt="Photo Maitre Ueshiba faisant un cours">
+					<img src="assets/images/conference.png" title="Maitre Ueshiba en train de faire un cours" alt="Photo Maitre Ueshiba faisant un cours">
 				</div>
 		
 
@@ -76,7 +76,7 @@
 					
 				<h2>Séance découverte d'aikidô à <a href="roubaix.php#roubaix">Roubaix</a> le vendredi 12 octobre de 19h à 21h</h2>
 				
-				<div class="floatR"><img src="images/news/reprise.png" title="Initiaton aïkido" alt="Découverte présentation aikido"></div>
+				<div class="floatR"><img src="assets/images/news/reprise.png" title="Initiaton aïkido" alt="Découverte présentation aikido"></div>
 				
 				<p>Venez tester gratuitement l'aikidô, discipline japonaise fondée au milieu du 20e siècle, aujourd'hui l'un des arts martiaux les plus pratiqués en France !
 					<br><br>
@@ -157,7 +157,7 @@
 					<a href="https://goo.gl/maps/edu9pFkVWfN2" target="_blank">voir le plan</a>
 				</p>
 				
-				<div class="flottantR"><img src="images/stages/brest.png" title="Le château de Brest" alt="Photo chateau de Brest"></div>
+				<div class="flottantR"><img src="assets/images/stages/brest.png" title="Le château de Brest" alt="Photo chateau de Brest"></div>
 				
 				<p>
 					Comme chaque année, lors du séminaire de Brest, nous alternons études pratiques et études théoriques autour de <a href="bibliography.php#takemusuI">Takemusu Aiki</a>, le livre que le fondateur de l'aikido a écrit à la fin de sa vie. Notre approche des textes de Ueshiba se fait à partir des études développées par Wolfgang Pauli, l'un des pères de la physique quantique, et de Carl Gustav Jung, le fondateur de la psychologie des profondeurs.<br>

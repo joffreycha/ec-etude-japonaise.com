@@ -9,7 +9,8 @@
 		<li><a href="teaching.php" title="Les enseignants, du fondateur à nos jours">Enseignement</a></li><!-- n1 -->
 
 		<li><a href="#" title="Les dojos de l'école">Cours</a><!-- n1 -->
-			<ul>
+			<ul>				
+				<li><a href="lille.php">Lille</a></li><!-- n2 -->
 				<li><a href="lens.php">Lens</a></li><!-- n2 -->
 				<li><a href="roubaix.php"> Roubaix</a></li><!-- n2 -->
 				<li><a href="brest.php">Brest</a></li><!-- n2 -->

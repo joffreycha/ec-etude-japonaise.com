@@ -7,8 +7,8 @@
 	<meta name="author" content="Joffrey CHASSAT">
 	<link rel="shortcut icon" href="favicon.ico">
 		
-	<link href="style.css" rel="stylesheet" type="text/css" title="Style par défaut">
-	<script src="script.js"></script> 
+	<link href="assets/css/style.css" rel="stylesheet" type="text/css" title="Style par défaut">
+	<script src="assets/js/script.js"></script> 
 	
 	<title>Etude japonaise - Compte rendus d'expériences</title>
 </head>
@@ -34,7 +34,7 @@
 				<h6>Compte rendu d'expérience japonaise par Bruno Traversi</h6>
 				
 				<div class="center">
-					<img src="images/experiences/ajikan01.png" title="Les Carnets de Takemusu Aiki Vol. 4" alt="Image Les Carnets de Takemusu Aiki Vol. 4">
+					<img src="assets/images/experiences/ajikan01.png" title="Les Carnets de Takemusu Aiki Vol. 4" alt="Image Les Carnets de Takemusu Aiki Vol. 4">
 				</div>
 				
 				<p>
@@ -51,7 +51,7 @@
 				</p>
 				
 				<div class="center">
-					<img src="images/experiences/ajikan02.png" title="Les Carnets de Takemusu Aiki Vol. 4" alt="Image Les Carnets de Takemusu Aiki Vol. 4">
+					<img src="assets/images/experiences/ajikan02.png" title="Les Carnets de Takemusu Aiki Vol. 4" alt="Image Les Carnets de Takemusu Aiki Vol. 4">
 				</div>
 				
 				<p>
@@ -66,7 +66,7 @@
 				</p>
 				
 				<div class="center">
-					<img src="images/experiences/ajikan03.png" title="Les Carnets de Takemusu Aiki Vol. 4" alt="Image Les Carnets de Takemusu Aiki Vol. 4">
+					<img src="assets/images/experiences/ajikan03.png" title="Les Carnets de Takemusu Aiki Vol. 4" alt="Image Les Carnets de Takemusu Aiki Vol. 4">
 				</div>
 				
 				<p>
@@ -74,11 +74,11 @@
 				</p>
 				
 				<div class="center">
-					<img src="images/experiences/ajikan04.png" title="Les Carnets de Takemusu Aiki Vol. 4" alt="Image Les Carnets de Takemusu Aiki Vol. 4">
+					<img src="assets/images/experiences/ajikan04.png" title="Les Carnets de Takemusu Aiki Vol. 4" alt="Image Les Carnets de Takemusu Aiki Vol. 4">
 				</div>
 
 				<div class="floatL">
-					<img src="images/experiences/ajikan05.png" title="Les Carnets de Takemusu Aiki Vol. 4" alt="Image Les Carnets de Takemusu Aiki Vol. 4">
+					<img src="assets/images/experiences/ajikan05.png" title="Les Carnets de Takemusu Aiki Vol. 4" alt="Image Les Carnets de Takemusu Aiki Vol. 4">
 				</div>
 				
 				<p>
@@ -95,7 +95,7 @@
 				</p>
 
 				<div class="center">
-					<img src="images/experiences/ajikan06.png" title="Les Carnets de Takemusu Aiki Vol. 4" alt="Image Les Carnets de Takemusu Aiki Vol. 4">
+					<img src="assets/images/experiences/ajikan06.png" title="Les Carnets de Takemusu Aiki Vol. 4" alt="Image Les Carnets de Takemusu Aiki Vol. 4">
 				</div>
 
 
@@ -103,7 +103,7 @@
 				<h4>Méditation pour polir l'esprit</h4>
 				
 				<div class="floatL">
-					<img src="images/experiences/ajikan07.png" title="Les Carnets de Takemusu Aiki Vol. 4" alt="Image Les Carnets de Takemusu Aiki Vol. 4">
+					<img src="assets/images/experiences/ajikan07.png" title="Les Carnets de Takemusu Aiki Vol. 4" alt="Image Les Carnets de Takemusu Aiki Vol. 4">
 				</div>
 				
 				<blockquote>
@@ -144,11 +144,11 @@
 				<h6>Compte rendu d'expérience japonaise par Bruno Traversi</h6>	
 				
 				<div class="center">
-					<img src="images/experiences/aikido_zen_nara01.png" title="Les Carnets de Takemusu Aiki Vol. 4" alt="Image Les Carnets de Takemusu Aiki Vol. 4">
+					<img src="assets/images/experiences/aikido_zen_nara01.png" title="Les Carnets de Takemusu Aiki Vol. 4" alt="Image Les Carnets de Takemusu Aiki Vol. 4">
 				</div>
 
 				<div class="floatL">
-					<img src="images/experiences/aikido_zen_nara02.png" title="Les Carnets de Takemusu Aiki Vol. 4" alt="Image Les Carnets de Takemusu Aiki Vol. 4">
+					<img src="assets/images/experiences/aikido_zen_nara02.png" title="Les Carnets de Takemusu Aiki Vol. 4" alt="Image Les Carnets de Takemusu Aiki Vol. 4">
 				</div>
 					
 				<p>
@@ -156,7 +156,7 @@
 				</p>
 
 				<div class="center">
-					<img src="images/experiences/aikido_zen_nara03.png" title="Les Carnets de Takemusu Aiki Vol. 4" alt="Image Les Carnets de Takemusu Aiki Vol. 4">
+					<img src="assets/images/experiences/aikido_zen_nara03.png" title="Les Carnets de Takemusu Aiki Vol. 4" alt="Image Les Carnets de Takemusu Aiki Vol. 4">
 				</div>
 				
 				<p class="page_up"><a href="#header">haut de page</a></p>
@@ -173,11 +173,11 @@
 				<h6>Compte rendu d'expérience japonaise par Bruno Traversi</h6>
 				
 				<div class="center">
-					<img src="images/experiences/kagura01.png" title="Les Carnets de Takemusu Aiki Vol. 4" alt="Image Les Carnets de Takemusu Aiki Vol. 4">
+					<img src="assets/images/experiences/kagura01.png" title="Les Carnets de Takemusu Aiki Vol. 4" alt="Image Les Carnets de Takemusu Aiki Vol. 4">
 				</div>
 				
 				<div class="floatL">
-					<img src="images/experiences/kagura02.png" title="Les Carnets de Takemusu Aiki Vol. 4" alt="Image Les Carnets de Takemusu Aiki Vol. 4">
+					<img src="assets/images/experiences/kagura02.png" title="Les Carnets de Takemusu Aiki Vol. 4" alt="Image Les Carnets de Takemusu Aiki Vol. 4">
 				</div>
 				
 				<p>
@@ -192,15 +192,15 @@
 				</p>
 
 				<div class="center">
-					<img src="images/experiences/kagura03.png" title="Les Carnets de Takemusu Aiki Vol. 4" alt="Image Les Carnets de Takemusu Aiki Vol. 4">
+					<img src="assets/images/experiences/kagura03.png" title="Les Carnets de Takemusu Aiki Vol. 4" alt="Image Les Carnets de Takemusu Aiki Vol. 4">
 				</div>
 
 				<div class="center">
-					<img src="images/experiences/kagura04.png" title="Les Carnets de Takemusu Aiki Vol. 4" alt="Image Les Carnets de Takemusu Aiki Vol. 4">
+					<img src="assets/images/experiences/kagura04.png" title="Les Carnets de Takemusu Aiki Vol. 4" alt="Image Les Carnets de Takemusu Aiki Vol. 4">
 				</div>
 
 				<div class="center">
-					<img src="images/experiences/kagura05.png" title="Les Carnets de Takemusu Aiki Vol. 4" alt="Image Les Carnets de Takemusu Aiki Vol. 4">
+					<img src="assets/images/experiences/kagura05.png" title="Les Carnets de Takemusu Aiki Vol. 4" alt="Image Les Carnets de Takemusu Aiki Vol. 4">
 				</div>
 
 				<p>
@@ -210,7 +210,7 @@
 				</p>
 				
 				<div class="center">
-					<img src="images/experiences/kagura06.png" title="Les Carnets de Takemusu Aiki Vol. 4" alt="Image Les Carnets de Takemusu Aiki Vol. 4">
+					<img src="assets/images/experiences/kagura06.png" title="Les Carnets de Takemusu Aiki Vol. 4" alt="Image Les Carnets de Takemusu Aiki Vol. 4">
 				</div>	
 
 
@@ -233,7 +233,7 @@
 				</p> 
 				
 				<div class="center">
-					<img src="images/experiences/kagura07.png" title="Les Carnets de Takemusu Aiki Vol. 4" alt="Image Les Carnets de Takemusu Aiki Vol. 4">
+					<img src="assets/images/experiences/kagura07.png" title="Les Carnets de Takemusu Aiki Vol. 4" alt="Image Les Carnets de Takemusu Aiki Vol. 4">
 				</div>
 				
 				<p>
@@ -241,7 +241,7 @@
 				</p>
 
 				<div class="center">
-					<img src="images/experiences/kagura08.png" title="Les Carnets de Takemusu Aiki Vol. 4" alt="Image Les Carnets de Takemusu Aiki Vol. 4">
+					<img src="assets/images/experiences/kagura08.png" title="Les Carnets de Takemusu Aiki Vol. 4" alt="Image Les Carnets de Takemusu Aiki Vol. 4">
 				</div>
 
 				<p class="page_up"><a href="#header">haut de page</a></p>

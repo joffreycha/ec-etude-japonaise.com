@@ -7,8 +7,8 @@
 	<meta name="author" content="Joffrey CHASSAT">
 	<link rel="shortcut icon" href="favicon.ico">
 	
-	<link href="style.css" rel="stylesheet" type="text/css" title="Style par défaut">
-	<script src="script.js"></script> 
+	<link href="assets/css/style.css" rel="stylesheet" type="text/css" title="Style par défaut">
+	<script src="assets/js/script.js"></script> 
 	
 	<title>Etude japonaise - Actualite</title>
 </head>
@@ -32,7 +32,7 @@
 						
 						<!-- Si il y a une image -->
 						<!-- <tr><td>contenu_news</td>
-						<td class="image_news"><img src="images/news/" title="" alt=""></td></tr>
+						<td class="image_news"><img src="assets/images/news/" title="" alt=""></td></tr>
 						Sinon -->
 						<!-- <tr><td colspan="2">contenu_news</td></tr>-->
 					
@@ -59,7 +59,7 @@
 							Selon Ueshiba, les phénomènes de possession sont au principe des « kami-waza » [« techniques divines » ou « techniques de l’esprit »] qui se produisent dans le budō et la danse kagura de Ueshiba. Sentiment de dépossession de soi, sensation que le corps bouge de lui-même contre sa propre volonté (le corps comme devenant un « shintai » - l’habitacle de l’esprit), etc. constituent, selon Ueshiba, les bases de la gestuelle de l‘aikidō et des kagura. Pendant le stage, nous comparerons ces états modifiés de conscience (EMC) à ceux de l’hypnose.
 							<br><br>
 						
-						<td class="image_news"><img src="images/news/brest2019.png" title="Deguchi Onisaburo et Ueshiba Moriehi lors de l'inauguration de l'association pour le budo authentique" alt="Photo de Deguchi Onisaburo et Ueshiba Moriehi lors de l'inauguration de l'association pour le budo authentique">
+						<td class="image_news"><img src="assets/images/news/brest2019.png" title="Deguchi Onisaburo et Ueshiba Moriehi lors de l'inauguration de l'association pour le budo authentique" alt="Photo de Deguchi Onisaburo et Ueshiba Moriehi lors de l'inauguration de l'association pour le budo authentique">
 						<br><br>
 						<span class="underline">Le stage est animé par</span> : <br><br>
 						<span class="bold">Bruno Traversi</span>, diplômé de l'Aikikai de Tokyo, responsable de la traduction de <cite><a href="bibliography.php#takemusuI" title="Takemusu Aiki volume 1">Takemusu Aiki</a></cite>, chercheur au I3SP de l'Université Paris V et auteur de <cite><a href="bibliography.php#corps_inconscient">Le Corps inconscient</a></cite> (L'Harmattan)<br>
@@ -123,7 +123,7 @@
 						Stations V'Lille "Alfred Mongy" ou "Charles de Gaulle"<br>
 						<a href="https://goo.gl/maps/Y7euE" target="_blank">voir le plan</a>					
 						</td>
-						<td class="image_news"><img src="images/news/reprise.png" title="Initiaon aïkido" alt="Découverte Initiaton à l'aikido"></td></tr>
+						<td class="image_news"><img src="assets/images/news/reprise.png" title="Initiaon aïkido" alt="Découverte Initiaton à l'aikido"></td></tr>
 						
 					<!--DEBUT NEWS-->
 						<tr><td class="bordure" colspan="2"><span class="italic">Actualité du 4 septembre 2018</span></td></tr>
@@ -212,14 +212,14 @@
 						Ueshiba, en montrant comment ils s'incarnent dans le geste.
 						<br><br>
 						<a href="docs/stages/Conference_Roubaix_2014.pdf" target="_blank">Voir le programme en pdf</a></td>
-						<td class="image_news"><img src="images/news/Ueshiba_ki.png" title="" alt=""></td></tr>
+						<td class="image_news"><img src="assets/images/news/Ueshiba_ki.png" title="" alt=""></td></tr>
 						
 					<!--DEBUT NEWS-->
 						<tr><td class="bordure" colspan="2"><span class="italic">Actualité du 26 août 2013</span></td></tr>
 						
 					<!-- Si il y a une image -->
 						<tr><td><span class="bold">Le dossier d'inscription pour l'année 2013-2014</span> est téléchargeable <a href="docs/dossier_inscription_2013-2014.pdf" target="_blank">ici</a>.<br><br>Chaque membre recevra lors de son inscription un exemplaire des <a href="bibliography.php?#carnets">Carnets de Takemusu Aiki Volume 1</a>, livre regroupant des articles d'étude fondamentale sur la pensée du fondateur de l'aikidô, écrits par des membres de l'école.</td>
-						<td class="image_news"><img src="images/news/mini-carnet-01.png" title="Carnets de Takemusu Aiki Vol.1" alt="Carnets de Takemusu Aiki Vol.1"></td></tr>
+						<td class="image_news"><img src="assets/images/news/mini-carnet-01.png" title="Carnets de Takemusu Aiki Vol.1" alt="Carnets de Takemusu Aiki Vol.1"></td></tr>
 						
 					<!--DEBUT NEWS-->
 						<tr><td class="bordure" colspan="2"><span class="italic">Actualité du 25 août 2013</span></td></tr>
@@ -259,7 +259,7 @@
 						<br><br>
 						<a href="docs/stages/JE_ueshiba_2012_depliant.pdf" target="_blank">Voir le programme complet en pdf</a>
 						</td>
-						<td class="image_news"><a href="docs/stages/JE_ueshiba_2012_depliant.pdf" target="_blank"><img src="images/news/affiche_JE_2012.jpg" title="Journée d'étude Ueshiba" alt="Affiche de la journée d'étude"></a></td></tr>
+						<td class="image_news"><a href="docs/stages/JE_ueshiba_2012_depliant.pdf" target="_blank"><img src="assets/images/news/affiche_JE_2012.jpg" title="Journée d'étude Ueshiba" alt="Affiche de la journée d'étude"></a></td></tr>
 						
 					<!--DEBUT NEWS-->
 						<tr><td class="bordure" colspan="2"><span class="italic">Actualité du 8 juin 2012</span></td></tr>
@@ -283,10 +283,10 @@
 						pour celui qui veut enseigner l'art de O Sensei.
 						<br><br>
 						<a href="docs/stages/Stage_Brest_2012.pdf" target="_blank">Voir le programme complet en pdf</a></td>
-						<td class="image_news"><a href="docs/Stage_Brest_2012.pdf" target="_blank"><img src="images/news/brest_2012.png" title="" alt=""></a></td></tr>
+						<td class="image_news"><a href="docs/Stage_Brest_2012.pdf" target="_blank"><img src="assets/images/news/brest_2012.png" title="" alt=""></a></td></tr>
 					
 					<!--DEBUT NEWS-->
-						<tr><td class="bordure" colspan="2"><span class="italic">Actualité du 5 juilllet 2008</span></td></tr>
+						<tr><td class="bordure" colspan="2"><span class="italic">Actualité du 5 juillet 2008</span></td></tr>
 						
 						<tr><td colspan="2"><span class="bold">Conférence « Théorie de la Paix chez Morihei UESHIBA », par Bruno TRAVERSI<br>
 						Le mercredi 29 octobre à 18h</span>
@@ -301,7 +301,7 @@
 						
 						Contact : Verena DENRY, chargée de mission du Service des Relations Européennes, Internationales et Transfrontalière<br>
 						e-mail. : vdenry@mairie-nancy.fr</td>
-						<td class="image_news"><img src="images/news/" title="" alt=""></td></tr>
+						<td class="image_news"><img src="assets/images/news/" title="" alt=""></td></tr>
 						
 					</table>
 				</div>

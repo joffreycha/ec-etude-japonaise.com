@@ -7,8 +7,8 @@
 	<meta name="author" content="Joffrey CHASSAT">
 	<link rel="shortcut icon" href="favicon.ico">
 		
-	<link href="style.css" rel="stylesheet" type="text/css" title="Style par défaut">
-	<script src="script.js"></script> 
+	<link href="assets/css/style.css" rel="stylesheet" type="text/css" title="Style par défaut">
+	<script src="assets/js/script.js"></script> 
 	
 	<title>Etude japonaise - Nous contacter</title>
 </head>
@@ -40,12 +40,12 @@
 		</p>
 
 		<div class="center">
-			<a href="http://www.facebook.com/profile.php?id=100002840243649" target="_about_blank"><img src="images/design/logo_facebook.png" title="Suivre l'école d'aikido sur Facebook" alt="Logo Facebook"></a>
+			<a href="http://www.facebook.com/profile.php?id=100002840243649" target="_about_blank"><img src="assets/images/logo_facebook.png" title="Suivre l'école d'aikido sur Facebook" alt="Logo Facebook"></a>
 		</div>
 		<br><br>
 		
 		<div class="center">
-			<img src="images/design/photo_contact.png" title="Photo contacter l'ecole d'aikido" alt="Photo contacter l'ecole d'aikido">
+			<img src="assets/images/photo_contact.png" title="Photo contacter l'ecole d'aikido" alt="Photo contacter l'ecole d'aikido">
 		</div>
 		<br>
 			

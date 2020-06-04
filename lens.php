@@ -7,8 +7,8 @@
 	<meta name="author" content="Joffrey CHASSAT">
 	<link rel="shortcut icon" href="favicon.ico">
 		
-	<link href="style.css" rel="stylesheet" type="text/css" title="Style par défaut">
-	<script src="script.js"></script> 
+	<link href="assets/css/style.css" rel="stylesheet" type="text/css" title="Style par défaut">
+	<script src="assets/js/script.js"></script> 
 	
 	<title>Etude japonaise - Lens</title>
 </head>
@@ -23,11 +23,15 @@
 		<section class="bloc_content">
 
 			<p class="lien_fb">
-				<a href="http://www.facebook.com/profile.php?id=100002892683949" target="_blank">Suivre le club de Lens sur facebook <img src="design/images/icoFB.gif" title="Facebook de Lens" alt="Icone Facebook"></a>
+				<a href="http://www.facebook.com/profile.php?id=100002892683949" target="_blank">Suivre le club de Lens sur facebook <img src="assets/images/icoFB.gif" title="Facebook de Lens" alt="Icone Facebook"></a>
 			</p>
 			
 			<h1 id="lens">Lens</h1>
-				
+
+				<div class="center">
+					<img src="assets/images/courses/lens.jpg" title="Dojo Municipal de Lens" alt="Photo Dojo de Lens">
+				</div>
+
 				<iframe class="floatR" src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d635.4487258904259!2d2.8054485164741765!3d50.42629278811899!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e0!3m2!1sfr!2sfr!4v1580235251317!5m2!1sfr!2sfr" width="600" height="300" frameborder="0" style="border:0;" allowfullscreen=""></iframe>
 
 				<p>
@@ -43,9 +47,7 @@
 					<a href="docs/courses/dossier_inscription_2018-2019.pdf" target="_blank">Télécharger le dossier d'inscription 2020-2021</a> (à compléter et à remettre directement au professeur)
 				</p>
 				
-				<div class="floatR">
-					<img src="design/images/dojo_lens.png" title="Dojo Municipal de Lens" alt="Photo Dojo de Lens">
-				</div>
+
 				
 
 
@@ -77,7 +79,7 @@
 				</p>
 
 				<div class="center">
-					<img src="design/images/photo_enfants.png" title="Enfants pratiquant l'aïkidô" alt="Enfants pratiquant l'aïkidô">
+					<img src="assets/images/courses/" title="Enfants pratiquant l'aïkidô" alt="Enfants pratiquant l'aïkidô">
 				</div>
 			
 				<p class="page_up"><a href="#header">haut de page</a></p>

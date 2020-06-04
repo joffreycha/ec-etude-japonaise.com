@@ -5,10 +5,10 @@
 	<meta name="description" content="Etude japonaise est une école d'aikido qui propose une approche à la fois physique et spirituelle des cultures du Japon. Enseignement de l'aikidô et du seitai (forme de yoga), étude des textes du fondateur Morihei Ueshiba">
 	<meta name="keywords" content="presentation,acceuil,ecole,club,etude,cours,entrainement,ascese,japonaise,japonais,japon,aikido,ki,chi,energie,taoisme,esprit,spirituel,spirituelle,âme,technique,corporelle,seitai,yoga,katsugen,undo,harmonie,bo,noguchi,haruchika,dojo,nord,roubaix,lens,universite,fac,faculte,recherche,geste,respiration,spontané,corps,structure,insconscient,sensei,morihei,ueshiba,voie,traversi,bruno,fondateur,ffab,takemusu,aiki,paix,art,martial,martiaux,traditionnel,kagura,mai,danse,bu,budo,edition,cenacle,psychique,psyche," lang="fr">
 	<meta name="author" content="Joffrey CHASSAT">
-	<link rel="shortcut icon" href="design/favicon.ico">
+	<link rel="shortcut icon" href="assets/favicon.ico">
 	
-	<link href="style.css" rel="stylesheet" type="text/css" title="Style par défaut">
-	<script src="script.js"></script> 
+	<link href="assets/css/style.css" rel="stylesheet" type="text/css" title="Style par défaut">
+	<script src="assets/js/script.js"></script> 
 	
 	<title>Etude japonaise - Ecole d'Aikido et de Yoga Seitai</title>
 </head>
@@ -24,7 +24,7 @@
 			<h1>Bienvenue sur le site de l'Ecole d'Aikido</h1>
 			
 			<div class="floatR">
-				<img src="design/images/photo_accueil.png" title="Photo d'une technique d'aikido" alt="Photo d'une technique d'aikido">
+				<img src="assets/images/photo_accueil.png" title="Photo d'une technique d'aikido" alt="Photo d'une technique d'aikido">
 			</div>
 			
 			<p>
@@ -45,7 +45,7 @@
 			</p>
 			
 			<div class="center">
-				<img src="design/images/photo_accueil2.png" title="Conférence à Lille3" alt="Photo Conférence Lille3">
+				<img src="assets/images/photo_accueil2.png" title="Conférence à Lille3" alt="Photo Conférence Lille3">
 			</div>
 			
 			<p class="page_up"><a href="#header">haut de page</a></p>

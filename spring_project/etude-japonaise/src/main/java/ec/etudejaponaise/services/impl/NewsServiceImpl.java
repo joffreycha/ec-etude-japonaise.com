@@ -8,6 +8,7 @@ import org.springframework.stereotype.Service;
 
 import ec.etudejaponaise.models.News;
 import ec.etudejaponaise.repositories.NewsRepository;
+import ec.etudejaponaise.services.NewService;
 
 @Service
 public class NewsServiceImpl implements NewService {

@@ -7,8 +7,8 @@
 	<meta name="author" content="Joffrey CHASSAT">
 	<link rel="shortcut icon" href="favicon.ico">
 		
-	<link href="style.css" rel="stylesheet" type="text/css" title="Style par défaut">
-	<script src="script.js"></script> 
+	<link href="assets/css/style.css" rel="stylesheet" type="text/css" title="Style par défaut">
+	<script src="assets/js/script.js"></script> 
 	
 	<title>Etude japonaise - Partenaires</title>
 </head>
@@ -29,7 +29,7 @@
 					<h2>La Librairie du cercle</h2>
 
 						<div class="floatL">
-							<a href="http://librairie-du-cercle.fr/" target="_blank"><img src="images/partners/librairieducercle.png" title="Le site de la Librairie Circulaire" alt="Librairie du cercle"></a>
+							<a href="http://librairie-du-cercle.fr/" target="_blank"><img src="assets/images/partners/librairieducercle.png" title="Le site de la Librairie Circulaire" alt="Librairie du cercle"></a>
 						</div>
 						
 						<p>
@@ -58,7 +58,7 @@
 					<h2>Livres AIKIDO - Takemusu Aiki</h2>
 						
 						<div class="floatL">
-							<a href="http://livres-aikido.blogspot.fr/" target="_blank"><img src="images/partners/livres-aikido.png" title="Livres AIKIDO - Takemusu Aiki" alt="aperçu site livres-aikido"></a>
+							<a href="http://livres-aikido.blogspot.fr/" target="_blank"><img src="assets/images/partners/livres-aikido.png" title="Livres AIKIDO - Takemusu Aiki" alt="aperçu site livres-aikido"></a>
 						</div>
 						
 						<p>
@@ -76,7 +76,7 @@
 					<h2>Correspondentia – Association Jung-Pauli du Nord</h2>
 						
 						<div class="floatL"><a href="https://correspondentia.blog/" target="_blank">
-							<img src="images/partners/correspondentia.png" title="Livres AIKIDO - Takemusu Aiki" alt="aperçu site livres-aikido"></a>
+							<img src="assets/images/partners/correspondentia.png" title="Livres AIKIDO - Takemusu Aiki" alt="aperçu site livres-aikido"></a>
 						</div>
 						
 						<p>
@@ -94,7 +94,7 @@
 					<h2>Japon & Culture</h2>
 
 						<div class="floatL">
-							<a href="http://www.japon-culture.com/" target="_blank"><img src="images/partners/japon-culture.png" title="Le site de l'association" alt="Association Japon & Culture"></a>
+							<a href="http://www.japon-culture.com/" target="_blank"><img src="assets/images/partners/japon-culture.png" title="Le site de l'association" alt="Association Japon & Culture"></a>
 						</div>
 						
 						<p>

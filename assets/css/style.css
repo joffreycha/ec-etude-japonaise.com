@@ -9,7 +9,7 @@
 
 body
 {
-	/*background: #D7C1CB url("images/design/bg.gif") repeat left top fixed;/*fond dégradé*/
+	/*background: #D7C1CB url("images/assets/bg.gif") repeat left top fixed;/*fond dégradé*/
 	
 	/*
 	background-color: #DCDEE0;/*light grey*/
@@ -49,7 +49,7 @@ header
 
 header #banner
 {
-	background-image: url('design/images/banner.jpg');
+	background-image: url('assets/images/banner.jpg');
 	background-repeat: no-repeat;
 
 }
@@ -79,7 +79,7 @@ header h1
 #nav {
 	margin: 0;
 	padding: 7px 6px 0;
-	background: #7D7D7D url(images/design/gradient.png) repeat-x 0 -110px; /*gris foncé*/
+	background: #7D7D7D url(assets/images/gradient.png) repeat-x 0 -110px; /*gris foncé*/
 	line-height: 100%;
 		border-radius: 2em;
 		-webkit-border-radius: 2em;
@@ -110,14 +110,14 @@ header h1
 }
 
 #nav a:hover {
-	background: #7D7D7D url(images/design/gradient.png) repeat-x 0 -40px;
+	background: #7D7D7D url(assets/images/gradient.png) repeat-x 0 -40px;
 	color: #444444;
 }
 
 /* main level link hover */
 #nav li:hover > a
 {
-	background: #666666 url(images/design/gradient.png) repeat-x 0 -40px;
+	background: #666666 url(assets/images/gradient.png) repeat-x 0 -40px;
 	color: #444444;
 	border-top: solid 0px #F8F8F8;
 		-webkit-box-shadow: 0 1px 1px rgba(0,0,0, .2);
@@ -128,7 +128,7 @@ header h1
 /*Pour IE*/
 #nav li.sfhover > a
 {
-	background: #666666 url(images/design/gradient.png) repeat-x 0 -40px;
+	background: #666666 url(assets/images/gradient.png) repeat-x 0 -40px;
 	color: #444444;
 	border-top: solid 0px #F8F8F8;
 		-webkit-box-shadow: 0 1px 1px rgba(0,0,0, .2);
@@ -158,7 +158,7 @@ header h1
 	
 #nav ul a:hover
 {
-	background: #0078FF url(images/design/gradient.png) repeat-x 0 -100px !important;
+	background: #0078FF url(assets/images/gradient.png) repeat-x 0 -100px !important;
 	color: #FFFFFF !important;
 	-webkit-border-radius: 0;
 	-moz-border-radius: 0;
@@ -167,7 +167,7 @@ header h1
 /*Pour IE*/
 #nav ul a.sfhover
 {
-	background: #0078FF url(images/design/gradient.png) repeat-x 0 -100px !important;
+	background: #0078FF url(assets/images/gradient.png) repeat-x 0 -100px !important;
 	color: #FFFFFF !important;
 	-webkit-border-radius: 0;
 	-moz-border-radius: 0;
@@ -196,7 +196,7 @@ header h1
 	position: absolute;
 	top: 35px;
 	left: 0;
-	background: #ddd url(images/design/gradient.png) repeat-x 0 0;
+	background: #ddd url(assets/images/gradient.png) repeat-x 0 0;
 	border: solid 1px #B4B4B4;
 		-webkit-border-radius: 10px;
 		-moz-border-radius: 10px;

@@ -7,8 +7,8 @@
 	<meta name="author" content="Joffrey CHASSAT">
 	<link rel="shortcut icon" href="favicon.ico">
 		
-	<link href="style.css" rel="stylesheet" type="text/css" title="Style par défaut">
-	<script src="script.js"></script> 
+	<link href="assets/css/style.css" rel="stylesheet" type="text/css" title="Style par défaut">
+	<script src="assets/js/script.js"></script> 
 	
 	<title>Etude japonaise - Brest</title>
 </head>
@@ -23,6 +23,10 @@
 		<section class="bloc_content">
 
 			<h1 id="brest">Brest</h1>
+
+				<div class="center">
+					<img src="assets/images/courses/brest.jpg" title="Dojo Brestois" alt="Photo Dojo de Brest">
+				</div>
 
 				<iframe class="floatR" src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d2649.6170871513023!2d-4.4870279!3d48.3870915!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4816b95941dcde01%3A0x4e08ddecf6c4b31b!2sDojo%20Brestois%20%26%20Watanabe%20Dojo!5e0!3m2!1sfr!2sfr!4v1580235398572!5m2!1sfr!2sfr" width="600" height="300" frameborder="0" style="border:0;" allowfullscreen=""></iframe>
 
@@ -39,9 +43,6 @@
 				<h2><em>Les inscriptions pour le stage de Brest 2020 ne sont pas encore ouvertes</em></h2>
 
 
-				<div class="floatR">
-					<img src="design/images/dojo_brest.jng" title="Dojo Brestois" alt="Photo Dojo de Brest">
-				</div>
 
 				<p class="italic">Du jeudi 11 (9h) au dimanche 14 juillet (12h) 2019 inclus</p>
 					
@@ -72,6 +73,12 @@
 			
 		</section>		
 		
+
+		<div class="center">
+			<img src="assets/images/courses/groupe_brest.jpg" title="Dojo Brestois" alt="Photo Dojo de Brest">
+		</div>
+
+
 	</section> <!-- end bloc_page -->
 
 	<?php include('footer.php') ?>
