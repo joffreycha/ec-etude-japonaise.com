@@ -1,15 +1,15 @@
 <!DOCTYPE html>
-<html>
+<html xmlns:th="http://www.thymeleaf.org" lang="fr">
 <head>
-<meta charset="UTF-8">
-<title>Insert title here</title>
+	<meta charset="UTF-8">
 </head>
+
 <body>
 
-	<header>
+	<header th:fragment="header">
 	
 		<div id="header">
-			<a href="index.php">
+			<a th:href="accueil">
 	
 				<div id="banner">
 					<h1>

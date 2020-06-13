@@ -2,9 +2,6 @@
 <html xmlns:th="http://www.thymeleaf.org" lang="fr">
 <head>
 	<meta charset="UTF-8">
-	
-	<link href="../static/css/style.css" th:href="@{css/style.css}" rel="stylesheet" type="text/css" title="Style par défaut">
-	<script src="../static/js/script.js" th:src="@{js/script.js}"></script> 
 </head>
 
 <body>
@@ -12,31 +9,31 @@
 	<nav th:fragment="menu" id="menu">
 
 		<ul id="nav">
-			<li><a href="index.php" title="Retour à l'accueil">Accueil</a></li><!-- n1 -->
-			<li><a href="news.php" title="L'actualité de l'école">Actualités</a></li><!-- n1 -->
-			<li><a href="aikido.php" title="Qu'est-ce que l'aïkido ?">Aikidô</a></li><!-- n1 -->
-			<li><a href="teaching.php" title="Les enseignants, du fondateur à nos jours">Enseignement</a></li><!-- n1 -->
+			<li><a th:href="accueil" title="Retour à l'accueil">Accueil</a></li><!-- n1 -->
+			<li><a th:href="actualites" title="L'actualité de l'école">Actualités</a></li><!-- n1 -->
+			<li><a th:href="aikido" title="Qu'est-ce que l'aïkido ?">Aikidô</a></li><!-- n1 -->
+			<li><a th:href="enseignement" title="Les enseignants, du fondateur à nos jours">Enseignement</a></li><!-- n1 -->
 	
 			<li><a href="#" title="Les dojos de l'école">Cours</a><!-- n1 -->
 				<ul>				
-					<li><a href="lille.php">Lille</a></li><!-- n2 -->
-					<li><a href="lens.php">Lens</a></li><!-- n2 -->
-					<li><a href="roubaix.php"> Roubaix</a></li><!-- n2 -->
-					<li><a href="brest.php">Brest</a></li><!-- n2 -->
+					<li><a th:href="lille">Lille</a></li><!-- n2 -->
+					<li><a th:href="lens">Lens</a></li><!-- n2 -->
+					<li><a th:href="roubaix"> Roubaix</a></li><!-- n2 -->
+					<li><a th:href="brest">Brest</a></li><!-- n2 -->
 				</ul>
 			</li>
 	
-			<li><a href="stages.php" title="Conférences en relation avec la pensée de Ueshiba Morihei">Stages et conférences</a></li><!-- n1 -->
+			<li><a th:href="stages" title="Conférences en relation avec la pensée de Ueshiba Morihei">Stages et conférences</a></li><!-- n1 -->
 	
 			<li><a href="#" title="La recherche autour de Ueshiba">Recherche</a><!-- n1 -->
 				<ul>
-					<li><a href="research.php">Le groupe de recherche</a></li><!-- n2 -->
-					<li><a href="experiences.php">Comptes rendus d'expériences</a></li><!-- n2 -->
+					<li><a th:href="recherche">Le groupe de recherche</a></li><!-- n2 -->
+					<li><a th:href="experiences">Comptes rendus d'expériences</a></li><!-- n2 -->
 				</ul>
 			</li>
 	
-			<li><a href="bibliography.php" title="Publications autour de Ueshiba">Publications</a></li><!-- n1 -->
-			<li><a href="partners.php" title="Nos partenaires">Partenaires</a></li>
+			<li><a th:href="bibliographie" title="Publications autour de Ueshiba">Publications</a></li><!-- n1 -->
+			<li><a th:href="partenaires" title="Nos partenaires">Partenaires</a></li>
 		</ul>
 
 	</nav>

@@ -9,8 +9,8 @@
 
 body
 {
-	/*
-	background-color: #DCDEE0;/*light grey*/
+	
+	background-color: #f0f3ff; /*light grey*/
 	
 	/*
 	width: 976px;
@@ -20,7 +20,7 @@ body
 	max-width: 1200px;
 	font-family: Arial, Calibri, "Times New Roman", serif;
 	font-size: 0.9em;
-	color: #2B2B2C;/*dark grey*/	
+	color: #2B2B2C; /*dark grey*/	
 }
 
 body img
@@ -47,7 +47,7 @@ header
 
 header #banner
 {
-	background-image: url('assets/images/banner.jpg');
+	background-image: url('images/banner.jpg');
 	background-repeat: no-repeat;
 
 }
@@ -56,7 +56,7 @@ header h1
 {
 	font-size: 2em;
 	text-align: left;
-	color: white;
+	color: #FFFFFF;
 }
 
 
@@ -69,7 +69,7 @@ header h1
 
 #menu {
 	font: normal .9em/0.7em Arial, Helvetica, sans-serif;
-	background-color: #DCDEE0;/*gris clair*/
+	/*background-color: #DCDEE0;/*gris clair*/
 	width: 900px;
 	margin: auto;
 }
@@ -77,7 +77,7 @@ header h1
 #nav {
 	margin: 0;
 	padding: 7px 6px 0;
-	background: #7D7D7D url(assets/images/gradient.png) repeat-x 0 -110px; /*gris fonc�*/
+	background: #212a47 url(images/gradient.png) repeat-x 0 -110px; /*gris fonc�*/
 	line-height: 100%;
 		border-radius: 2em;
 		-webkit-border-radius: 2em;
@@ -108,14 +108,14 @@ header h1
 }
 
 #nav a:hover {
-	background: #7D7D7D url(assets/images/gradient.png) repeat-x 0 -40px;
+	background: #7D7D7D url(images/gradient.png) repeat-x 0 -40px;
 	color: #444444;
 }
 
 /* main level link hover */
 #nav li:hover > a
 {
-	background: #666666 url(assets/images/gradient.png) repeat-x 0 -40px;
+	background: #666666 url(images/gradient.png) repeat-x 0 -40px;
 	color: #444444;
 	border-top: solid 0px #F8F8F8;
 		-webkit-box-shadow: 0 1px 1px rgba(0,0,0, .2);
@@ -126,7 +126,7 @@ header h1
 /*Pour IE*/
 #nav li.sfhover > a
 {
-	background: #666666 url(assets/images/gradient.png) repeat-x 0 -40px;
+	background: #666666 url(images/gradient.png) repeat-x 0 -40px;
 	color: #444444;
 	border-top: solid 0px #F8F8F8;
 		-webkit-box-shadow: 0 1px 1px rgba(0,0,0, .2);
@@ -156,7 +156,7 @@ header h1
 	
 #nav ul a:hover
 {
-	background: #0078FF url(assets/images/gradient.png) repeat-x 0 -100px !important;
+	background: #0078FF url(images/gradient.png) repeat-x 0 -100px !important;
 	color: #FFFFFF !important;
 	-webkit-border-radius: 0;
 	-moz-border-radius: 0;
@@ -165,7 +165,7 @@ header h1
 /*Pour IE*/
 #nav ul a.sfhover
 {
-	background: #0078FF url(assets/images/gradient.png) repeat-x 0 -100px !important;
+	background: #0078FF url(images/gradient.png) repeat-x 0 -100px !important;
 	color: #FFFFFF !important;
 	-webkit-border-radius: 0;
 	-moz-border-radius: 0;
@@ -194,7 +194,7 @@ header h1
 	position: absolute;
 	top: 35px;
 	left: 0;
-	background: #ddd url(assets/images/gradient.png) repeat-x 0 0;
+	background: #ddd url(images/gradient.png) repeat-x 0 0;
 	border: solid 1px #B4B4B4;
 		-webkit-border-radius: 10px;
 		-moz-border-radius: 10px;
@@ -287,8 +287,6 @@ height: 0;
 /*****************************************************/
 
 
-
-
 #bloc_content a
 {
 	color: #5255A6; /*blue*/
@@ -299,6 +297,8 @@ height: 0;
 {
 	color: #FF6600;/*dark orange*/
 }
+
+
 
 
 
@@ -350,7 +350,9 @@ blockquote
 	font-family: Arial, "Monotype Corsiva", "Cataneo BT", Andalus, serif;
 	font-size: 1.9em;
 	font-weight: normal;
-	color: #5255A6; /*bleu*/
+	color: white; /*bleu*/
+	border: 2px solid #5255A6;
+	background-color: #212a47;
 
 	text-align: center;
 
@@ -497,13 +499,6 @@ body #bloc_page h4.alerte
 
 }
 
-#bloc_page p.page_up
-{
-	text-align: right;
-	margin: 2em 1em 0 0;
-}
-
-
 
 
 
@@ -636,22 +631,45 @@ footer
 	margin: 1px auto;
 */
 	font-size: 0.9em;
-	text-align: center;
+	text-align: left;
+	color: #FFFFFF;
+	background-color: #212a47;
 }
 
-#footer_nav
+.page_up
 {
-	text-align: right;
+	background-color: #fff;
+	text-align: center;
+	height: 50px;
 }
 
-#footer_nav li
+.page_up img
+{
+	width: 40px;
+	height: 40px;
+}
+
+
+
+#footer_nav ul
+{
+	float: left;
+}
+
+#contact
+{
+	padding-top: 0.9em;
+	margin-left: 50em;
+}
+
+#footer_nav li, #contact li
 {
 	list-style-type: none;
-	display: inline;
 	padding: 0.2em;
 }
 
 #footer_nav a
 {
-	color: #2B2B2C;/*dark grey*/
+	text-decoration: none;
+	color: #E7E5E5;
 }

@@ -1,0 +1,70 @@
+﻿<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="fr">
+<head>
+	<meta charset="UTF-8">
+	<meta name="description" content="La forme d'aikidô pratiquée à l'école d'aikido (Etude japonaise) est une approche à la fois physique et spirituelle de la discipline. L'enseignement passe par des entrainements pratiques, aux armes (sabre, bâton) et à mains nues, par l'étude des textes du fondateur UESHIBA Morihei et par des exercices de concentration et de relation.">
+	<meta name="keywords" content="ecole,club,etude,cours,entrainement,ascese,japonaise,japonais,japon,aikido,ki,chi,energie,esprit,spirituel,spirituelle,âme,technique,corporelle,seitai,yoga,katsugen,undo,méditation,harmonie,bo,dojo,théorie,théorique,recherche,geste,respiration,spontané,corps,structure,insconscient,sensei,morihei,ueshiba,voie,fondateur,ffab,takemusu,aiki,paix,art,martial,martiaux,traditionnel,kagura,mai,danse,bu,budo,psychique,psyche," lang="fr">
+	<meta name="author" content="Joffrey CHASSAT">
+	<link rel="shortcut icon" href="favicon.ico">
+		
+	<link href="../static/css/style.css" th:href="@{css/style.css}" rel="stylesheet" type="text/css" title="Style par défaut">
+	<script src="../static/js/script.js" th:src="@{js/script.js}"></script> 
+	
+	<title>Etude japonaise - Aikido</title>
+</head>
+
+<body>
+
+	<section id="bloc_page">
+
+		<header th:replace="../static/header :: header"></header>
+		<nav th:replace="../static/menu :: menu"></nav>
+
+    	<section class="bloc_content">
+
+			<h1 id="aikido">Aikido</h1>
+			
+			<div class="floatL"><img src="images/aikido.png" title="Calligraphie Aïkido" alt="Calligraphie Aïkido"></div>
+			
+			<p>
+				<span class="dropcap">L'</span>aikidô est un art martial japonais non compétitif.
+				Conformément à l'enseignement de son fondateur, <a href="teaching.php#ueshiba" title="Les enseignants"><span class="small_caps">Ueshiba</span> Morihei</a>, il comporte à la fois une dimension physique et une dimension psychique (spirituelle) indissociables.	
+			</p>
+
+			<p>
+				La pratique de l'aikidō vise le « geste vrai », ce que Me Ueshiba appelle « l'agissement merveilleux », c'est-à-dire la réalisation de
+				mouvements à la fois naturels (spontanés) et ordonnés.
+			</p>
+
+			<p>
+				La pratique se fait à mains nues essentiellement,
+				mais également avec le <span class="italic">bô</span> (bâton long). La
+				pratique du <span class="italic">bô</span> est tout d'abord un moyen de
+				travailler sur la coordination motrice.	
+				<br>A l'entrainement physique proprement dit viennent s'ajouter des exercices spirituels de 
+				préparation (forme de méditation) qui doivent permettre de modifier l'état d'esprit du pratiquant
+				afin qu'il atteigne « l'esprit vide » nécessaire à la réalisation des techniques : ce principe, de
+				manière semblable au Zen, doit permettre une
+				action juste au-delà de tout raisonnement, de
+				toute analyse, autrement dit une action spontanée (différente du reflexe et de l'automatisme).
+			</p>
+
+			<p>
+				Par la suite, l'entrainement s'établit à partir de trois principes de base : ne pas regarder, commencer avant et ne pas avoir de garde. 
+				Consignes difficiles à appréhender car elles semblent contradictoires avec la notion d'art martial telle que nous nous la représentons habituellement.
+				C'est pourquoi il est nécessaire d'accompagner les exercices pratiques et spirituels de cours théoriques permettant d'approcher la pensée du fondateur et ainsi comprendre pourquoi ils donnaient ces consignes et en quoi elles sont essentielles à la pratique de l'aikidô.		
+			</p>
+			
+			<figure class="center">
+				<img src="images/ueshiba_famille.png" title="Maitre Ueshiba et sa famille" alt="Photo Maitre Ueshiba et sa famille">
+				<figcaption>Le fondateur, <span class="small_caps">Ueshiba</span> Morihei, avec sa famille</figcaption>
+			</figure>
+		
+		</section>
+
+	</section> <!-- end bloc_page -->
+	
+	<footer th:replace="../static/footer :: footer"></footer>
+
+</body>
+</html>

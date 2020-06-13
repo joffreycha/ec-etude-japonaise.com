@@ -10,13 +10,14 @@
 	<link href="../static/css/style.css" th:href="@{css/style.css}" rel="stylesheet" type="text/css" title="Style par défaut">
 	<script src="../static/js/script.js" th:src="@{js/script.js}"></script> 
 	
-	<title>Etude japonaise - Actualite</title>
+	<title>Etude japonaise - Actualités</title>
 </head>
 
 <body>
 
 	<section id="bloc_page">
 		
+		<header th:replace="../static/header :: header"></header>
 		<nav th:replace="../static/menu :: menu"></nav>
 		
 		<section class="bloc_content">
@@ -41,6 +42,8 @@
 		</section>		
 		
 	</section> <!-- end bloc_page -->
+
+	<footer th:replace="../static/footer :: footer"></footer>
 
 </body>
 </html>

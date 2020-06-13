@@ -19,7 +19,7 @@ import ec.etudejaponaise.services.NewService;
 
 @Controller
 @CrossOrigin
-@RequestMapping("news")
+@RequestMapping("actualites")
 public class NewsController {
 
 	@Autowired private NewService newService;
