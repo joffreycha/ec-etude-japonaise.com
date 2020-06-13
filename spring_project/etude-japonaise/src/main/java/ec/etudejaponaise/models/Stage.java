@@ -1,6 +1,7 @@
 package ec.etudejaponaise.models;
 
 import java.io.Serializable;
+import java.time.LocalDate;
 
 import javax.persistence.Entity;
 import javax.persistence.GeneratedValue;
@@ -23,9 +24,11 @@ public class Stage implements Serializable {
 	private Long id;
 	private String title;
 	private String subtitle;
-	private String address; 
 	private String description;
+	private String address; 
 	private String speaker;
+	private LocalDate dateFrom;
+	private LocalDate dateTo;
 	private String terms;
 	private String picture;
 	private String pictureName;
