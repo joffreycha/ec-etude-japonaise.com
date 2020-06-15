@@ -6,21 +6,18 @@
 
 <body>
 
-	<header th:fragment="header">
+	<header th:fragment="header" id="header">
 	
-		<div id="header">
-			<a th:href="accueil">
-	
-				<div id="banner">
-					<h1>
-						etude-japonaise.com<br>
-						Ecole d'Aikidô
-					</h1>
-				</div>
+		<div id="banner">
+			<h1>
+				<a th:href="accueil">
+					etude-japonaise.com<br>
+					Ecole d'Aikidô
+				</a>
 				
-			</a>
-		</div>
-		
+			</h1>
+			<!--<img id="top_photo" src="images/courses/lens.jpg" alt="Ecole d'Aikidô">-->
+		</div>	
 	
 	</header>
 

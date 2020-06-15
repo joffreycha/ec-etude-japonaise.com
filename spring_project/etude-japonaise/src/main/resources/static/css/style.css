@@ -7,28 +7,21 @@
 /*************************************************/
 
 
-body
-{
+body {
 	
 	background-color: #f0f3ff; /*light grey*/
-	
-	/*
-	width: 976px;
-	*/
 	margin: auto;
 
-	max-width: 1200px;
 	font-family: Arial, Calibri, "Times New Roman", serif;
 	font-size: 0.9em;
 	color: #2B2B2C; /*dark grey*/	
 }
 
-body img
-{
+body img {
 	border-style: none;
+	box-shadow: 10px 10px 5px -2px rgba(0, 0, 0, 0.4);
+	border-radius: 3px;
 }
-
-
 
 
 
@@ -37,30 +30,23 @@ body img
 /******************** HEADER *********************/
 /*************************************************/
 
-
-header
-{
-	text-align: center;
-	margin: auto;
-	max-width: 1150px;
-}
-
-header #banner
-{
-	background-image: url('images/banner.jpg');
-	background-repeat: no-repeat;
-
-}
-
-header h1
-{
+header #banner h1 {
+	margin: 0;
+	padding: 1vw;
 	font-size: 2em;
 	text-align: left;
+	/*background-image: url('../images/banner.jpg');*/
+	background-repeat: no-repeat;
+}
+
+header #banner a {
+	text-decoration: none;
 	color: #FFFFFF;
 }
 
-
-
+#top_photo {
+	max-width: 100%;
+}
 
 /*************************************************/
 /********************* MENU **********************/
@@ -69,24 +55,17 @@ header h1
 
 #menu {
 	font: normal .9em/0.7em Arial, Helvetica, sans-serif;
-	/*background-color: #DCDEE0;/*gris clair*/
-	width: 900px;
-	margin: auto;
+	text-align: center;
+	background: #5255A6;
 }
 
-#nav {
+#header_nav {
 	margin: 0;
 	padding: 7px 6px 0;
-	background: #212a47 url(images/gradient.png) repeat-x 0 -110px; /*gris fonc�*/
 	line-height: 100%;
-		border-radius: 2em;
-		-webkit-border-radius: 2em;
-		-moz-border-radius: 2em;
-		-webkit-box-shadow: 0 1px 3px rgba(0,0,0, .4);
-		-moz-box-shadow: 0 1px 3px rgba(0,0,0, .4);
 }
 	
-#nav li {
+#header_nav li {
 	margin: 0 5px;
 	padding: 0 0 8px;
 	float: left;
@@ -95,98 +74,53 @@ header h1
 }
 
 /* main level link */
-#nav a {
+#header_nav a {
 	text-decoration: none;
 	font-weight: bold;
+	text-transform: uppercase;
 	color: #E7E5E5; /*gris clair*/
 	display: block;
 	padding:  8px 20px;
-	margin: 0;
-		-webkit-border-radius: 1.6em;
-		-moz-border-radius: 1.6em;
+	border-radius: 3px;
 	text-shadow: 0 1px 1px rgba(0,0,0, .3);
 }
 
-#nav a:hover {
-	background: #7D7D7D url(images/gradient.png) repeat-x 0 -40px;
+/*
+#header_nav a:hover {
+	background: #0078FF;
 	color: #444444;
 }
-
+*/
 /* main level link hover */
-#nav li:hover > a
-{
-	background: #666666 url(images/gradient.png) repeat-x 0 -40px;
-	color: #444444;
-	border-top: solid 0px #F8F8F8;
-		-webkit-box-shadow: 0 1px 1px rgba(0,0,0, .2);
-		-moz-box-shadow: 0 1px 1px rgba(0,0,0, .2);
-		box-shadow: 0 1px 1px rgba(0,0,0, .2);
-	text-shadow: 0 1px 0 rgba(255,255,255, 1);
-}
-/*Pour IE*/
-#nav li.sfhover > a
-{
-	background: #666666 url(images/gradient.png) repeat-x 0 -40px;
-	color: #444444;
-	border-top: solid 0px #F8F8F8;
-		-webkit-box-shadow: 0 1px 1px rgba(0,0,0, .2);
-		-moz-box-shadow: 0 1px 1px rgba(0,0,0, .2);
-		box-shadow: 0 1px 1px rgba(0,0,0, .2);
-	text-shadow: 0 1px 0 rgba(255,255,255, 1);
+#header_nav li:hover > a {
+	background: #6B89E6;
+	color: #212a47;
+	box-shadow: 0 1px 1px rgba(0,0,0, .2);
+	text-shadow: 0 1px 0 rgba(107,137,230, 1);
 }
 
 /* sub levels link hover */
-	#nav ul li:hover a, #nav li:hover li a
-	{
+#header_nav ul li:hover a, #nav li:hover li a {
 	background: none;
 	border: none;
 	color: #666666;
-		-webkit-box-shadow: none;
-		-moz-box-shadow: none;
-}
-/*Pour IE*/
-#nav ul li.sfhover a, #nav li.sfhover li a
-{
-	background: none;
-	border: none;
-	color: #666666;
-		-webkit-box-shadow: none;
-		-moz-box-shadow: none;
+	box-shadow: none;
 }
 	
-#nav ul a:hover
-{
-	background: #0078FF url(images/gradient.png) repeat-x 0 -100px !important;
+#header_nav ul a:hover {
+	background: #6B89E6 !important;
 	color: #FFFFFF !important;
-	-webkit-border-radius: 0;
-	-moz-border-radius: 0;
-	text-shadow: 0 1px 1px rgba(0,0,0, .1);
-}
-/*Pour IE*/
-#nav ul a.sfhover
-{
-	background: #0078FF url(images/gradient.png) repeat-x 0 -100px !important;
-	color: #FFFFFF !important;
-	-webkit-border-radius: 0;
-	-moz-border-radius: 0;
 	text-shadow: 0 1px 1px rgba(0,0,0, .1);
 }
 	
 /* dropdown */
-#nav li:hover > ul 
-{
+#header_nav li:hover > ul {
 	display: block;
 }
 
-/*pour IE*/
-#nav li.sfhover ul 
-{
-	display: block;
-}
 
 /* level 2 list */
-#nav li ul
-{
+#header_nav li ul {
 	display: none;
 	margin: 0;
 	padding: 0;
@@ -194,58 +128,34 @@ header h1
 	position: absolute;
 	top: 35px;
 	left: 0;
-	background: #ddd url(images/gradient.png) repeat-x 0 0;
-	border: solid 1px #B4B4B4;
-		-webkit-border-radius: 10px;
-		-moz-border-radius: 10px;
-		border-radius: 10px;
-		-webkit-box-shadow: 0 1px 3px rgba(0,0,0, .3);
-		-moz-box-shadow: 0 1px 3px rgba(0,0,0, .3);
-		box-shadow: 0 1px 3px rgba(0,0,0, .3);
+	background: #212a47;
+	border-radius: 3px;
+	box-shadow: 0 1px 3px rgba(0,0,0, .3);
 }
 	
-#nav ul li 
-{
-	float: none;margin: 0;padding: 0;
+#header_nav ul li {
+	float: none;
+	margin: 0;
+	padding: 0;
 }
 
-#nav ul a 
-{
-	font-weight: normal;text-shadow: 0 1px 0 #FFFFFF;
-}
-
-/* rounded corners of first and last link */
-#nav ul li:first-child a 
-{
-	-webkit-border-top-left-radius: 9px;
-	-moz-border-radius-topleft: 9px;
-
-	-webkit-border-top-right-radius: 9px;
-	-moz-border-radius-topright: 9px;
-}
-#nav ul li:last-child a 
-{
-	-webkit-border-bottom-left-radius: 9px;
-	-moz-border-radius-bottomleft: 9px;
-
-	-webkit-border-bottom-right-radius: 9px;
-	-moz-border-radius-bottomright: 9px;
+#header_nav ul a {
+	font-weight: normal;
+	text-shadow: 0 1px 0 #FFFFFF;
 }
 
 /* clearfix */
 
-#nav:after 
-{
-content: ".";
-display: block;
-clear: both;
-visibility: hidden;
-line-height: 0;
-height: 0;
+#header_nav:after {
+	content: ".";
+	display: block;
+	clear: both;
+	visibility: hidden;
+	line-height: 0;
+	height: 0;
 }
 
-#nav 
-{
+#header_nav {
 	display: inline-block;
 } 
 
@@ -260,45 +170,107 @@ height: 0;
 
 
 
-#bloc_page
-{
-	/*
-	width: 750px;
-	
-	min-height: 500px;
-	*/
-	padding: 20px 20px 20px 20px;
 
-	margin-left: 5px;
 
-	text-align: justify;
+
+/*titres des pages*/
+#bloc_page h1 {
+	font-family: Arial, "Monotype Corsiva", "Cataneo BT", Andalus, serif;
+	font-size: 1.9em;
+	font-weight: normal;
+	color: white; /*bleu*/
+	background-color: #212a47;
+
+	text-align: center;
+
+	/*margin: 10px 0 10px 0;*/
+	margin: 10px 500px 0 500px;
+	padding: 10px 0 10px 0;
 }
 
-#bloc_page p
-{
-	line-height: 1.6em;
-	text-align: justify;
+/*sous-titres*/
+#bloc_page h2 {
+	font-family: Arial, "Monotype Corsiva", "Cataneo BT", Andalus, serif;
+	font-size: 1.2em;
+
+	text-align: left;
+
+	margin-bottom: 1em;
 }
 
+/*liens de la page LIENS*/
+#bloc_page h3 {
+	font-size: 1em;
+	color: #5255A6; /*bleu*/
 
+	font-weight: normal;
+	text-align: left;
+}
+
+/*titres des liens de la page LIENS*/
+#bloc_page h4 {
+	font-size: 1.2em;
+	color: #5255A6; /*bleu*/
+
+	font-weight: normal;
+	text-align: center;
+}
+
+/*noms enseignants*/
+#bloc_page h5 {
+	font-family: Arial, "Monotype Corsiva", "Cataneo BT", Andalus, serif;
+	font-size: 1.2em;
+
+	text-align: center;
+	margin-top: 4em;
+	margin-bottom: 1.8em;
+}
+
+#bloc_page h6 {
+	font-size: 1.1em;
+	color: #5255A6; /*bleu*/
+
+	font-weight: normal;
+	font-style: italic;
+
+	text-align: center;
+}
 
 /*****************************************************/
 /*************** BLOC CONTENT SECTION ****************/
 /*****************************************************/
 
 
-#bloc_content a
-{
+
+.bloc_content {
+	max-width: 90vw;
+	margin: auto;
+	text-align: justify;
+}
+
+.bloc_content p {
+	line-height: 1.6em;
+}
+
+.bloc_content a {
 	color: #5255A6; /*blue*/
 	text-decoration: none;
 }
 
-#bloc_content a:visited
-{
+.bloc_content a:visited {
 	color: #FF6600;/*dark orange*/
 }
 
+.img_place {
+	margin-top: -10px;
+	max-width: 1800px;
+	width: 70%;
+}
 
+.img_group {
+	max-width: 1200px;
+width: 50%;
+}
 
 
 
@@ -344,74 +316,6 @@ blockquote
 
 
 
-/*titres des pages*/
-#bloc_page h1
-{
-	font-family: Arial, "Monotype Corsiva", "Cataneo BT", Andalus, serif;
-	font-size: 1.9em;
-	font-weight: normal;
-	color: white; /*bleu*/
-	border: 2px solid #5255A6;
-	background-color: #212a47;
-
-	text-align: center;
-
-	margin: 0px 0 40px 0;
-	padding: 10px 0 10px 0;
-}
-
-/*sous-titres*/
-#bloc_page h2
-{
-	font-family: Arial, "Monotype Corsiva", "Cataneo BT", Andalus, serif;
-	font-size: 1.2em;
-
-	text-align: left;
-
-	margin-bottom: 1em;
-}
-
-/*liens de la page LIENS*/
-#bloc_page h3
-{
-	font-size: 1em;
-	color: #5255A6; /*bleu*/
-
-	font-weight: normal;
-	text-align: left;
-}
-
-/*titres des liens de la page LIENS*/
-#bloc_page h4
-{
-	font-size: 1.2em;
-	color: #5255A6; /*bleu*/
-
-	font-weight: normal;
-	text-align: center;
-}
-
-/*noms enseignants*/
-#bloc_page h5
-{
-	font-family: Arial, "Monotype Corsiva", "Cataneo BT", Andalus, serif;
-	font-size: 1.2em;
-
-	text-align: center;
-	margin-top: 4em;
-	margin-bottom: 1.8em;
-}
-
-#bloc_page h6
-{
-	font-size: 1.1em;
-	color: #5255A6; /*bleu*/
-
-	font-weight: normal;
-	font-style: italic;
-
-	text-align: center;
-}
 
 
 
@@ -534,30 +438,6 @@ body #bloc_page h4.alerte
 
 
 
-/********LISTE DES AUTEURS DANS LA BIBLIO********/
-#bloc_page ul.auteurs
-{
-	list-style-type: none;
-	font-size: 1.1em;
-	display: block;
-	width: 100% ;
-}
-
-#bloc_page ul.auteurs li
-{
-	width: 33%;
-	height: 1.5em;
-	float: left;
-}
-
-#bloc_page ul.auteurs li[float="left"] + li
-{
-	float: none;
-}
-
-
-
-
 /*******TABLEAU DE LA PAGE RECHERCHE*******/
 table.research td
 {
@@ -578,58 +458,12 @@ table.research li
 
 
 
-
-/*****************************************************/
-/********************* SITE MAP **********************/
-/*****************************************************/
-
-#site_map dt
-{
-	margin-bottom: 0.8em;
-	margin-top: 2em;
-	font-size: 1.2em;
-	list-style: none;
-}
-
-#site_map dl dt
-{
-	margin-top: 1.2em;
-	margin-bottom: 1em;
-	font-size: 0.8em;
-	list-style: circle;
-}
-
-#site_map dt dl dd
-{
-	margin-top: 1.2em;
-	margin-bottom: 1em;
-	font-size: 0.8em;
-}
-
-#site_map a
-{
-	color: #2B2B2C;/*gris fonc�*/
-}
-
-#site_map a:hover
-{
-	color: #5255A6; /*bleu*/
-}
-
-
-
-
 /*****************************************************/
 /********************* FOOTER ************************/
 /*****************************************************/
 
 footer
 {
-	/*
-	width: 750px;
-
-	margin: 1px auto;
-*/
 	font-size: 0.9em;
 	text-align: left;
 	color: #FFFFFF;
@@ -638,38 +472,30 @@ footer
 
 .page_up
 {
-	background-color: #fff;
+	background-color: #5255A6;
 	text-align: center;
-	height: 50px;
+	padding: 1vh;
 }
 
 .page_up img
 {
 	width: 40px;
 	height: 40px;
-}
-
-
-
-#footer_nav ul
-{
-	float: left;
-}
-
-#contact
-{
-	padding-top: 0.9em;
-	margin-left: 50em;
+	box-shadow: none;
 }
 
 #footer_nav li, #contact li
 {
 	list-style-type: none;
-	padding: 0.2em;
+	line-height: 1.7em;
 }
 
 #footer_nav a
 {
 	text-decoration: none;
 	color: #E7E5E5;
+}
+
+#footer_nav a:hover {
+	text-decoration: underline;
 }
