@@ -15,18 +15,20 @@
 
 <body>
 
-	<section id="bloc_page">
+	<header th:replace="../static/header :: header"></header>
+	<nav th:replace="../static/menu :: menu"></nav>
 
-		<header th:replace="../static/header :: header"></header>
-		<nav th:replace="../static/menu :: menu"></nav>
+	<section id="bloc_page">
 
     	<section class="bloc_content">
 
 			<h1 id="aikido">Qu'est-ce que l'Aikido</h1>
 			
-			<div class="floatL"><img src="images/aikido.png" title="Calligraphie Aïkido" alt="Calligraphie Aïkido"></div>
+			
 			
 			<p>
+				<img class="floatL" src="images/aikido.png" title="Calligraphie Aïkido" alt="Calligraphie Aïkido">
+				
 				<span class="dropcap">L'</span>aikidô est un art martial japonais non compétitif.
 				Conformément à l'enseignement de son fondateur, <a href="teaching.php#ueshiba" title="Les enseignants"><span class="small_caps">Ueshiba</span> Morihei</a>, il comporte à la fois une dimension physique et une dimension psychique (spirituelle) indissociables.	
 			</p>

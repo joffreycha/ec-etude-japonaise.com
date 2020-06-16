@@ -15,21 +15,18 @@
 </head>
 
 <body>
-	<section id="bloc_page">
 
-		<header th:replace="../static/header :: header"></header>
-		<nav th:replace="../static/menu :: menu"></nav>
+	<header th:replace="../static/header :: header"></header>
+	<nav th:replace="../static/menu :: menu"></nav>
+
+	<section id="bloc_page">
 
 		<section class="bloc_content">
 		
 			<h1>Bienvenue sur le site de l'Ecole d'Aikido</h1>
-			
-			<div class="floatR">
-				<img src="images/photo_accueil.png" title="Photo d'une technique d'aikido" alt="Photo d'une technique d'aikido">
-			</div>
-			
+	
 			<p>
-				L'<a href="aikido.php" title="Qu'est-ce que l'aïkidô">aikidô</a> est une discipline japonaise qui se caractérise par une gestuelle fluide et une forme de concentration permettant d'engendrer un autre type de relation avec autrui. A ce titre, elle intégre une dimension spirituelle qui rappelle le "non-agir" du Taoïsme.
+				<span class="dropcap">L'</span><a href="aikido.php" title="Qu'est-ce que l'aïkidô">aikidô</a> est une discipline japonaise qui se caractérise par une gestuelle fluide et une forme de concentration permettant d'engendrer un autre type de relation avec autrui. A ce titre, elle intégre une dimension spirituelle qui rappelle le "non-agir" du Taoïsme.
 			</p>
 
 			<p>
@@ -44,12 +41,20 @@
 			<p>
 				<span class="underline">Pensez à regarder la page <a href="news.php#actualite" title="L'actualité de l'école">actualité</a> pour être tenu au courant des dernières nouvelles de l'école !</span>
 			</p>
-			
-			<div class="center">
-				<img src="images/photo_accueil2.png" title="Conférence à Lille3" alt="Photo Conférence Lille3">
-			</div>
-			
+
+			<p>inscription PDF</p>
 		</section>
+
+		<section class="bloc_content">
+
+			<figure class="center">
+				<figcaption>Les cours proposés dans nos clubs en un coup d'oeil</figcaption>
+				<img src="images/photo_accueil.png" title="Photo d'une technique d'aikido" alt="Photo d'une technique d'aikido">
+			</figure>
+
+		</section>
+
+		<section th:replace="news :: news"></section>	
 	
 	</section> <!-- end bloc_page -->
 	
