@@ -6,9 +6,11 @@
 /******************** GLOBAL *********************/
 /*************************************************/
 
+html {
+	scroll-behavior: smooth;
+}
 
 body {
-	
 	background-color: #f0f3ff; /*light grey*/
 	margin: auto;
 
@@ -48,9 +50,34 @@ header #banner a {
 	color: #FFFFFF;
 }
 
-#top_photo {
-	max-width: 100%;
+#cover {
+	background: url('../images/tests/cover.jpg') no-repeat;
+	height: calc(100vh - 155px);
+	min-width: 450px;
+	min-height: 450px;
+	background-size: cover;
 }
+
+.page_down {
+	background-color: rgb(82, 85, 166);
+	background-color: rgba(82, 85, 166, 0.8);
+	text-align: center;
+	padding-top: 1vh;
+	padding-bottom: 0.4vh;
+	transform: scaleY(-1); /* retourne l'image */
+}
+
+
+.page_down img {
+	width: 40px;
+	height: 40px;
+	box-shadow: none;
+}
+
+.page_down img:hover {
+	background: #6B89E6;
+}
+
 
 /*************************************************/
 /********************* MENU **********************/
@@ -144,8 +171,9 @@ header #banner a {
 }
 
 #header_nav ul a {
-	font-weight: normal;
+	font-weight: bold;
 	text-shadow: 0 1px 0 #FFFFFF;
+	line-height: 1.2em;
 }
 
 /* clearfix */
@@ -479,7 +507,8 @@ footer {
 .page_up {
 	background-color: #5255A6;
 	text-align: center;
-	padding: 1vh;
+	padding-top: 1vh;
+	padding-bottom: 0.4vh;
 }
 
 .page_up img {

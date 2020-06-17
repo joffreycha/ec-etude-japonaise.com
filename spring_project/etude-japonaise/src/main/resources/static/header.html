@@ -16,9 +16,19 @@
 				</a>
 				
 			</h1>
-			<!--<img id="top_photo" src="images/courses/lens.jpg" alt="Ecole d'Aikidô">-->
-		</div>	
-	
+
+			<div th:if="${#httpServletRequest.requestURI == '/accueil' or #httpServletRequest.requestURI == '/index' or #httpServletRequest.requestURI == '/'}">
+				<div id="cover"></div>
+
+				<a href="#menu">
+					<div class="page_down">
+						<img src="images/arrow_up.png" alt="Aller au site" title="Aller au menu">
+					</div>
+				</a>
+			</div>
+			
+		</div>
+
 	</header>
 
 </body>
