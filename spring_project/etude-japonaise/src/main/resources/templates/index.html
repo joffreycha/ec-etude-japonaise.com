@@ -9,7 +9,6 @@
 	
 	<link href="../static/css/style.css" th:href="@{css/style.css}" rel="stylesheet" type="text/css" title="Style par défaut">
 	<script src="../static/js/script.js" th:src="@{js/script.js}"></script> 
-	<script type="text/javascript" src="http://cdn.jsdelivr.net/thymol/latest/thymol.min.js"></script>
 	
 	<title>Etude japonaise - Ecole d'Aikido et de Yoga Seitai</title>
 </head>
@@ -38,23 +37,18 @@
 				sont publiés notamment aux <a href="http://librairie-du-cercle.fr/" title="site des éditions" target="_blank">Editions du Cénacle</a>.
 			</p>
 
-			<p>
-				<span class="underline">Pensez à regarder la page <a href="news.php#actualite" title="L'actualité de l'école">actualité</a> pour être tenu au courant des dernières nouvelles de l'école !</span>
-			</p>
-
-			<p>inscription PDF</p>
+			<p><a href="docs/courses/" target="_blank">inscription PDF</a></p>
 		</section>
 
 		<section class="bloc_content">
 
-			<figure class="center">
-				<figcaption>Les cours proposés dans nos clubs en un coup d'oeil</figcaption>
-				<img src="images/photo_accueil.png" title="Photo d'une technique d'aikido" alt="Photo d'une technique d'aikido">
-			</figure>
+			<div class="center">
+				<img src="images/photo_accueil.jpg" title="Photo d'une technique d'aikido" alt="Photo d'une technique d'aikido">
+			</div>
 
 		</section>
 
-		<section th:replace="news :: news"></section>	
+		<section th:replace="news :: news" class="bloc_content" id="news"></section>	
 	
 	</section> <!-- end bloc_page -->
 	

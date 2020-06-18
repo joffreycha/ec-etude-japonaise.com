@@ -51,7 +51,7 @@ header #banner a {
 }
 
 #cover {
-	background: url('../images/tests/cover.jpg') no-repeat;
+	background: url('../images/cover.jpg') no-repeat;
 	height: calc(100vh - 155px);
 	min-width: 450px;
 	min-height: 450px;
@@ -303,11 +303,35 @@ header #banner a {
 
 .img_group {
 	max-width: 1200px;
-width: 50%;
+	width: 50%;
 }
 
 
 
+
+/******************************************************/
+/******************* NEWS SECTION *********************/
+/******************************************************/
+
+.news_container {
+	display: flex;
+	justify-content: space-between;
+}
+
+.news_img {
+	margin-left: 4vw;
+}
+
+.post {
+	padding: 8vh 0 4vh 0;
+	border-bottom: 1px solid #2B2B2C; /*gris foncé*/
+}
+
+.pages {
+	font-size: 1.6em;
+	text-align: right;
+	list-style: none;
+}
 
 
 
@@ -352,38 +376,6 @@ blockquote
 
 
 
-
-/************TABLEAU ACTUALITES*************/
-#news
-{
-	max-height: 40em;
-	overflow: auto;
-}
-
-#news table
-{
-	border-collapse: collapse;
-}
-
-td
-{
-	width: 900px;
-	padding: 10px 10px 10px 10px;
-	text-align: justify;
-	vertical-align: top;
-}
-
-td.bordure
-{
-	border-top: 1px solid #2B2B2C;/*gris fonc�*/
-}
-
-td.image_news
-{
-	text-align: center;
-	vertical-align: center;
-	width: auto;
-}
 
 
 

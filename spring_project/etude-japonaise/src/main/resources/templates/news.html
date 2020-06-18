@@ -18,26 +18,27 @@
 	<header th:replace="../static/header :: header"></header>
 	<nav th:replace="../static/menu :: menu"></nav>
 
-	<section th:fragment="news" id="bloc_page">		
+	<section id="bloc_page">		
 		
-		<section class="bloc_content">
+		<section th:fragment="news" class="bloc_content" id="news">
 
-			<h1 id="actualite">Actualité</h1>
+			<h1 id="actualite">Actualité de l'école</h1>
 				
-				<div id="news">
-					<div th:each="n:${listNews}">
-						<h3><span th:text="@{Actualité du {date} (date=${n.date})}" class="italic"> </span></h3>
-						
-						<p th:text="${n.content}"></p>
-						<div class="image_news"><img th:src="@{images/news/{picture}/(picture=${n.picture})}" th:title="${n.pictureName}" th:alt="${n.pictureName}"></div>
-					</div>
+			<div th:each="n:${listNews}" class="post">		
+				<h3><span th:text="@{News du {date} ( date=${#temporals.format(n.date, 'dd-MMMM-YYY' )} )}" class="italic"></span></h3>
+				
+				<div class="news_container">
+					<p th:utext="${n.content}"></p>
 					
-					<ul>
-						<li th:each="page,status:${pages}">
-							<a th:text="${status.index}"></a>
-						</li>
-					</ul>
+					<div class="news_img"><img th:src="@{images/news/{picture}/(picture=${n.picture})}" th:title="${n.pictureName}" th:alt="${n.pictureName}"></div>
 				</div>
+			</div>
+			
+			<ul class="pages">
+				<li th:each="page,status:${pages}">
+					<a th:text="${status.index}"></a>
+				</li>
+			</ul>
 	
 		</section>		
 		
