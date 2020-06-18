@@ -335,6 +335,49 @@ header #banner a {
 
 
 
+
+/*****************************************************/
+/*************** COURSES SECTION *****************/
+/*****************************************************/
+
+#planning {
+	border-collapse: collapse;
+	text-align: center;
+	table-layout: auto;
+	margin: auto;
+	margin-top: 6vh;
+	vertical-align: middle;
+}
+
+#planning td, th {
+	border: solid 1px black;
+	width: 7vw;
+	height: 7vh;
+}
+
+#planning thead {
+	background-color: khaki;
+}
+
+#planning tbody tr {
+	background-color: cornsilk;
+}
+
+#courses_container {
+	display: flex;
+	justify-content: space-evenly;
+	flex-wrap: wrap;
+	margin-top: 10vh;
+}
+
+.courses_thumb img {
+	width: 30vw;
+	height: 40vh;
+	margin: 0 1vw 0 1vw;
+}
+
+
+
 /*****************************************************/
 /*************** EXPERIENCES SECTION *****************/
 /*****************************************************/

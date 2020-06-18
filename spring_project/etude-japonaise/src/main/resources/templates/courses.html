@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="fr">
+<head>
+	<meta charset="UTF-8">
+	<meta name="description" content="Retrouver rassemblées ici toutes les actualités de l'Ecole d'Aikido traditionnel du Nord. Informations sur les cours d'aïkido, les séances de yoga seitai, les stages, les conférences et les wébinaires, les dernières publications.">
+	<meta name="keywords" content="actualite,actualité,actualités,actualites,news,evenement,evenements,événement,événements,évènement,évènements,stage,stages,conference,conferences,conférence,conférences,seminaire,seminaires,séminaire,séminaires,webinaire,webinaires,wébinaire,wébinaires,webinar,ecole,école,club,clubs,dojo,dôjô,etude,étude,cours,séance,séances,seance,seances,entrainement,entrainements,ascese,ascèse,japonaise,japonais,japon,aikido,aikidô,aïkido,ki,chi,energie,esprit,spirituel,spirituelle,âme,technique,corporelle,seitai,seïtaï,seitaï,seïtai,yoga,yôga,yogas,yôgas,katsugen,undo,undô,undou,harmonie,bo,bô,nord,lens,universite,universites,université,universités,fac,faculte,facultes,faculté,facultés,recherche,théorie,theorie,théorique,theorique,geste,gestes,respiration,spontané,spontane,spontanéité,spontaneitecorps,structure,insconscient,insconsciente,sensei,senseï,osensei,osenseï,o'sensei,o'senseï,morihei,moriheï,ueshiba,goi,goï,masahisa,voie,traversi,bruno,fondateur,takemusu,aiki,paix,art,arts,martial,martiaux,traditionnel,traditionnelle,traditionnels,traditionnellles,kagura,mai,maï,danse,danses,hikitsuchi,michio,bu,budo,budô,edition,editions,édition,éditions,cenacle,cénacle,psychique,psyche,psyché" lang="fr">
+	<meta name="author" content="Joffrey CHASSAT">
+	<link rel="shortcut icon" href="favicon.ico">
+	
+	<link href="../static/css/style.css" th:href="@{css/style.css}" rel="stylesheet" type="text/css" title="Style par défaut">
+	<script src="../static/js/script.js" th:src="@{js/script.js}"></script> 
+	
+	<title>Etude japonaise - Notre offre de cours</title>
+</head>
+
+<body>
+
+	<header th:replace="../static/header :: header"></header>
+	<nav th:replace="../static/menu :: menu"></nav>
+
+	<section id="bloc_page">		
+		
+		<section th:fragment="courses" class="bloc_content" id="courses">
+
+			<h1 id="cours">Les cours et les différents clubs</h1>
+
+			<table id="planning">
+				<caption>Les cours proposés dans nos clubs en un coup d'oeil</caption>
+				<thead>
+				  <tr>
+					<th>lundi</th>
+					<th>mardi</th>
+					<th>mercredi</th>
+					<th>jeudi</th>
+					<th>vendredi</th>
+					<th>samedi</th>
+					<th>dimanche</th>
+				  </tr>
+				</thead>
+				<tbody>
+				  <tr>
+					<td></td>
+					<td></td>
+					<td></td>
+					<td></td>
+					<td></td>
+					<td></td>
+					<td></td>
+				  </tr>
+				  <tr>
+					<td></td>
+					<td></td>
+					<td></td>
+					<td></td>
+					<td></td>
+					<td></td>
+					<td>10h30 – 12h<br>
+						Lens</td>
+				  </tr>
+				  <tr>
+					<td></td>
+					<td></td>
+					<td></td>
+					<td></td>
+					<td></td>
+					<td></td>
+					<td></td>
+				  </tr>
+				  <tr>
+					<td></td>
+					<td></td>
+					<td></td>
+					<td></td>
+					<td></td>
+					<td></td>
+					<td></td>
+				  </tr>
+				  <tr>
+					<td>20h – 21h30
+						Roubaix</td>
+					<td></td>
+					<td>20h – 21h30
+						Lille</td>
+					<td></td>
+					<td>20h – 21h30
+						Roubaix</td>
+					<td>20h – 21h30
+						Lille</td>
+					<td></td>
+				  </tr>
+				  <tr>
+					<td></td>
+					<td></td>
+					<td></td>
+					<td></td>
+					<td></td>
+					<td></td>
+					<td></td>
+				  </tr>
+				</tbody>
+			</table>
+
+			<section class="bloc_content" id="courses_container">
+				<div class="courses_thumb"><a href="lille"><img src="images/courses/lille.jpg" title="Voir le Club de Lille" alt="Club de Lille"></a></div>
+				<div class="courses_thumb"><a href="lens"><img src="images/courses/lens.jpg" title="Voir le Club de Lens" alt="Club de Lens"></a></div>
+				<div class="courses_thumb"><a href="roubaix"><img src="images/courses/roubaix.jpg" title="Voir le Club de Roubaix" alt="Club de Roubaix"></a></div>
+				<div class="courses_thumb"><a href="brest"><img src="images/courses/brest.jpg" title="Voir le Club de Brest" alt="Club de Brest"></a></div>
+			</section>
+	
+		</section>		
+		
+	</section> <!-- end bloc_page -->
+
+	<footer th:replace="../static/footer :: footer"></footer>
+
+</body>
+</html>

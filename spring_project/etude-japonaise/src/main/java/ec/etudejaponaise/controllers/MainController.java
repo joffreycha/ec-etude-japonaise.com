@@ -25,6 +25,10 @@ public class MainController {
 		return "teaching";
 	}
 	
+	@GetMapping("cours")
+	public String display_courses() {
+		return "courses";
+	}
 	
 	@GetMapping("lille")
 	public String display_lille() {

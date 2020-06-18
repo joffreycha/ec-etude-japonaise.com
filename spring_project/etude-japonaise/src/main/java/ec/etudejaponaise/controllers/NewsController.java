@@ -49,7 +49,6 @@ public class NewsController {
 	
 	@GetMapping("{id}")
 	public News findById(@PathVariable Long id) {
-		System.out.println("début controller");
 		return this.newService.findById(id);
 	}
 	
