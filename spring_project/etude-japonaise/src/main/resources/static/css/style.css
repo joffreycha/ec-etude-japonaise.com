@@ -306,6 +306,11 @@ header #banner a {
 	width: 50%;
 }
 
+.pages {
+	font-size: 1.6em;
+	text-align: right;
+	list-style: none;
+}
 
 
 
@@ -322,15 +327,60 @@ header #banner a {
 	margin-left: 4vw;
 }
 
-.post {
+.news_post {
 	padding: 8vh 0 4vh 0;
 	border-bottom: 1px solid #2B2B2C; /*gris foncé*/
 }
 
-.pages {
-	font-size: 1.6em;
+
+
+/******************************************************/
+/******************* BIBLIOGRAPHY SECTION *********************/
+/******************************************************/
+
+#bloc_page article.publication_post h2 {
+	font-size: 1.2em;
+	color: #5255A6; /*bleu*/
+
+	font-weight: bold;
+	text-align: center;
+	margin-bottom: 6vh;
+}
+
+.publication_container {
+	display: flex;
+	justify-content: space-between;
+}
+
+.publication_img {
+	margin-right: 4vw;
+	width: 15vw;
+}
+
+.publication_post {
+	padding: 8vh 0 4vh 0;
+	border-bottom: 1px solid #2B2B2C; /*gris foncé*/
+}
+
+.publication_content::first-letter {
+	font-size: 3.5em;
+	margin: .1em 0.15em 0 0;
+	float: left;
+}
+
+.publication_infos {
 	text-align: right;
-	list-style: none;
+	margin: 0;
+	font-size: 1.1em;
+	color: #5255A6;
+	text-transform: capitalize;
+}
+
+.publication_info_comp {
+	text-align: right;
+	margin: 0;
+	font-size: 1.1em;
+	color: #5255A6;
 }
 
 
@@ -425,13 +475,6 @@ blockquote
 
 
 /* TEXT FORMAT TAGS */
-.dropcap
-{
-	float: left;
-	font-size: 3em;
-	padding: 0.3em 0.05em 0.03em 0;
- }
-
 .bold
 {
 	font-weight: bold;
@@ -442,7 +485,7 @@ blockquote
 	font-style: italic;
 }
 
-.unerline
+.underline
 {
 	text-decoration: underline;
 }

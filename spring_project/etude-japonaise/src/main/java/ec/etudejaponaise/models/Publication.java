@@ -30,4 +30,5 @@ public class Publication implements Serializable {
 	private String picture;
 	private String pictureName;
 	private String link;
+	private String infoComp;
 }
