@@ -9,9 +9,9 @@
 <footer th:fragment="footer" class="clear_float">
 	
 	<a href="#header">
-		<div class="page_up">
+		<button class="page_up" onClick="window.scroll({top: 0, left: 0, behavior: 'smooth'})">
 			<img src="images/arrow_up.png" alt="haut de page" title="Retour en haut">
-		</div>
+		</button>
 	</a>
 
 	<!--MENU-->
@@ -28,6 +28,8 @@
 			<li><a href="enseignement" title="Le fondateur">Le fondateur</a></li><!-- n1 -->
 
 			<li><a href="enseignement#enseignants" title="Les enseignants">Les enseignants</a></li><!-- n1 -->
+
+			<li><a href="cours" title="Notre offre de cours">Notre offre de cours</a></li><!-- n1 -->
 		</ul>
 
 		<ul>	
@@ -39,7 +41,7 @@
 			
 			<li><a href="roubaix" title="Club de Roubaix">Club de Roubaix</a></li><!-- n2 -->
 
-			<li><a href="brest" title="Club de Brest">Club de Brest</a></li><!-- n2 -->
+			<li><a href="brest" title="Stage de Brest">Stage de Brest</a></li><!-- n2 -->
 
 			<li><a href="stages" title="Conférences">Stages et conférences</a></li><!-- n1 -->
 		</ul>
@@ -99,7 +101,8 @@
 	</nav>
 
 	<p id="madeby">© 2020, Aikido Nord Club - Site créé par <a href="https://www.linkedin.com/in/joffrey-chassat/" target="_blank">Joffrey Chassat</a></p>
-			
+	
+	<script src="../static/js/script.js" th:src="@{js/script.js}"></script> 
 
 </footer>
 

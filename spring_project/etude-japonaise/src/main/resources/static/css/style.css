@@ -197,7 +197,7 @@ header #banner a {
 
 
 /*****************************************************/
-/******************* PAGE CONTENT ********************/
+/*************** PAGE CONTENT SECTION ****************/
 /*****************************************************/
 
 
@@ -222,7 +222,7 @@ header #banner a {
 	padding: 10px 0 10px 0;
 }
 
-/*sous-titres*/
+/*titres de sections*/
 #bloc_page h2 {
 	font-family: Arial, "Monotype Corsiva", "Cataneo BT", Andalus, serif;
 	font-size: 1.2em;
@@ -230,24 +230,6 @@ header #banner a {
 	text-align: left;
 
 	margin-bottom: 1em;
-}
-
-/*liens de la page LIENS*/
-#bloc_page h3 {
-	font-size: 1em;
-	color: #5255A6; /*bleu*/
-
-	font-weight: normal;
-	text-align: left;
-}
-
-/*titres des liens de la page LIENS*/
-#bloc_page h4 {
-	font-size: 1.2em;
-	color: #5255A6; /*bleu*/
-
-	font-weight: normal;
-	text-align: center;
 }
 
 /*noms enseignants*/
@@ -270,11 +252,11 @@ header #banner a {
 	text-align: center;
 }
 
+
+
 /*****************************************************/
 /*************** BLOC CONTENT SECTION ****************/
 /*****************************************************/
-
-
 
 .bloc_content {
 	max-width: 80vw;
@@ -295,18 +277,12 @@ header #banner a {
 	color: #FF6600;/*dark orange*/
 }
 
-.img_place {
-	margin-top: -10px;
-	max-width: 1800px;
-	width: 70%;
-}
-
 .img_group {
 	max-width: 1200px;
-	width: 50%;
+	width: 60%;
 }
 
-.pages {
+.page_numbers {
 	font-size: 1.6em;
 	text-align: right;
 	list-style: none;
@@ -315,12 +291,13 @@ header #banner a {
 
 
 /******************************************************/
-/******************* NEWS SECTION *********************/
+/******************** NEWS PAGE **********************/
 /******************************************************/
 
 .news_container {
 	display: flex;
 	justify-content: space-between;
+	flex-direction: row-reverse;
 }
 
 .news_img {
@@ -334,8 +311,24 @@ header #banner a {
 
 
 
+
 /******************************************************/
-/******************* BIBLIOGRAPHY SECTION *********************/
+/***************** TEACHING PAGE *******************/
+/******************************************************/
+
+.portrait_container {
+	display: flex;
+	justify-content: space-between;
+}
+
+.portrait_container img {
+	margin-right: 4vw;
+}
+
+
+
+/******************************************************/
+/***************** BIBLIOGRAPHY PAGE *******************/
 /******************************************************/
 
 #bloc_page article.publication_post h2 {
@@ -362,7 +355,7 @@ header #banner a {
 	border-bottom: 1px solid #2B2B2C; /*gris foncé*/
 }
 
-.publication_content::first-letter {
+.publication_content::first-letter, .blog_content::first-letter {
 	font-size: 3.5em;
 	margin: .1em 0.15em 0 0;
 	float: left;
@@ -387,7 +380,7 @@ header #banner a {
 
 
 /*****************************************************/
-/*************** COURSES SECTION *****************/
+/******************* COURSES PAGE *********************/
 /*****************************************************/
 
 #planning {
@@ -397,10 +390,11 @@ header #banner a {
 	margin: auto;
 	margin-top: 6vh;
 	vertical-align: middle;
+	caption-side: bottom;
 }
 
 #planning td, th {
-	border: solid 1px black;
+	border: solid 1px #212a47;
 	width: 7vw;
 	height: 7vh;
 }
@@ -413,6 +407,10 @@ header #banner a {
 	background-color: cornsilk;
 }
 
+#planning caption {
+	text-align: left;
+}
+
 #courses_container {
 	display: flex;
 	justify-content: space-evenly;
@@ -420,16 +418,44 @@ header #banner a {
 	margin-top: 10vh;
 }
 
-.courses_thumb img {
+.courses_thumb {
 	width: 30vw;
 	height: 40vh;
 	margin: 0 1vw 0 1vw;
+
+    background: black;
+}
+
+.courses_thumb img {
+	width: 100%;
+	height: 100%;
+}
+
+.courses_thumb img:hover {
+  	opacity: 0.5;
+}
+
+.courses_thumb p {
+	font-size: 3.2em;
+	color: rgb(155, 151, 151);
+}
+
+.map_container {
+	display: flex;
+	padding: 2vh 0;
+	justify-content: space-around;
+	background-color: #fff;
+	border: 2px solid #212a47;
+}
+
+.map {
+	width: 40vw;
+	height: 70vh;
 }
 
 
-
 /*****************************************************/
-/*************** EXPERIENCES SECTION *****************/
+/***************** EXPERIENCES PAGE *******************/
 /*****************************************************/
 
 /*footnotes*/
@@ -456,6 +482,21 @@ blockquote
 }
 
 
+
+
+
+/******************************************************/
+/****************** PARTNERS PAGE ********************/
+/******************************************************/
+
+.partner_container {
+	display: flex;
+	justify-content: space-between;
+}
+
+.partner_container img {
+	margin-right: 4vw;
+}
 
 
 
@@ -583,20 +624,28 @@ footer {
 }
 
 .page_up {
-	background-color: #5255A6;
-	text-align: center;
-	padding-top: 1vh;
-	padding-bottom: 0.4vh;
+	position: fixed;
+	right: 2.5%;
+	bottom: 2.5%;
+	width: 60px;
+	height: 60px;
+	border: none;
+	border-radius: 3px;
+	padding: 0;
+	display: none;
 }
 
 .page_up img {
-	width: 40px;
-	height: 40px;
+	background-color: silver;
+	width: 60px;
+	height: 60px;
 	box-shadow: none;
+	opacity: 0.7;
 }
 
 .page_up img:hover {
-	background: #6B89E6;
+	opacity: 1;
+	
 }
 
 #footer_nav {
@@ -634,4 +683,48 @@ footer {
 
 #madeby a:hover {
 	text-decoration: underline;
+}
+
+
+
+
+/******* SMARTPHONES DESIGN ********/
+
+@media screen and (max-device-width: 480px)
+{
+	body {	
+		font-size: 2.2em;
+	}
+
+	#cover, .page_down {
+		display: none;
+	}
+
+	#header_nav {
+		line-height: normal;
+	}
+
+	#header_nav li {
+		padding: 0;
+		float: none;
+	}
+
+	.news_container, .publication_container, .portrait_container, .partner_container {
+		flex-direction: column;
+	}
+
+	.news_container div, .publication_container div, .portrait_container div, .partner_container div {
+		margin: auto;
+	}
+		
+	.news_img, .publication_img, .portrait_img, .partner_img {
+		margin: auto;
+		width: 60vw;
+	}
+
+	#footer_nav {
+		flex-direction: column;
+	}
+	
+
 }

@@ -8,7 +8,6 @@
 	<link rel="shortcut icon" href="favicon.ico">
 		
 	<link href="../static/css/style.css" data-th-href="@{css/style.css}" rel="stylesheet" type="text/css" title="Style par défaut">
-	<script src="../static/js/script.js" data-th-src="@{js/script.js}"></script>  
 	
 	<title>Etude japonaise - Bibliographie</title>
 </head>
@@ -31,24 +30,24 @@
 			<article data-th-each="p:${listPublications}" class="publication_post">
 				<h2><cite data-th-text=${p.title}></cite></h2>
 
-				<p data-th-text="'De ' + ${p.author}" class="publication_infos"></p>
+				<p class="publication_infos" th:if="${p.author != null}" data-th-text="'De ' + ${p.author}"></p>
 
-				<p data-th-text=${p.infoComp} class="publication_info_comp"></p>
+				<p class="publication_info_comp" th:if="${p.infoComp != null}" data-th-text=${p.infoComp}></p>
 
-				<p data-th-text="${p.publisher} + ', ' + ${p.year} + ' (ISBN-13 : ' + ${p.isbn} + ')'" class="publication_infos"></p>
+				<p class="publication_infos" data-th-text="${p?.publisher} + ', ' + ${p?.year} + ' (ISBN-13 : ' + ${p?.isbn} + ')'"></p>
 	
 				<div class="publication_container">	
-					<div >
+					<div>
 						<img class="publication_img" data-th-src="@{images/bibliography/{picture}/(picture=${p.picture})}" data-th-title="${p.pictureName}" data-th-alt="${p.pictureName}">
 					</div>
 					
 					<div>
-						<p data-th-utext=${p.summary} class="publication_content"></p>
+						<p data-th-utext=${p?.summary} class="publication_content">Pas encore de résumé pour cette publication</p>
 					</div>	
 				</div>
 			</article>
 
-			<ul class="pages">
+			<ul class="page_numbers">
 				<li data-th-each="page,status:${pages}">
 					<a data-th-text="${status.index}"></a>
 				</li>

@@ -8,7 +8,6 @@
 	<link rel="shortcut icon" href="favicon.ico">
 	
 	<link href="../static/css/style.css" th:href="@{css/style.css}" rel="stylesheet" type="text/css" title="Style par défaut">
-	<script src="../static/js/script.js" th:src="@{js/script.js}"></script> 
 	
 	<title>Etude japonaise - Notre offre de cours</title>
 </head>
@@ -24,8 +23,10 @@
 
 			<h1 id="cours">Les cours et les différents clubs</h1>
 
+			<h2>Les cours proposés dans nos clubs en un coup d'oeil</h2>
+
 			<table id="planning">
-				<caption>Les cours proposés dans nos clubs en un coup d'oeil</caption>
+				<caption>*Les cours de Brest se présentent sous la forme d'un stage annuel (voir la page de Brest pour plus d'infos)</caption>
 				<thead>
 				  <tr>
 					<th>lundi</th>
@@ -38,15 +39,6 @@
 				  </tr>
 				</thead>
 				<tbody>
-				  <tr>
-					<td></td>
-					<td></td>
-					<td></td>
-					<td></td>
-					<td></td>
-					<td></td>
-					<td></td>
-				  </tr>
 				  <tr>
 					<td></td>
 					<td></td>
@@ -100,11 +92,29 @@
 				</tbody>
 			</table>
 
-			<section class="bloc_content" id="courses_container">
-				<div class="courses_thumb"><a href="lille"><img src="images/courses/lille.jpg" title="Voir le Club de Lille" alt="Club de Lille"></a></div>
-				<div class="courses_thumb"><a href="lens"><img src="images/courses/lens.jpg" title="Voir le Club de Lens" alt="Club de Lens"></a></div>
-				<div class="courses_thumb"><a href="roubaix"><img src="images/courses/roubaix.jpg" title="Voir le Club de Roubaix" alt="Club de Roubaix"></a></div>
-				<div class="courses_thumb"><a href="brest"><img src="images/courses/brest.jpg" title="Voir le Club de Brest" alt="Club de Brest"></a></div>
+			<section class="bloc_content">
+				<h2>Les dojos</h2>
+
+				<div id="courses_container">
+					<div class="courses_thumb">
+						<a href="lille"><img src="images/courses/lille.jpg" title="Voir le Club de Lille" alt="Club de Lille"></a>
+						<p>Club de Lille</p>
+					</div>
+
+					<div class="courses_thumb">
+						<a href="lens"><img src="images/courses/lens.jpg" title="Voir le Club de Lens" alt="Club de Lens"></a>
+						<p>Club de Lens</p>
+					</div>
+
+					<div class="courses_thumb">
+						<a href="roubaix"><img src="images/courses/roubaix.jpg" title="Voir le Club de Roubaix" alt="Club de Roubaix"></a>
+						<p>Club de Roubaix</p>
+					</div>
+					<div class="courses_thumb">
+						<a href="brest"><img src="images/courses/brest.jpg" title="Voir le Club de Brest" alt="Club de Brest"></a>
+						<p>Club de Brest</p>
+					</div>
+				</div>
 			</section>
 	
 		</section>		

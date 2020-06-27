@@ -8,7 +8,6 @@
 	<link rel="shortcut icon" href="favicon.ico">
 	
 	<link href="../static/css/style.css" data-th-href="@{css/style.css}" rel="stylesheet" type="text/css" title="Style par défaut">
-	<script src="../static/js/script.js" data-th-src="@{js/script.js}"></script> 
 	
 	<title>Etude japonaise - Actualités</title>
 </head>
@@ -24,17 +23,17 @@
 
 			<h1 id="actualite">Actualité de l'école</h1>
 				
-			<div data-th-each="n:${listNews}" class="news_post">		
+			<article data-th-each="n:${listNews}" class="news_post">		
 				<h3><span data-th-text="@{News du {date} ( date=${#temporals.format(n.date, 'dd-MMMM-YYY' )} )}" class="italic"></span></h3>
 				
 				<div class="news_container">
-					<p data-th-utext="${n.content}"></p>
-					
-					<div class="news_img"><img th:src="@{images/news/{picture}/(picture=${n.picture})}" data-th-title="${n.pictureName}" data-th-alt="${n.pictureName}"></div>
+					<div><img class="news_img" th:src="@{images/news/{picture}/(picture=${n.picture})}" data-th-title="${n.pictureName}" data-th-alt="${n.pictureName}"></div>
+
+					<p data-th-utext="${n.content}"></p>					
 				</div>
-			</div>
+			</article>
 			
-			<ul class="pages">
+			<ul class="page_numbers">
 				<li data-th-each="page,status:${pages}">
 					<a data-th-text="${status.index}"></a>
 				</li>
