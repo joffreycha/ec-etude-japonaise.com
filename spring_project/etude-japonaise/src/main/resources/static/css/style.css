@@ -636,7 +636,7 @@ footer {
 }
 
 .page_up img {
-	background-color: silver;
+	background-color: rgba(155, 151, 151, 0.5);
 	width: 60px;
 	height: 60px;
 	box-shadow: none;
@@ -644,8 +644,7 @@ footer {
 }
 
 .page_up img:hover {
-	opacity: 1;
-	
+	background-color: rgba(155, 151, 151, 1);
 }
 
 #footer_nav {
@@ -726,5 +725,14 @@ footer {
 		flex-direction: column;
 	}
 	
+	.page_up {
+		width: 80px;
+		height: 80px;
+	}
+
+	.page_up img {
+		width: 80px;
+		height: 80px;
+	}
 
 }
