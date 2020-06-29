@@ -283,12 +283,33 @@ header #banner a {
 }
 
 .page_numbers {
-	font-size: 1.6em;
+	font-size: 1.4em;
 	text-align: right;
-	list-style: none;
 }
 
+.page_numbers li {
+	display: inline;
+	padding: .6em .3em;
+	margin: 0px 10px 10px 10px;
+	border-radius: 3px;
+	cursor: pointer;
+}
 
+.page_numbers li:hover {
+	background: rgba(107, 137, 230, .7);
+}
+
+.page_numbers a {
+	padding: .5em;
+}
+
+.active {
+	background: #45599c;
+}
+
+.active a {
+	color: #FFFFFF;
+}
 
 /******************************************************/
 /******************** NEWS PAGE **********************/
@@ -633,6 +654,7 @@ footer {
 	border-radius: 3px;
 	padding: 0;
 	display: none;
+	cursor: pointer;
 }
 
 .page_up img {

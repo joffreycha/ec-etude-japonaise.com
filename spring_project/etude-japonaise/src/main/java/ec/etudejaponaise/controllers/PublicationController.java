@@ -34,6 +34,7 @@ public class PublicationController {
 		Page<Publication> pagePublication = this.publicationService.findPartial(page);
 		model.addAttribute("listPublications", pagePublication.getContent());
 		model.addAttribute("pages", new int[pagePublication.getTotalPages()]);
+		model.addAttribute("currentPage", page);
 		return "bibliography";
 	}
 	

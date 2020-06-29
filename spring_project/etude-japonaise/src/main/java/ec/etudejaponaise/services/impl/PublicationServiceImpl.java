@@ -5,6 +5,7 @@ import java.util.Optional;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.PageRequest;
+import org.springframework.data.domain.Sort;
 import org.springframework.stereotype.Service;
 
 import ec.etudejaponaise.models.News;
@@ -24,7 +25,7 @@ public class PublicationServiceImpl implements PublicationService {
 	
 	@Override
 	public Page<Publication> findPartial(int page) {
-		return this.publicationRepository.findAll(PageRequest.of(0, 10));
+		return this.publicationRepository.findAll( PageRequest.of(page, 5, Sort.by(Sort.Direction.DESC, "Id")));
 	}
 
 	@Override

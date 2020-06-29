@@ -5,6 +5,7 @@ import java.util.Optional;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.data.domain.Page;
 import org.springframework.data.domain.PageRequest;
+import org.springframework.data.domain.Sort;
 import org.springframework.stereotype.Service;
 
 import ec.etudejaponaise.models.News;
@@ -23,7 +24,7 @@ public class NewsServiceImpl implements NewService {
 	
 	@Override
 	public Page<News> findPartial(int page) {
-		return this.newsRepository.findAll(PageRequest.of(0, 10));
+		return this.newsRepository.findAll(PageRequest.of(page, 10, Sort.by(Sort.Direction.DESC, "date")));
 	}
 
 	@Override

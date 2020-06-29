@@ -34,6 +34,7 @@ public class NewsController {
 		Page<News> pageNews = this.newService.findPartial(page);
 		model.addAttribute("listNews", pageNews.getContent());
 		model.addAttribute("pages", new int[pageNews.getTotalPages()]);
+		model.addAttribute("currentPage", page);
 		return "news";
 	}
 	
