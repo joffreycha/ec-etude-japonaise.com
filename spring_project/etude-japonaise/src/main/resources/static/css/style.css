@@ -94,6 +94,7 @@ header #banner a {
 	margin: 0;
 	padding: 7px 6px 0;
 	line-height: 100%;
+	display: inline-block;
 }
 	
 #header_nav li {
@@ -187,11 +188,6 @@ header #banner a {
 	height: 0;
 }
 
-#header_nav {
-	display: inline-block;
-} 
-
-
 
 
 
@@ -282,25 +278,26 @@ header #banner a {
 	width: 60%;
 }
 
-.page_numbers {
+.pagination {
 	font-size: 1.4em;
 	text-align: right;
+	line-height: 100%;
 }
 
-.page_numbers li {
-	display: inline;
-	padding: .6em .3em;
-	margin: 0px 10px 10px 10px;
+.pagination li {
+	display: inline-flex;
 	border-radius: 3px;
-	cursor: pointer;
+	margin: 0 5px 0 5px;
 }
 
-.page_numbers li:hover {
+.pagination a {
+	padding: 13px 17px;
+	text-shadow: 0 1px 1px rgba(0,0,0, .3);
+}
+
+.pagination li:hover > a {
 	background: rgba(107, 137, 230, .7);
-}
-
-.page_numbers a {
-	padding: .5em;
+	border-radius: 3px;
 }
 
 .active {
@@ -376,7 +373,7 @@ header #banner a {
 	border-bottom: 1px solid #2B2B2C; /*gris foncé*/
 }
 
-.publication_content::first-letter, .blog_content::first-letter {
+.publication_content:first-letter, .blog_content:first-letter {
 	font-size: 3.5em;
 	margin: .1em 0.15em 0 0;
 	float: left;
@@ -421,11 +418,15 @@ header #banner a {
 }
 
 #planning thead {
-	background-color: khaki;
+	background-color: rgb(182, 179, 166);
 }
 
 #planning tbody tr {
-	background-color: cornsilk;
+	background-color: rgb(248, 236, 186);
+}
+
+#planning tbody tr:nth-child(even) {
+	background-color: rgb(207, 198, 158);
 }
 
 #planning caption {
@@ -465,7 +466,7 @@ header #banner a {
 	display: flex;
 	padding: 2vh 0;
 	justify-content: space-around;
-	background-color: #fff;
+	background-color: rgb(241, 241, 241);
 	border: 2px solid #212a47;
 }
 
@@ -676,6 +677,10 @@ footer {
 
 #social {
 	margin-top: 6.5vh;
+}
+
+#social img {
+	width: 35px;
 }
 
 #footer_nav li {
