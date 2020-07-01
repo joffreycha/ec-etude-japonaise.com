@@ -331,9 +331,9 @@ figcaption {
 }
 
 .publication_container {
-	display: flex;
-	justify-content: space-between;
-	margin-top: 2em;
+    display: flex;
+    justify-content: space-between;
+    margin-top: 2em;
 }
 
 .publication_img {
@@ -472,6 +472,7 @@ figcaption {
 
 .dojo img {
 	width: 25vw;
+	margin-top: 2em;
 }
 
 

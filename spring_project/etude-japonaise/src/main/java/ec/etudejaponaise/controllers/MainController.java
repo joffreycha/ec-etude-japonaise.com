@@ -71,10 +71,5 @@ public class MainController {
 	public String display_links() {
 		return "links";
 	}
-	
-	@GetMapping("plan_du_site")
-	public String display_siteMap() {
-		return "map";
-	}
 }
 	
