@@ -17,10 +17,10 @@
 	<header data-th-replace="../static/header :: header"></header>
 	<nav data-th-replace="../static/menu :: menu"></nav>
 
-	<section id="bloc_page">		
+	<section id="bloc_page">
 		
 		<section data-th-fragment="news" class="bloc_content" id="news">
-			<h1 id="actualite">Actualité de l'école</h1>
+			<h1 id="actualite">L'actualité de l'école</h1>
 				
 			<article data-th-each="n:${listNews}" class="news_post">		
 				<h3><span data-th-text="@{News du {date} ( date=${#temporals.format(n.date, 'dd-MMMM-YYY' )} )}" class="italic"></span></h3>

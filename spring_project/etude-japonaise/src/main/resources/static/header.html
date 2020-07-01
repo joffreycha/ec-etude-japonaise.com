@@ -16,17 +16,16 @@
 				</a>
 				
 			</h1>
+		</div>
 
-			<div th:if="${#httpServletRequest.requestURI == '/accueil' or #httpServletRequest.requestURI == '/index' or #httpServletRequest.requestURI == '/'}">
-				<div id="cover"></div>
+		<div th:if="${#httpServletRequest.requestURI == '/accueil' or #httpServletRequest.requestURI == '/index' or #httpServletRequest.requestURI == '/'}">
+			<div id="cover"></div>
 
-				<a href="#menu">
-					<div class="page_down">
-						<img src="images/arrow_up.png" alt="Aller au site" title="Aller au menu">
-					</div>
-				</a>
-			</div>
-			
+			<a href="#menu">
+				<div class="page_down">
+					<img src="images/arrow_up.png" alt="Aller au site" title="Aller au menu">
+				</div>
+			</a>
 		</div>
 
 	</header>

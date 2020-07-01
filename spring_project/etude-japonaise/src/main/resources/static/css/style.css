@@ -32,7 +32,7 @@ body img {
     background-color: #212a47;
 }
 
-header #banner h1 {
+header h1 {
 	margin: 0;
 	padding: 1vw;
 	font-size: 2em;
@@ -41,7 +41,7 @@ header #banner h1 {
 	background-repeat: no-repeat;
 }
 
-header #banner a {
+header a {
 	text-decoration: none;
 	color: #FFFFFF;
 }
@@ -181,7 +181,7 @@ header #banner a {
 /*****************************************************/
 
 #bloc_page {
-	margin: 4vh 0 20vh 0;
+	margin: 4vh 0 10vh 0;
 }
 
 /*titres des pages*/
@@ -194,36 +194,6 @@ header #banner a {
 	text-align: center;
 	margin: 6vh 0 4vh 0;
 	padding: 10px 0 10px 0;
-}
-
-/*titres de sections*/
-#bloc_page h2 {
-	font-family: Arial, "Monotype Corsiva", "Cataneo BT", Andalus, serif;
-	font-size: 1.2em;
-
-	text-align: left;
-
-	margin-bottom: 1em;
-}
-
-/*noms enseignants*/
-#bloc_page h5 {
-	font-family: Arial, "Monotype Corsiva", "Cataneo BT", Andalus, serif;
-	font-size: 1.2em;
-
-	text-align: center;
-	margin-top: 3em;
-	margin-bottom: 1.8em;
-}
-
-#bloc_page h6 {
-	font-size: 1.1em;
-	color: #5255A6; /*bleu*/
-
-	font-weight: normal;
-	font-style: italic;
-
-	text-align: center;
 }
 
 
@@ -239,6 +209,7 @@ header #banner a {
 
 .bloc_content p {
 	line-height: 1.6em;
+	margin: 0;
 }
 
 .bloc_content a {
@@ -264,7 +235,7 @@ header #banner a {
 .pagination li {
 	display: inline-flex;
 	border-radius: 3px;
-	margin: 0 4px 0 4px;
+	margin: 0 2px 0 2px;
 }
 
 .pagination a {
@@ -290,6 +261,11 @@ header #banner a {
 /******************** NEWS PAGE **********************/
 /******************************************************/
 
+#news h3 {
+	font-size: 1.2em;
+	font-style: italic;
+}
+
 .news_container {
 	display: flex;
 	justify-content: space-between;
@@ -301,14 +277,33 @@ header #banner a {
 }
 
 .news_post {
-	padding: 8vh 0 4vh 0;
+	padding: 4vh 0 4vh 0;
 	border-bottom: 1px solid #2B2B2C; /*gris foncé*/
+}
+
+
+/******************************************************/
+/******************** AIKIDO PAGE *********************/
+/******************************************************/
+
+figcaption {
+	margin-top: .7em;
 }
 
 
 /******************************************************/
 /***************** TEACHING PAGE *******************/
 /******************************************************/
+
+/*noms enseignants*/
+.teaching h3 {
+	font-family: Arial, "Monotype Corsiva", "Cataneo BT", Andalus, serif;
+	font-size: 1.2em;
+
+	text-align: center;
+	margin-top: 3em;
+	margin-bottom: 1.8em;
+}
 
 .portrait_container {
 	display: flex;
@@ -338,6 +333,7 @@ header #banner a {
 .publication_container {
 	display: flex;
 	justify-content: space-between;
+	margin-top: 2em;
 }
 
 .publication_img {
@@ -375,6 +371,16 @@ header #banner a {
 /*****************************************************/
 /******************* COURSES PAGE *********************/
 /*****************************************************/
+
+#courses h2 {
+	font-size: 1.2em;
+	color: #212a47;
+	text-align: center;
+	margin-top: 2.3em;
+	padding: .5em 0;
+	border: #212a47 1px solid;
+	font-weight: bold;
+}
 
 #planning {
 	border: solid black 1px;
@@ -470,36 +476,26 @@ header #banner a {
 
 
 /*****************************************************/
-/***************** EXPERIENCES PAGE *******************/
+/******************* CLUBS PAGES *********************/
 /*****************************************************/
 
-/*footnotes*/
-a.chiffre_note
-{
-	color: #2B2B2C;/*gris fonc�*/
-	text-decoration: none;
-	font-size: 0.8em;
-}
-
-p.note
-{
-	line-height: 1.6em;
-	font-size: 0.7em;
-	text-align: justify;
-}
-
-blockquote
-{
-	line-height: 1.5em;
-	font-size: 0.9em;
-	text-align: right;
-	font-style: italic;
+.club h2 {
+	font-size: 1.2em;
+	text-align: left;
+	margin-top: 2em;
 }
 
 
 /******************************************************/
 /****************** PARTNERS PAGE ********************/
 /******************************************************/
+
+#partners h2 {
+	text-align: left;
+	font-size: 1.4em;
+	margin-top: 3em;
+	margin-bottom: 1.5em;
+}
 
 .partner_container {
 	display: flex;
@@ -665,7 +661,7 @@ footer {
 		display: none;
 	}
 
-	header #banner h1 {
+	header h1 {
 		font-size: 1.4em;
 	}
 
@@ -679,7 +675,7 @@ footer {
 		flex-direction: column;
 	}
 
-	.news_container div, .publication_container div, .portrait_container div, .partner_container div {
+	.news_container div, .publication_container div, .portrait_container article, .partner_container div {
 		margin: auto;
 	}
 		
