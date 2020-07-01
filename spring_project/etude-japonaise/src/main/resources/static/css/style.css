@@ -315,8 +315,10 @@ header #banner a {
 	justify-content: space-between;
 }
 
-.portrait_container img {
+.portrait_img {
 	margin-right: 4vw;
+	width: 20vw;
+	max-width: 250px;
 }
 
 
@@ -684,6 +686,7 @@ footer {
 	.news_img, .publication_img, .portrait_img, .partner_img {
 		margin: auto;
 		width: 30vw;
+		max-width: none;
 	}
 
 	#footer_nav {
