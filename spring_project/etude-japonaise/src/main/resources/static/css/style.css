@@ -1,7 +1,5 @@
 
 
-
-
 /*************************************************/
 /******************** GLOBAL *********************/
 /*************************************************/
@@ -24,8 +22,6 @@ body img {
 	box-shadow: 10px 10px 5px -2px rgba(0, 0, 0, 0.4);
 	border-radius: 3px;
 }
-
-
 
 
 /*************************************************/
@@ -67,7 +63,6 @@ header #banner a {
 	transform: scaleY(-1); /* retourne l'image */
 }
 
-
 .page_down img {
 	width: 40px;
 	height: 40px;
@@ -82,7 +77,6 @@ header #banner a {
 /*************************************************/
 /********************* MENU **********************/
 /*************************************************/
-
 
 #menu {
 	font: normal .9em/0.7em Arial, Helvetica, sans-serif;
@@ -117,12 +111,6 @@ header #banner a {
 	text-shadow: 0 1px 1px rgba(0,0,0, .3);
 }
 
-/*
-#header_nav a:hover {
-	background: #0078FF;
-	color: #444444;
-}
-*/
 /* main level link hover */
 #header_nav li:hover > a {
 	background: #6B89E6;
@@ -178,7 +166,6 @@ header #banner a {
 }
 
 /* clearfix */
-
 #header_nav:after {
 	content: ".";
 	display: block;
@@ -189,19 +176,13 @@ header #banner a {
 }
 
 
-
-
-
 /*****************************************************/
 /*************** PAGE CONTENT SECTION ****************/
 /*****************************************************/
 
-
-
 #bloc_page {
 	margin: 4vh 0 20vh 0;
 }
-
 
 /*titres des pages*/
 #bloc_page h1 {
@@ -210,11 +191,8 @@ header #banner a {
 	font-weight: normal;
 	color: white; /*bleu*/
 	background-color: #212a47;
-
 	text-align: center;
-
-	margin: 10px 0 10px 0;
-	/*margin: 10px 500px 0 500px;*/
+	margin: 6vh 0 4vh 0;
 	padding: 10px 0 10px 0;
 }
 
@@ -234,7 +212,7 @@ header #banner a {
 	font-size: 1.2em;
 
 	text-align: center;
-	margin-top: 4em;
+	margin-top: 3em;
 	margin-bottom: 1.8em;
 }
 
@@ -247,7 +225,6 @@ header #banner a {
 
 	text-align: center;
 }
-
 
 
 /*****************************************************/
@@ -287,7 +264,7 @@ header #banner a {
 .pagination li {
 	display: inline-flex;
 	border-radius: 3px;
-	margin: 0 5px 0 5px;
+	margin: 0 4px 0 4px;
 }
 
 .pagination a {
@@ -307,6 +284,7 @@ header #banner a {
 .active a {
 	color: #FFFFFF;
 }
+
 
 /******************************************************/
 /******************** NEWS PAGE **********************/
@@ -328,8 +306,6 @@ header #banner a {
 }
 
 
-
-
 /******************************************************/
 /***************** TEACHING PAGE *******************/
 /******************************************************/
@@ -342,7 +318,6 @@ header #banner a {
 .portrait_container img {
 	margin-right: 4vw;
 }
-
 
 
 /******************************************************/
@@ -395,19 +370,16 @@ header #banner a {
 }
 
 
-
-
 /*****************************************************/
 /******************* COURSES PAGE *********************/
 /*****************************************************/
 
 #planning {
-	border-collapse: collapse;
+	border: solid black 1px;
 	text-align: center;
 	table-layout: auto;
 	margin: auto;
 	margin-top: 6vh;
-	vertical-align: middle;
 	caption-side: bottom;
 }
 
@@ -419,6 +391,11 @@ header #banner a {
 
 #planning thead {
 	background-color: rgb(182, 179, 166);
+	vertical-align: middle;
+}
+
+#planning tbody {
+	vertical-align: middle;
 }
 
 #planning tbody tr {
@@ -441,25 +418,35 @@ header #banner a {
 }
 
 .courses_thumb {
-	width: 30vw;
-	height: 40vh;
-	margin: 0 1vw 0 1vw;
-
-    background: black;
+	margin: 0 1vw 3vh 1vw;
+	position: relative;
+	cursor: pointer;
 }
 
 .courses_thumb img {
-	width: 100%;
-	height: 100%;
+	width: 30vw;
+	height: 40vh;
 }
 
-.courses_thumb img:hover {
-  	opacity: 0.5;
+.courses_thumb:hover {
+	opacity: .8;
 }
 
 .courses_thumb p {
+	position: absolute;
 	font-size: 3.2em;
-	color: rgb(155, 151, 151);
+	top: 40%;
+	width: 100%;
+	z-index: 1;
+	margin: auto;
+	text-align: center;
+	text-shadow: grey;
+	text-shadow: 0 1px 1px rgba(0,0,0, .3);
+	line-height: 100%;
+}
+
+.courses_thumb a {
+	color: white;
 }
 
 .map_container {
@@ -508,9 +495,6 @@ blockquote
 }
 
 
-
-
-
 /******************************************************/
 /****************** PARTNERS PAGE ********************/
 /******************************************************/
@@ -525,23 +509,12 @@ blockquote
 }
 
 
-
-
-
 /*****************************************************/
-/********************* TITLES ************************/
+/******************* FORMATTING **********************/
 /*****************************************************/
-
-
-
-
-
-
-
-
-
 
 /* TEXT FORMAT TAGS */
+
 .bold
 {
 	font-weight: bold;
@@ -561,29 +534,6 @@ blockquote
 {
 	font-variant: small-caps;
 }
-
-body #bloc_page h1.alerte
-{
-	color: #FF6600;/*orange fonc�*/
-	margin-bottom: -0.8em;
-}
-
-body #bloc_page h4.alerte
-{
-	color: #FF6600;/*orange fonc�*/
-}
-
-
-#bloc_page .lien_fb
-{
-	margin: auto;
-	text-align: right;
-	font-size: 1em;
-
-}
-
-
-
 
 
 /******** FLOATING ********/
@@ -606,7 +556,7 @@ body #bloc_page h4.alerte
 {
 	display: block;
 	text-align: center;
-	margin: 10vh 4vw 10vh 4vw;
+	margin: 6vh 0;
 }
 
 
@@ -614,27 +564,6 @@ body #bloc_page h4.alerte
 {
 	clear: both;
 }
-
-
-
-/*******TABLEAU DE LA PAGE RECHERCHE*******/
-table.research td
-{
-	width: auto;
-}
-
-table.research li
-{
-	list-style-type: none;
-}
-
-/*l�gende des photos*/
-#bloc_page ul.legend li
-{
-	margin-bottom: 2.8em;
-}
-
-
 
 
 /*****************************************************/
@@ -718,9 +647,75 @@ footer {
 
 
 
-/******* SMARTPHONES DESIGN ********/
+/************************************
+*************************************
+******** TABLETTES DESIGN *********
+*************************************
+*************************************/
 
-@media screen and (max-device-width: 480px)
+@media screen and (480px <= width <= 1024px)
+{
+	body {	
+		font-size: 1.6em;
+	}
+
+	#cover, .page_down {
+		display: none;
+	}
+
+	header #banner h1 {
+		font-size: 1.4em;
+	}
+
+	#header_nav li {
+		padding: 0;
+		float: none;
+		font-size: 1em;
+	}
+
+	.news_container, .publication_container, .portrait_container, .partner_container {
+		flex-direction: column;
+	}
+
+	.news_container div, .publication_container div, .portrait_container div, .partner_container div {
+		margin: auto;
+	}
+		
+	.news_img, .publication_img, .portrait_img, .partner_img {
+		margin: auto;
+		width: 30vw;
+	}
+
+	#footer_nav {
+		flex-direction: column;
+	}
+	
+	.page_up {
+		width: 70px;
+		height: 70px;
+	}
+
+	.page_up img {
+		width: 70px;
+		height: 70px;
+	}
+
+	#social img {
+		width: 60px;
+	}
+
+}
+
+
+
+
+/************************************
+*************************************
+******** SMARTPHONES DESIGN *********
+*************************************
+*************************************/
+
+@media screen and (max-device-width: 480px), (orientation: portrait)
 {
 	body {	
 		font-size: 2.2em;
@@ -737,6 +732,11 @@ footer {
 	#header_nav li {
 		padding: 0;
 		float: none;
+	}
+
+	#courses_container {
+		flex-direction: column;
+		align-content: center;
 	}
 
 	.news_container, .publication_container, .portrait_container, .partner_container {
@@ -764,6 +764,10 @@ footer {
 	.page_up img {
 		width: 80px;
 		height: 80px;
+	}
+
+	#social img {
+		width: 80px;
 	}
 
 }
