@@ -629,6 +629,10 @@ footer {
 	text-decoration: underline;
 }
 
+#social .fb {
+	border-radius: 50%;
+}
+
 #madeby {
 	text-align: center;
 	margin-top: 4vh;
