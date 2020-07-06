@@ -52,15 +52,11 @@ public class MainController {
 	
 	
 	
-	@GetMapping("recherche")
-	public String display_reasearch() {
-		return "research";
+	@GetMapping("edit")
+	public String display_editor() {
+		return "editor";
 	}
 	
-	@GetMapping("experiences")
-	public String display_experiences() {
-		return "experiences";
-	}
 	
 	@GetMapping("partenaires")
 	public String display_partners() {

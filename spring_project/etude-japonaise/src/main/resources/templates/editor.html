@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org" lang="fr">
+<head>
+  <meta charset="UTF-8">
+    <title>Editeur de texte</title>
+
+ 	<script src="webjars/tinymce/4.7.9/tinymce.min.js" referrerpolicy="origin"></script>
+    
+    <script>
+        tinymce.init({
+          selector: 'textarea',
+          plugins : "link,image,preview,save,lists,autolink,contextmenu,searchreplace,hr",
+          
+          menubar: false,
+		  toolbar: 'cancel save undo redo | cut copy paste searchreplace | bold italic underline strikethrough sub sup | hr blockquote removeformat | alignleft aligncenter alignright alignjustify | bullist numlist | outdent indent | link image | preview',
+          //fixed_toolbar_container: '#mytoolbar',
+          //inline: true
+
+          branding: false,
+          elementpath: false,
+          resize: false,
+          height : 300,
+         
+		  // alternative config for mobile
+		  mobile: { 
+		    theme: 'mobile',
+		    plugins: [ 'autosave', 'lists', 'autolink' ],
+		    toolbar: [ 'undo', 'bold', 'italic', 'styleselect' ]
+		  }
+        });
+    </script>
+   
+</head>
+<body>
+
+    <h1>Editeur de texte</h1>
+    <form method="post">
+      <textarea id="mytextarea"></textarea>
+    </form>
+
+       
+</body>
+</html>
