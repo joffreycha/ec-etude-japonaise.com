@@ -34,15 +34,17 @@
 				<h2 data-th-text="${s.title}"></h2>
 
 				<h3 data-th-text="${s?.subtitle}"></h3>
-				<h4 th:if="@{s.speaker != null}" data-th-text="'Par ' + ${s.speaker}"></h4>
+				<h4 data-th-if="@{s.speaker != null}" data-th-text="'Intervenant(s) : ' + ${s.speaker}"></h4>
 
-				<div><img data-th-src="@{images/stages/{picture}/(picture=${s.picture})}" data-th-title="${s?.pictureName}" data-th-alt="${s?.pictureName}"></div>
+				<div data-th-if="${s.picture != null }">
+					<img data-th-src="@{images/stages/{picture}/(picture=${s.picture}) }" data-th-title="${s?.pictureName}" data-th-alt="${s?.pictureName}">
+				</div>
 
-				<p data-th-utext="${s?.address}"></p>
+				<p data-th-utext="${s?.address}" class="address"></p>
 								
-				<p data-th-utext="${s?.description}"></p>
+				<p data-th-utext="${s?.description}" class="description"></p>
 
-				<p data-th-utext="${s?.terms}"></p>
+				<p data-th-utext="${s?.terms}" class="terms"></p>
 
 			</article>
 
