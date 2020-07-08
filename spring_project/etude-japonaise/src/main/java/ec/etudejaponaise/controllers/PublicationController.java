@@ -30,11 +30,14 @@ public class PublicationController {
 	}
 	
 	@GetMapping("")
-	public String findAll(Model model, @RequestParam(name="page", defaultValue = "0") int page) {
-		Page<Publication> pagePublication = this.publicationService.findPartial(page);
+	public String search(Model model, 
+			@RequestParam(name="page", defaultValue = "0") int page,
+			@RequestParam(name="motCle", defaultValue = "") String keyword) {
+		Page<Publication> pagePublication = this.publicationService.findPartial(page, keyword);
 		model.addAttribute("listPublications", pagePublication.getContent());
 		model.addAttribute("pages", new int[pagePublication.getTotalPages()]);
 		model.addAttribute("currentPage", page);
+		model.addAttribute("motCle", keyword);
 		return "bibliography";
 	}
 	
@@ -44,13 +47,22 @@ public class PublicationController {
 	}
 	
 	@DeleteMapping("{id}")
-	public void delete(@PathVariable Long id) {
-			this.publicationService.deleteById(id);
+	public String delete(@PathVariable Long id, 
+			@RequestParam(name="motCle", defaultValue = "") String keyword) {
+		this.publicationService.deleteById(id);
+		return "redirect:/bibliographie?motCle=" + keyword;
+
 	}
 	
+	// Affchage la page de modification d'une publication à partir de son id
 	@GetMapping("{id}")
-	public Publication findById(@PathVariable Long id) {
-		return this.publicationService.findById(id);
+	public String findById(Model model, 
+			@PathVariable Long id) {
+		System.out.println("id = " + id);
+		Publication p = this.publicationService.findById(id);
+		System.out.println("p = " + p);
+		model.addAttribute("publication", p);
+		return "update_publication";
 	}
 	
 }

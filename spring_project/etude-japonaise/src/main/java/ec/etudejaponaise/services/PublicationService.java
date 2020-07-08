@@ -8,7 +8,7 @@ public interface PublicationService {
 
 	public Publication save(Publication p);
 	
-	public Page<Publication> findPartial(int page);
+	public Page<Publication> findPartial(int page, String keyword);
 	public Publication findById(Long id);
 	
 	public Publication update(Publication p);

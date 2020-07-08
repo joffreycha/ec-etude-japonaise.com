@@ -24,8 +24,8 @@ public class PublicationServiceImpl implements PublicationService {
 	}
 	
 	@Override
-	public Page<Publication> findPartial(int page) {
-		return this.publicationRepository.findAll( PageRequest.of(page, 5, Sort.by(Sort.Direction.DESC, "Id")));
+	public Page<Publication> findPartial(int page, String keyword) {
+		return this.publicationRepository.findByTitleContains(keyword, PageRequest.of(page, 5, Sort.by(Sort.Direction.DESC, "year")));
 	}
 
 	@Override
