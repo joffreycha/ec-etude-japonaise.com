@@ -8,5 +8,5 @@ import ec.etudejaponaise.models.Publication;
 
 public interface PublicationRepository extends JpaRepository<Publication, Long> {
 
-	public Page<Publication> findByTitleContains(String keyword, Pageable pageable);
+	public Page<Publication> findByTitleContainsOrAuthorContainsOrSummaryContains(String title, String author, String summary, Pageable pageable);
 }
