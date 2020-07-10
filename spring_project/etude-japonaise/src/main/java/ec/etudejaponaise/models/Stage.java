@@ -8,6 +8,8 @@ import javax.persistence.Entity;
 import javax.persistence.GeneratedValue;
 import javax.persistence.GenerationType;
 import javax.persistence.Id;
+import javax.validation.constraints.FutureOrPresent;
+import javax.validation.constraints.NotNull;
 
 import lombok.AllArgsConstructor;
 import lombok.Data;
@@ -24,15 +26,18 @@ public class Stage implements Serializable {
 	@Id @GeneratedValue(strategy = GenerationType.IDENTITY)
 	private Long id;
 	
-	@Column(nullable = false)
+	//TODO Ajouter des valeurs par défaut
+	@Column(nullable = false) @NotNull
 	private String title;
 	private String subtitle;
 	
-	@Column(nullable = false)
+	@Column(nullable = false) @NotNull
 	private String description;
 	private String address;
 	private String speaker;
+	@FutureOrPresent
 	private LocalDate dateFrom;
+	@FutureOrPresent
 	private LocalDate dateTo;
 	private String terms;
 	private String picture;

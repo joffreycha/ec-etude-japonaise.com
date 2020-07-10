@@ -31,13 +31,16 @@
 					<input type="text" name="motCle" id="" placeholder="Titre, Auteur, etc." th:value="${motCle}">
 					<button type="submit">Chercher</button>
 				</form>
-
 			</div>
 
+			<div class="toolbar"> <!-- if admin -->
+				<a class="tool_btn" th:href="@{/bibliographie/formPublication}">Ajouter une nouvelle publication</a>
+			</div>
+			
 			<article data-th-each="p:${listPublications}" class="publication_post">
 				<div class="toolbar"> <!-- if admin -->
 					<form th:action="@{/bibliographie/{id}(id=*{p.id}, page=${currentPage}, motCle=${motCle})}" th:method="delete">
-						<input type="submit" value="Supprimer" class="tool_btn" />
+						<input onclick="return confirm('Êtes-vous sûr de vouloir supprimer définitivement cette publication ?')" type="submit" value="Supprimer" class="tool_btn" />
 					</form>
 					<a class="tool_btn" th:href="@{/bibliographie/{id}(id=${p.id})}">Modifier</a>
 				</div>
@@ -52,7 +55,7 @@
 	
 				<div class="publication_container">	
 					<div>
-						<img class="publication_img" data-th-src="@{images/bibliography/{picture}/(picture=${p.picture})}" data-th-title="${p.pictureName}" data-th-alt="${p.pictureName}">
+						<img class="publication_img" data-th-src="@{/images/bibliography/{picture}/(picture=${p.picture})}" data-th-title="${p.pictureName}" data-th-alt="${p.pictureName}">
 					</div>
 					
 					<div>
