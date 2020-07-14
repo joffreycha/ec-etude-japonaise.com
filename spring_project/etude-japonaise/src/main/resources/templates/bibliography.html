@@ -49,11 +49,11 @@ layout:decorate="layout">
 	
 				<div class="publication_container">	
 					<div>
-						<img class="publication_img" data-th-src="@{/images/bibliography/{picture}/(picture=${p.picture})}" data-th-title="${p.pictureName}" data-th-alt="${p.pictureName}">
+						<img class="publication_img" data-th-src="@{/images/bibliography/{picture}/(picture=${ p.picture != null ? p.picture : 'no_img.png' })}" data-th-title="${p?.pictureName}" data-th-alt="${p?.pictureName}">
 					</div>
 					
 					<div>
-						<p data-th-utext=${p?.summary} class="publication_content">Pas encore de résumé pour cette publication</p>
+						<p data-th-utext=${p?.summary} class="publication_content"></p>
 					</div>	
 				</div>
 			</article>

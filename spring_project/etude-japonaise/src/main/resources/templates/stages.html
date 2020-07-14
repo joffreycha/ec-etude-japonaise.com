@@ -13,32 +13,34 @@ layout:decorate="layout">
 
 	<section id="bloc_page" layout:fragment="content">
 
-		<section class="bloc_content">
+		<section class="bloc_content">	
 			<h1 id="stages">Stages et conférences à venir</h1>
-	
-			<div class="center">
-				<img src="images/conference.png" title="Maitre Ueshiba en train de faire un cours" alt="Photo Maitre Ueshiba faisant un cours">
-			</div>
 
 			<article data-th-each="s:${listStages}" class="stage_post">
 
 				<p class="italic" data-th-text="@{ Du {date_From} au {date_To} ( date_From=${#temporals.format(s.dateFrom, 'dd-MMMM-YYY' )}, date_To=${#temporals.format(s.dateTo, 'dd-MMMM-YYY')} ) }"></p>
-		<!--		{date} ( date=${#temporals.format(n.date, 'dd-MMMM-YYY' )} )-->
-	
+				<!-- {date} ( date=${#temporals.format(n.date, 'dd-MMMM-YYY' )} ) -->
 
 				<h2 data-th-text="${s.title}"></h2>
 
 				<h3 data-th-text="${s?.subtitle}"></h3>
-				<h4 data-th-if="@{s.speaker != null}" data-th-text="'Intervenant(s) : ' + ${s.speaker}"></h4>
+				<p data-th-if="@{s.speaker != null}" data-th-text="'Intervenant(s) : ' + ${s.speaker}"></p>
+				
+				<p data-th-utext="${s?.address}" class="address"></p>
 
-				<div data-th-if="${s.picture != null }">
-					<img data-th-src="@{images/stages/{picture}/(picture=${s.picture}) }" data-th-title="${s?.pictureName}" data-th-alt="${s?.pictureName}">
+				<h4  class="description">Présentation</h4>
+	
+				<div class="stage_container">
+					<div data-th-if="${s.picture != null}">
+						<img data-th-src="@{images/stages/{picture}/(picture=${s.picture}) }" data-th-title="${s?.pictureName}" data-th-alt="${s?.pictureName}">
+					</div>
+
+					<div>
+						<p data-th-utext="${s?.description}" class="description"></p>
+					</div>
 				</div>
 
-				<p data-th-utext="${s?.address}" class="address"></p>
-								
-				<p data-th-utext="${s?.description}" class="description"></p>
-
+				<h4>Informations</h4>
 				<p data-th-utext="${s?.terms}" class="terms"></p>
 
 			</article>

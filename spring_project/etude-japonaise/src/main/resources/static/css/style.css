@@ -500,14 +500,35 @@ figcaption {
 	border-bottom: 1px solid #2B2B2C;
 }
 
+.stage_post h2, h3 {
+	text-align: center;
+}
+
+.stage_post h4 {
+	font-size: 1.2em;
+	color: #212a47;
+	text-align: center;
+	margin-top: 2.3em;
+	padding: .5em 0;
+	border: #212a47 1px solid;
+	font-weight: bold;
+}
+
 .stage_post .address {
 	margin-bottom: 1em;
 }
 
 .stage_post p {
 	margin-bottom: 1em;
+	margin-right: 2em;
 }
 
+.stage_container {
+    display: flex;
+	justify-content: space-between;
+	flex-direction: row-reverse;
+	margin-top: 2em;
+}
 
 /******************************************************/
 /****************** PARTNERS PAGE ********************/
@@ -698,11 +719,11 @@ footer {
 		font-size: 1em;
 	}
 
-	.news_container, .publication_container, .portrait_container, .partner_container {
+	.news_container, .publication_container, .portrait_container, .partner_container, .stage_container {
 		flex-direction: column;
 	}
 
-	.news_container div, .publication_container div, .portrait_container article, .partner_container div {
+	.news_container div, .publication_container div, .portrait_container article, .partner_container div, .stage_container div {
 		margin: auto;
 	}
 		
