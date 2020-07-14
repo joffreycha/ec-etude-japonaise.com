@@ -1,22 +1,17 @@
 <!DOCTYPE html>
-<html xmlns:th="http://www.thymeleaf.org" lang="fr">
+<html xmlns:th="http://www.thymeleaf.org" lang="fr"
+xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+layout:decorate="layout">
 <head>
-	<meta charset="UTF-8">
 	<meta name="description" content="Présentation des enseignants de l'Ecole d'Aikido traditionnel du Nord, du fondateur à nos jours. Le professeur, Bruno Traversi, est titulaire du Brevet d'Etat (BEES spécialité aikidô) et diplômé de l'Aikikai de Tokyo (centre mondial de l'aikidô à Tokyo). Docteur en philosophie, il enseigne également la philosophie en université et mène, à ce titre, une recherche sur la culture japonaise et sur la pensée de UESHIBA Morihei, fondateur de l'aikidô.">
 	<meta name="keywords" content="ecole,club,etude,cours,entrainement,ascese,japonaise,japonais,japon,aikido,seitai,yoga,katsugen,undo,dojo,nord,lille,roubaix,lens,universite,fac,faculte,lille3,paris,descartes,recherche,geste,respiration,spontané,corps,structure,insconscient,jung,pauli,psychologie,philosophie,physique,physicien,psychologue,sensei,morihei,ueshiba,goi,masahisa,voie,traversi,bruno,blaize,fondateur,ffab,takemusu,aiki,paix,art,martial,martiaux,traditionnel,kagura,mai,danse,hikitsuchi,michio,bu,budo,edition,cenacle,psychique,psyche,clemence,janvre,joffrey,chassat,robin,delanssays" lang="fr">
-	<meta name="author" content="Joffrey CHASSAT">
-	<link rel="shortcut icon" href="favicon.ico">
-	<link href="../static/css/style.css" th:href="@{css/style.css}" rel="stylesheet" type="text/css" title="Style par défaut">
-	
+
 	<title>Etude japonaise - Enseignement</title>
 </head>
 
 <body>
-
-	<header th:replace="../static/header :: header"></header>
-	<nav th:replace="../static/menu :: menu"></nav>	
 	
-	<section id="bloc_page">
+	<section id="bloc_page" layout:fragment="content">
 
 		<section class="bloc_content teaching">
 			<h1>Enseignement</h1>
@@ -120,7 +115,5 @@
 		
 	</section> <!-- end bloc_page -->
 	
-	<footer th:replace="../static/footer :: footer"></footer>
-
 </body>
 </html>

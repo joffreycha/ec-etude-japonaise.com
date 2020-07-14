@@ -50,8 +50,12 @@ public class PublicationController {
 	
 	@PutMapping("")
 	public String update(Model model, @Valid Publication p, BindingResult bindingResult) {
-		this.publicationService.update(p);
-		return "formPublication";
+		if (!bindingResult.hasErrors()) {
+			this.publicationService.update(p);
+			return "redirect:/bibliographie/";
+		} else {
+			return "formPublication";
+		}
 	}
 	
 	@DeleteMapping("{id}")

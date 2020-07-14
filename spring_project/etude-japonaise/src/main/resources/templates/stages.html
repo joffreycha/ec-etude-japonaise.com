@@ -1,22 +1,17 @@
 <!DOCTYPE html>
-<html xmlns:th="http://www.thymeleaf.org" lang="fr">
+<html xmlns:th="http://www.thymeleaf.org" lang="fr"
+xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+layout:decorate="layout">
 <head>
-	<meta charset="UTF-8">
 	<meta name="description" content="Toute l'information sur les évènements organisés par l'Ecole d'Aikido traditionnel du Nord : qu'il s'agisse de stages, de séminaires ou de conférences en ligne liées à la pratique de l'aikidô de Ueshiba Morihei ou du yoga seitai de Noguchi Haruchika.">
 	<meta name="keywords" content="ecole,club,etude,cours,entrainement,ascese,japonaise,japonais,japon,aikido,ki,chi,energie,esprit,spirituel,spirituelle,âme,technique,corporelle,seitai,yoga,katsugen,undo,harmonie,bo,noguchi,haruchika,dojo,nord,lille,roubaix,lens,villeneuve d'ascq,universite,fac,faculte,lille3,recherche,geste,respiration,spontané,corps,structure,insconscient,jung,pauli,psychologie,philosophie,physique,physicien,psychologue,sensei,morihei,ueshiba,goi,masahisa,voie,traversi,bruno,blaize,fondateur,ffab,takemusu,aiki,paix,art,martial,martiaux,traditionnel,kagura,mai,danse,hikitsuchi,michio,bu,budo,edition,cenacle,psychique,psyche,alexandre,mercier,clemence,janvre,stephanie,ribery,joffrey,chassat,marielle,sirgue,seiichi,kurihara,jean,françois,bossaert,robin,delanssays,takahashi,hideo" lang="fr">
-	<meta name="author" content="Joffrey CHASSAT">
-	<link rel="shortcut icon" href="favicon.ico">
-	<link href="../static/css/style.css" th:href="@{css/style.css}" rel="stylesheet" type="text/css" title="Style par défaut">
 	
 	<title>Etude japonaise - Stages</title>
 </head>
 
 <body>
 
-	<header data-th-replace="../static/header :: header"></header>
-	<nav data-th-replace="../static/menu :: menu"></nav>
-
-	<section id="bloc_page">
+	<section id="bloc_page" layout:fragment="content">
 
 		<section class="bloc_content">
 			<h1 id="stages">Stages et conférences à venir</h1>
@@ -52,7 +47,5 @@
 		
 	</section> <!-- end bloc_page -->
 	
-	<footer data-th-replace="../static/footer :: footer"></footer>
-
 </body>
 </html>

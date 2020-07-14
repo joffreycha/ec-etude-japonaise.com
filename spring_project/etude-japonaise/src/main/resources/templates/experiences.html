@@ -1,23 +1,17 @@
 <!DOCTYPE html>
-<html xmlns:th="http://www.thymeleaf.org" lang="fr">
+<html xmlns:th="http://www.thymeleaf.org" lang="fr"
+xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+layout:decorate="layout">
 <head>
-	<meta charset="UTF-8">
 	<meta name="description" content="Comptes rendus d'expériences, récits de voyages autour de la pensée du fondateur de l'aikido, Ueshiba Morihei.">
 	<meta name="keywords" content="voyage,recit,experience,compte,rendu,ecole,club,etude,cours,entrainement,ascese,japonaise,japonais,japon,aikido,shingon,nara,kukai,contemplation,méditation,zen,takuan,rite,kojiki,ki,chi,energie,esprit,spirituel,spirituelle,âme,technique,corporelle,dojo,recherche,geste,respiration,spontané,corps,structure,insconscient,jung,pauli,psychologie,philosophie,physique,physicien,psychologue,sensei,morihei,ueshiba,voie,traversi,bruno,fondateur,ffab,takemusu,aiki,paix,art,martial,martiaux,traditionnel,kagura,mai,danse,bu,budo,edition,cenacle,psychique,psyche," lang="fr">
-	<meta name="author" content="Joffrey CHASSAT">
-	<link rel="shortcut icon" href="favicon.ico">
-		
-	<link href="../static/css/style.css" th:href="@{css/style.css}" rel="stylesheet" type="text/css" title="Style par défaut">
-	
+			
 	<title>Etude japonaise - Compte rendus d'expériences</title>
 </head>
 
 <body>
 
-	<header th:replace="../static/header :: header"></header>
-	<nav th:replace="../static/menu :: menu"></nav>
-
-	<section id="bloc_page">
+	<section id="bloc_page" layout:fragment="content">
 
 		<section class="bloc_content">
 			<h1>Comptes rendus d'expériences</h1>
@@ -218,8 +212,6 @@
 		</section>		
 		
 	</section> <!-- end bloc_page -->
-
-	<footer th:replace="../static/footer :: footer"></footer>
 
 </body>
 </html>

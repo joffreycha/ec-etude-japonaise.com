@@ -1,23 +1,17 @@
 <!DOCTYPE html>
-<html xmlns:th="http://www.thymeleaf.org" lang="fr">
+<html xmlns:th="http://www.thymeleaf.org" lang="fr"
+xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
+layout:decorate="layout">
 <head>
-	<meta charset="UTF-8">
 	<meta name="description" content="Bibliographie non exhaustive du groupe de recherche lié à l'Ecole d'Aikido traditionnel du Nord. Les livres proposés dans cette section tournent autour de l'oeuvre de UESHIBA Morihei, fondateur de l'aikido.">
 	<meta name="keywords" content="bibliographie,livre,oeuvre,écrits,ecole,club,etude,cours,entrainement,ascese,japonaise,japonais,japon,aikido,culture,kojiki,transe,gouvernement,ki,chi,energie,esprit,spirituel,spirituelle,âme,technique,corporelle,seitai,yoga,katsugen,undo,noguchi,haruchika,universite,fac,faculte,recherche,geste,respiration,spontané,corps,structure,insconscient,jung,pauli,psychologie,philosophie,physique,physicien,psychologue,sensei,morihei,ueshiba,goi,masahisa,voie,traversi,bruno,fondateur,ffab,takemusu,aiki,paix,art,martial,martiaux,traditionnel,kagura,mai,danse,bu,budo,edition,cenacle,psychique,psyche,alexandre,mercier,clemence,janvre,herisson,lherisson,edouard,stephanie,ribery,joffrey,chassat,seiichi,kurihara,robin,delanssays,takahashi,hideo" lang="fr">
-	<meta name="author" content="Joffrey CHASSAT">
-	<link rel="shortcut icon" href="favicon.ico">
-		
-	<link href="../static/css/style.css" data-th-href="@{~/css/style.css}" rel="stylesheet" type="text/css" title="Style par défaut">
-	
+			
 	<title>Etude japonaise - Bibliographie</title>
 </head>
 
 <body>
-	
-	<header data-th-replace="../static/header :: header"></header>
-	<nav data-th-replace="../static/menu :: menu"></nav>
 
-	<section id="bloc_page">
+	<section id="bloc_page" layout:fragment="content">
 
 		<section class="bloc_content">
 			<h1 id="bibliography">Bibliographie de l'Ecole d'Aikido</h1>
@@ -73,7 +67,5 @@
 		
 	</section> <!-- end bloc_page -->
 	
-	<footer data-th-replace="../static/footer :: footer"></footer>
-
 </body>
 </html>
