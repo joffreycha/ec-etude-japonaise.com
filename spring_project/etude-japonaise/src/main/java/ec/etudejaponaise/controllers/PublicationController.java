@@ -26,7 +26,7 @@ public class PublicationController {
 
 	@Autowired private PublicationService publicationService;
 	
-	@PostMapping("")
+	@PostMapping("admin")
 	public String save(Model model, @Valid Publication p, BindingResult bindingResult) {
 		if (!bindingResult.hasErrors()) {
 			this.publicationService.save(p);
@@ -48,7 +48,7 @@ public class PublicationController {
 		return "bibliography";
 	}
 	
-	@PutMapping("")
+	@PutMapping("admin")
 	public String update(Model model, @Valid Publication p, BindingResult bindingResult) {
 		if (!bindingResult.hasErrors()) {
 			this.publicationService.update(p);
@@ -58,7 +58,7 @@ public class PublicationController {
 		}
 	}
 	
-	@DeleteMapping("{id}")
+	@DeleteMapping("admin/{id}")
 	public String delete(@PathVariable Long id, 
 			@RequestParam(name="motCle", defaultValue = "") String keyword) {
 		this.publicationService.deleteById(id);
@@ -69,7 +69,7 @@ public class PublicationController {
 	/**
 	 *  Affiche le formulaire d'ajout d'une publication avec des valeurs par défaut
 	 */
-	@GetMapping("formPublication")
+	@GetMapping("admin/formPublication")
 	public String formPublication(Model model) {			
 		model.addAttribute("publication", new Publication());
 		return "formPublication";
@@ -78,7 +78,7 @@ public class PublicationController {
 	/**
 	 *  Affiche le formulaire de modification d'une publication à partir de son id
 	 */
-	@GetMapping("{id}")
+	@GetMapping("admin/{id}")
 	public String findById(Model model, 
 			@PathVariable Long id) {
 		Publication p = this.publicationService.findById(id);

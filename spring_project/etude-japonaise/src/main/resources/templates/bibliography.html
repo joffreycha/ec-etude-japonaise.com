@@ -28,15 +28,15 @@ layout:decorate="layout">
 			</div>
 
 			<div class="toolbar"> <!-- if admin -->
-				<a class="tool_btn" th:href="@{/bibliographie/formPublication}">Ajouter une nouvelle publication</a>
+				<a class="tool_btn" th:href="@{/bibliographie/admin/formPublication}">Ajouter une nouvelle publication</a>
 			</div>
 			
 			<article data-th-each="p:${listPublications}" class="publication_post">
 				<div class="toolbar"> <!-- if admin -->
-					<form th:action="@{/bibliographie/{id}(id=*{p.id}, page=${currentPage}, motCle=${motCle})}" th:method="delete">
+					<form th:action="@{/bibliographie/admin/{id}(id=*{p.id}, page=${currentPage}, motCle=${motCle})}" th:method="delete">
 						<input onclick="return confirm('Êtes-vous sûr de vouloir supprimer définitivement cette publication ?')" type="submit" value="Supprimer" class="tool_btn" />
 					</form>
-					<a class="tool_btn" th:href="@{/bibliographie/{id}(id=${p.id})}">Modifier</a>
+					<a class="tool_btn" th:href="@{/bibliographie/admin/{id}(id=${p.id})}">Modifier</a>
 				</div>
 
 				<h2><cite data-th-text=${p.title}></cite></h2>

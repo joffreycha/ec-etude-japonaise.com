@@ -9,7 +9,7 @@
 	<meta name="author" content="Joffrey CHASSAT">
 	<link rel="shortcut icon" href="favicon.ico">
 	
-	<link href="../static/css/style.css" th:href="@{css/style.css}" rel="stylesheet" type="text/css" title="Style par défaut">
+	<link href="../static/css/style.css" th:href="@{/css/style.css}" rel="stylesheet" type="text/css" title="Style par défaut">
 	
 	<title>Etude japonaise - Layout</title>
 </head>
@@ -26,11 +26,13 @@
 				</a>
 				
 			</h1>
+			
+			<p><a th:href="@{/accueil?logout}">se déconnecter</a></p>
 		</div>
 
 		<div th:if="${#httpServletRequest.requestURI == '/accueil' or #httpServletRequest.requestURI == '/index' or #httpServletRequest.requestURI == '/'}">
 			<div id="cover"></div>
-
+			
 			<a href="#menu">
 				<div class="page_down">
 					<img th:src="@{~/images/arrow_up.png}" alt="Aller au site" title="Aller au menu">
