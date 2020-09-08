@@ -23,8 +23,12 @@ body img {
 	border-radius: 3px;
 }
 
-.error_msg {
+.alert_msg {
 	color: red;
+}
+
+.fade_msg {
+	color: grey;
 }
 
 /*************************************************/

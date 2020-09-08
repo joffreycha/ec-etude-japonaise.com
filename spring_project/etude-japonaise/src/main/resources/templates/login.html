@@ -19,7 +19,7 @@ layout:decorate="layout">
 			<h1 id="login">Authentification</h1>
 
 			<article class="login_page">
-				<p th:if="${loginError}" class="error_msg">Mauvais utilisateur ou mot de passe</p>
+				<p th:if="${loginError}" class="alert_msg">Mauvais utilisateur ou mot de passe</p>
 				<form class="login_form" action="#" th:action="@{/login}" th:method="post">
 
 					<div class="login_container">
