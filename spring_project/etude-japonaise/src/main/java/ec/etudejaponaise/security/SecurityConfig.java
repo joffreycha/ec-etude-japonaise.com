@@ -22,26 +22,34 @@ public class SecurityConfig extends WebSecurityConfigurerAdapter {
 	@Override
 	protected void configure(AuthenticationManagerBuilder auth) throws Exception {
 		BCryptPasswordEncoder bpce = getBCPE();
-		System.out.println("mdp bcpe : " + bpce.encode("1234"));
+		System.out.println(bpce.encode("1234"));
 		
 		auth.jdbcAuthentication()
 			.dataSource(dataSource)
 			.usersByUsernameQuery("select username as principal, password as credentials, active from users where username=?")
 			.authoritiesByUsernameQuery("select username as principal, role as role from users_roles where username=?")
 			.rolePrefix("ROLE_")
-			.passwordEncoder(getBCPE());
+			.passwordEncoder(bpce);
 
 	}
 	
 	@Override
 	protected void configure(HttpSecurity http) throws Exception {
-		http.formLogin().loginPage("/login"); // TODO page de login personnalisée
+		http
+			.formLogin()
+			.loginPage("/login")
+	        .failureUrl("/login-error")
+	        .and()
+            .logout()
+            .logoutUrl("/logout")
+            .logoutSuccessUrl("/index");;
 		http.authorizeRequests().antMatchers("/admin/*", "/*/admin/*").hasRole("ADMIN");
+		http.csrf().disable();
 		http.exceptionHandling().accessDeniedPage("/403");
 	}
 	
 	@Bean
-	BCryptPasswordEncoder getBCPE() {
+	public BCryptPasswordEncoder getBCPE() {
 		return new BCryptPasswordEncoder();
 	}
 }

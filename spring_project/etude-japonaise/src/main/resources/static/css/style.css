@@ -49,6 +49,11 @@ header a {
 	color: #FFFFFF;
 }
 
+#banner {
+	display: flex;
+	justify-content: space-between;
+}
+
 #cover {
 	background: url('../images/cover.jpg') no-repeat;
 	height: calc(100vh - 155px);
@@ -551,6 +556,33 @@ figcaption {
 }
 
 
+/******************************************************/
+/****************** LOGIN PAGE ********************/
+/******************************************************/
+
+.login_page {
+	margin: auto;
+	text-align: center;
+
+}
+
+.login_container {
+	display: flex;
+	flex-direction: column;
+}
+
+.login_container div {
+	margin-bottom: 10px;
+}
+
+.login_field {
+	text-align: left;
+	margin: 0;
+	font-size: 1.1em;
+	color: #5255A6;
+}
+
+
 /*****************************************************/
 /******************* FORMATTING **********************/
 /*****************************************************/
@@ -719,11 +751,11 @@ footer {
 		font-size: 1em;
 	}
 
-	.news_container, .publication_container, .portrait_container, .partner_container, .stage_container {
+	.news_container, .publication_container, .portrait_container, .partner_container, .stage_container, .login_container {
 		flex-direction: column;
 	}
 
-	.news_container div, .publication_container div, .portrait_container article, .partner_container div, .stage_container div {
+	.news_container div, .publication_container div, .portrait_container article, .partner_container div, .stage_container div, .login_container div {
 		margin: auto;
 	}
 		

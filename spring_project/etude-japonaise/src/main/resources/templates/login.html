@@ -16,17 +16,24 @@ layout:decorate="layout">
 	<section id="bloc_page" layout:fragment="content">
 
 		<section class="bloc_content">
-			<h1 id="bibliography">Authentification</h1>
+			<h1 id="login">Authentification</h1>
 
-			<article data-th-object="${publication}" class="publication_post">
-				<form action="#" th:action="@{/login}" th:method="post">
-					
-					<label for="username">Utilisateur : </label>
-					<input class="publication_infos" type="text" name="username"/>
-					<label for="password">Mot de passe : </label>
-					<input class="publication_infos" type="password" name="password"/>
-					
-					<button type="submit">Connexion</button>
+			<article class="login_page">
+				<p th:if="${loginError}" class="error_msg">Mauvais utilisateur ou mot de passe</p>
+				<form class="login_form" action="#" th:action="@{/login}" th:method="post">
+
+					<div class="login_container">
+						<div>
+							<label for="username" class="login_label">Utilisateur : </label>
+							<input class="login_field" type="text" name="username"/>
+						</div>
+						<div>
+							<label for="password" class="login_label">Mot de passe : </label>
+							<input class="login_field" type="password" name="password"/>
+						</div>	
+					</div>
+
+					<button class="tool_btn" type="submit">Connexion</button>	
 				</form>
 			</article>
 		</section>		

@@ -1,7 +1,8 @@
 <!DOCTYPE html>
 <html xmlns:th="http://www.thymeleaf.org" lang="fr"
 	xmlns:layout="http://www.ultraq.net.nz/thymeleaf/layout"
->
+	xmlns:sec="http://www.thymeleaf.org/thymeleaf-extras-springsecurity5">
+
 <head>
 	<meta charset="UTF-8">
 	<meta name="description" content="Etude japonaise est une école d'aikido qui propose une approche à la fois physique et spirituelle des cultures du Japon. Enseignement de l'aikidô et du seitai (forme de yoga), étude des textes du fondateur Morihei Ueshiba">
@@ -27,7 +28,10 @@
 				
 			</h1>
 			
-			<p><a th:href="@{/accueil?logout}">se déconnecter</a></p>
+			<div sec:authorize="isAuthenticated()">
+				<p>Connecté en tant que <span sec:authentication="name"></span></p>
+				<p><a th:href="@{/logout}">se déconnecter</a></p>
+			</div>
 		</div>
 
 		<div th:if="${#httpServletRequest.requestURI == '/accueil' or #httpServletRequest.requestURI == '/index' or #httpServletRequest.requestURI == '/'}">
@@ -168,7 +172,7 @@
 	
 		</nav>
 	
-		<p id="madeby">© 2020, Aikido Nord Club - Site créé par <a th:href="@{https://www.linkedin.com/in/joffrey-chassat/}" target="_blank">Joffrey Chassat (linkedin)</a></p>
+		<p id="madeby">© 2020, Aikido Nord Club - Site créé par <a th:href="@{https://www.linkedin.com/in/joffrey-chassat/}" target="_blank">Joffrey Chassat (linkedin)</a> - <a th:href="@{/login}">Admin</a></p>
 		
 		<script th:src="@{~/js/script.js}"></script>
 	

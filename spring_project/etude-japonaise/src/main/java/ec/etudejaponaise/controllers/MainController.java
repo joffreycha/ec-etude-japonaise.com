@@ -1,6 +1,7 @@
 package ec.etudejaponaise.controllers;
 
 import org.springframework.stereotype.Controller;
+import org.springframework.ui.Model;
 import org.springframework.web.bind.annotation.CrossOrigin;
 import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.RequestMapping;
@@ -68,12 +69,19 @@ public class MainController {
 		return "links";
 	}
 	
-	
-	@GetMapping("/login")
+	// Login form
+	@GetMapping("login")
 	public String login() {
 		return "login";
 	}
 	
+	// Login form with error
+	@GetMapping("login-error")
+	public String loginError(Model model) {
+	    model.addAttribute("loginError", true);
+		return "login";
+	}
+
 	@GetMapping("403")
 	public String forbidden() {
 		return "403";
