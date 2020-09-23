@@ -31,6 +31,14 @@ body img {
 	color: grey;
 }
 
+.covid {
+	color: crimson;
+	background-color: rgb(182, 179, 166);
+	border: crimson solid 1px;
+	text-align: center;
+	padding: 1em 0;
+}
+
 /*************************************************/
 /******************** HEADER *********************/
 /*************************************************/
@@ -506,11 +514,17 @@ figcaption {
 .stage_post {
 	margin-bottom: 4em;
 	padding-bottom: 4em;
-	border-bottom: 1px solid #2B2B2C;
+	
+	margin-top: 2.3em;
+	padding: 1em 2em;
+	border: #212a47 1px solid;
 }
 
 .stage_post h2, h3 {
+	font-size: 1.2em;
+	color: #212a47;
 	text-align: center;
+	font-weight: bold;
 }
 
 .stage_post h4 {
@@ -530,6 +544,11 @@ figcaption {
 .stage_post p {
 	margin-bottom: 1em;
 	margin-right: 2em;
+	margin-left: 2em;
+}
+
+.stage_container img {
+	margin-left: 2em;
 }
 
 .stage_container {
