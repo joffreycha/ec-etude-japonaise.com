@@ -39,7 +39,7 @@
 			
 			<a href="#menu">
 				<div class="page_down">
-					<img th:src="@{~/images/arrow_up.png}" alt="Aller au site" title="Aller au menu">
+					<img th:src="@{/images/arrow_up.png}" alt="Aller au site" title="Aller au menu">
 				</div>
 			</a>
 		</div>
@@ -51,25 +51,25 @@
 	<nav id="menu">
 
 		<ul id="header_nav">
-			<li><a th:href="@{~/accueil}" title="Retour à l'accueil">Accueil</a></li><!-- n1 -->
-			<li><a th:href="@{~/actualites}" title="L'actualité de l'école">Actualités</a></li><!-- n1 -->
-			<li><a th:href="@{~/aikido}" title="Qu'est-ce que l'aïkido ?">Aikidô</a></li><!-- n1 -->
-			<li><a th:href="@{~/enseignement}" title="Les enseignants, du fondateur à nos jours">Enseignement</a></li><!-- n1 -->
+			<li><a th:href="@{/accueil}" title="Retour à l'accueil">Accueil</a></li><!-- n1 -->
+			<li><a th:href="@{/actualites}" title="L'actualité de l'école">Actualités</a></li><!-- n1 -->
+			<li><a th:href="@{/aikido}" title="Qu'est-ce que l'aïkido ?">Aikidô</a></li><!-- n1 -->
+			<li><a th:href="@{/enseignement}" title="Les enseignants, du fondateur à nos jours">Enseignement</a></li><!-- n1 -->
 	
-			<li><a th:href="@{~/cours}" title="Notre offre de cours">Cours</a><!-- n1 -->
+			<li><a th:href="@{/cours}" title="Notre offre de cours">Cours</a><!-- n1 -->
 				<ul>				
-					<li><a th:href="@{~/lille}" title="Club de Lille">Lille</a></li><!-- n2 -->
-					<li><a th:href="@{~/lens}" title="Club de Lens">Lens</a></li><!-- n2 -->
-					<li><a th:href="@{~/roubaix}" title="Club de Roubaix"> Roubaix</a></li><!-- n2 -->
-					<li><a th:href="@{~/brest}" title="Stage de Brest">Brest</a></li><!-- n2 -->
+					<li><a th:href="@{/lille}" title="Club de Lille">Lille</a></li><!-- n2 -->
+					<li><a th:href="@{/lens}" title="Club de Lens">Lens</a></li><!-- n2 -->
+					<li><a th:href="@{/roubaix}" title="Club de Roubaix"> Roubaix</a></li><!-- n2 -->
+					<li><a th:href="@{/brest}" title="Stage de Brest">Brest</a></li><!-- n2 -->
 				</ul>
 			</li>
 	
-			<li><a th:href="@{~/stages}" title="Stages et conférences en relation avec la pensée de Ueshiba Morihei">Stages et conférences</a></li><!-- n1 -->
+			<li><a th:href="@{/stages}" title="Stages et conférences en relation avec la pensée de Ueshiba Morihei">Stages et conférences</a></li><!-- n1 -->
 			
 			<li><a th:href="@{/bibliographie}" title="Publications autour de Ueshiba">Publications</a></li><!-- n1 -->
 			<li><a th:href="@{http://livres-aikido.blogspot.com/}" target="_blank" title="Blog de l'école">Blog</a></li><!-- n2 -->			
-			<li><a th:href="@{~/partenaires}" title="Nos partenaires">Partenaires</a></li>
+			<li><a th:href="@{/partenaires}" title="Nos partenaires">Partenaires</a></li>
 		</ul>
 
 	</nav>
@@ -83,7 +83,7 @@
 	<footer class="clear_float">
 	
 		<button type="button" class="page_up" onClick="window.scroll({top: 0, left: 0, behavior: 'smooth'})">
-			<img th:src="@{~/images/arrow_up.png}" alt="haut de page" title="Retour en haut">
+			<img th:src="@{/images/arrow_up.png}" alt="haut de page" title="Retour en haut">
 		</button>
 	
 		<!--MENU-->
@@ -91,45 +91,45 @@
 			<ul>
 				<h1>Mieux nous connaître</h1>
 	
-				<li><a th:href="@{~/accueil}">Page d'accueil</a></li><!-- n1 -->
+				<li><a th:href="@{/accueil}">Page d'accueil</a></li><!-- n1 -->
 				
-				<li><a th:href="@{~/actualites}">L'actualité de l'école</a></li><!-- n1 -->
+				<li><a th:href="@{/actualites}">L'actualité de l'école</a></li><!-- n1 -->
 				
-				<li><a th:href="@{~/aikido}">Qu'est-ce que l'aikidô ?</a></li><!-- n1 -->
+				<li><a th:href="@{/aikido}">Qu'est-ce que l'aikidô ?</a></li><!-- n1 -->
 				
-				<li><a th:href="@{~/enseignement}">Le fondateur</a></li><!-- n1 -->
+				<li><a th:href="@{/enseignement}">Le fondateur</a></li><!-- n1 -->
 	
-				<li><a th:href="@{~/enseignement#enseignants}">Les enseignants</a></li><!-- n1 -->
+				<li><a th:href="@{/enseignement#enseignants}">Les enseignants</a></li><!-- n1 -->
 			</ul>
 	
 			<ul>	
 				<h1>Trouver un club</h1>
 	
-				<li><a th:href="@{~/cours}">Notre offre de cours</a></li><!-- n1 -->
+				<li><a th:href="@{/cours}">Notre offre de cours</a></li><!-- n1 -->
 	
-				<li><a th:href="@{~/lille}">Club de Lille</a></li><!-- n2 -->
+				<li><a th:href="@{/lille}">Club de Lille</a></li><!-- n2 -->
 						
-				<li><a th:href="@{~/lens}">Club de Lens</a></li><!-- n2 -->
+				<li><a th:href="@{/lens}">Club de Lens</a></li><!-- n2 -->
 				
-				<li><a th:href="@{~/roubaix}">Club de Roubaix</a></li><!-- n2 -->
+				<li><a th:href="@{/roubaix}">Club de Roubaix</a></li><!-- n2 -->
 	
-				<li><a th:href="@{~/brest}">Stage de Brest</a></li><!-- n2 -->
+				<li><a th:href="@{/brest}">Stage de Brest</a></li><!-- n2 -->
 	
-				<li><a th:href="@{~/stages}">Stages et conférences</a></li><!-- n1 -->
+				<li><a th:href="@{/stages}">Stages et conférences</a></li><!-- n1 -->
 			</ul>
 	
 			<ul>
 				<h1>Aller plus loin</h1>
 	
-				<li><a th:href="@{~/bibliographie}">Publications autour de Ueshiba</a></li><!-- n1 -->
+				<li><a th:href="@{/bibliographie}">Publications autour de Ueshiba</a></li><!-- n1 -->
 	
 				<li><a th:href="@{https://inconscient-hypnose.com/}" target="_blank">Le groupe de recherche</a></li><!-- n2 -->
 				
 				<li><a th:href="@{http://livres-aikido.blogspot.com/}" target="_blank">Comptes rendus d'expériences</a></li><!-- n2 -->			
 				
-				<li><a th:href="@{~/partenaires}">Nos partenaires</a></li><!-- n1 -->
+				<li><a th:href="@{/partenaires}">Nos partenaires</a></li><!-- n1 -->
 							
-				<li><a th:href="@{~/liens}">Liens utiles</a></li>			
+				<li><a th:href="@{/liens}">Liens utiles</a></li>			
 			</ul>
 		
 			<ul id="contact">
@@ -165,16 +165,16 @@
 	
 			<ul id="social">
 				<!-- logo facebook -->
-				<li><a th:href="@{https://www.facebook.com/people/Aikido-Roubaix/100006753946375}" target="_blank"><img class="fb" th:src="@{~/images/ico_facebook.png}" title="Page facebook de l'ecole d'aikido" alt="Logo Facebook"></a></li>
+				<li><a th:href="@{https://www.facebook.com/people/Aikido-Roubaix/100006753946375}" target="_blank"><img class="fb" th:src="@{/images/ico_facebook.png}" title="Page facebook de l'ecole d'aikido" alt="Logo Facebook"></a></li>
 				<!-- logo meetup -->
-				<li><a th:href="@{https://www.meetup.com/fr-FR/Groupe-Meetup-Nord-Jung/}" target="_blank"><img th:src="@{~/images/ico_meetup.png}" title="Groupe Meetup Nord C.G. Jung" alt="Logo Meetup"></a></li>
+				<li><a th:href="@{https://www.meetup.com/fr-FR/Groupe-Meetup-Nord-Jung/}" target="_blank"><img th:src="@{/images/ico_meetup.png}" title="Groupe Meetup Nord C.G. Jung" alt="Logo Meetup"></a></li>
 			</ul>	
 	
 		</nav>
 	
 		<p id="madeby">© 2020, Aikido Nord Club - Site créé par <a th:href="@{https://www.linkedin.com/in/joffrey-chassat/}" target="_blank">Joffrey Chassat (linkedin)</a> - <a th:href="@{/login}">Admin</a></p>
 		
-		<script th:src="@{~/js/script.js}"></script>
+		<script th:src="@{/js/script.js}"></script>
 	
 	</footer>
 
