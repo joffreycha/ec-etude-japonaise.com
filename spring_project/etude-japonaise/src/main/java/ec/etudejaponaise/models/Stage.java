@@ -39,7 +39,11 @@ public class Stage implements Serializable {
 	private LocalDate dateFrom;
 	@FutureOrPresent
 	private LocalDate dateTo;
-	private String terms;
+	private String schedule;	
 	private String picture;
 	private String pictureName;
+	private String link; // external link
+	private String program; // *.pdf
+	private String pricing;
+	private String infoComp;
 }

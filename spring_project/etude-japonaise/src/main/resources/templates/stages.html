@@ -23,31 +23,77 @@ layout:decorate="layout">
 				<h2 data-th-text="${s.title}"></h2>
 
 				<h3 data-th-text="${s?.subtitle}"></h3>
-
-				<p class="italic" data-th-text="@{ Du {date_From} au {date_To} ( date_From=${#temporals.format(s.dateFrom, 'dd-MMMM-YYY' )}, date_To=${#temporals.format(s.dateTo, 'dd-MMMM-YYY')} ) }"></p>
-				<!-- {date} ( date=${#temporals.format(n.date, 'dd-MMMM-YYY' )} ) -->
-
-				<p data-th-if="@{s.speaker != null}" data-th-text="'Intervenant(s) : ' + ${s.speaker}"></p>
+				<div class="stage_header">
+					<p class="italic" data-th-text="${s.dateFrom == s.dateTo} ? @{ Le {date_From} ( date_From=${#temporals.format(s.dateFrom, 'dd-MMMM-YYY' )} ) } : @{ Du {date_From} au {date_To} ( date_From=${#temporals.format(s.dateFrom, 'dd-MMMM-YYY' )}, date_To=${#temporals.format(s.dateTo, 'dd-MMMM-YYY')} ) }"></p>
+					<!-- {date} ( date=${#temporals.format(n.date, 'dd-MMMM-YYY' )} ) -->
+					<p data-th-class="${s.program} ? 'btn_pdf' : ''"><a data-th-href="@{docs/stages/{program}/(program=${s.program})}" target="blank" data-th-text="${s.program} ? 'Voir le programme (PDF)' : ''"></a></p>
+				</div>
 				
-				<p data-th-utext="${s?.address}" class="address"></p>
+				<p data-th-if="@{s.speaker != null}" data-th-text="'Intervenant(s) : ' + ${s.speaker}"></p>
 
-				<h4  class="description">Présentation</h4>
-	
+				
 				<div class="stage_container">
 					<div data-th-if="${s.picture != null}">
-						<img data-th-src="@{images/stages/{picture}/(picture=${s.picture}) }" data-th-title="${s?.pictureName}" data-th-alt="${s?.pictureName}">
+						<img class="stage_img" data-th-src="@{images/stages/{picture}/(picture=${s.picture}) }" data-th-title="${s?.pictureName}" data-th-alt="${s?.pictureName}">
 					</div>
 
 					<div>
-						<p data-th-utext="${s?.description}" class="description"></p>
+						<p class="stage_content" data-th-utext="${s?.description}"></p>						
 					</div>
 				</div>
 
 				<h4>Informations pratiques</h4>
-				<p data-th-utext="${s?.terms}" class="terms"></p>
+
+				<table class="stage_infos_table">
+					<thead>
+						<tr>
+							<th>Lieu</th>
+							<th>Horaire(s)</th>
+							<th>Tarif(s)</th>
+							<th>Infos complémentaires</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<td data-th-utext="@{ ${s.address == '' || s.address == null ? 'A venir' : s.address} }"></td>
+							<td data-th-utext="@{ ${s.schedule == '' || s.schedule == null ? 'A venir' : s.schedule} }"></td>
+							<td data-th-utext="@{ ${s.pricing == '' || s.pricing == null ? 'A venir' : s.pricing} }"></td>
+							<td data-th-utext="@{ ${s.infoComp == '' || s.infoComp == null ? '-' : s.infoComp} }"></td>
+						</tr>	
+					</tbody>
+				</table>
+
+				<!--
+				<div class="stage_infos">
+					<div>
+						<h5>Lieu</h5>
+						<p data-th-utext="${s?.address}" class="address"></p>
+					</div>
+					
+					<div>
+						<h5>Horaire(s)</h5>
+						<p data-th-utext="${s?.schedule}" class="address"></p>
+					</div>
+					
+					<div>
+						<h5>Tarif(s)</h5>
+						<p data-th-utext="${s?.pricing}" class="address"></p>
+					</div>
+					
+					<div>
+						<h5>Infos complémentaires</h5>
+						<p data-th-utext="${s?.infoComp}" class="address"></p>
+					</div>
+				</div>
+				-->
 
 			</article>
 
+			<ul class="pagination">
+				<li th:class="${currentPage==status.index}?'active':''" data-th-each="page,status:${pages}">
+					<a data-th-href="@{/stages(page=${status.index}, motCle=${motCle})}" data-th-text="${status.index+1}"></a>
+				</li>
+			</ul>
 		</section>		
 		
 	</section> <!-- end bloc_page -->

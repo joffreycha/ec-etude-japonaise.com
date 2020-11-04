@@ -24,7 +24,7 @@ public class StageController {
 
 	@Autowired private StageService stageService;
 	
-	@PostMapping("")
+	@PostMapping("admin")
 	public Stage save(@RequestBody Stage s) {
 		return this.stageService.save(s);
 	}
@@ -38,17 +38,17 @@ public class StageController {
 		return "stages";
 	}
 	
-	@PutMapping("")
+	@PutMapping("admin")
 	public Stage update(@RequestBody Stage s) {
 		return this.stageService.update(s);
 	}
 	
-	@DeleteMapping("{id}")
+	@DeleteMapping("admin/{id}")
 	public void delete(@PathVariable Long id) {
 			this.stageService.deleteById(id);
 	}
 	
-	@GetMapping("{id}")
+	@GetMapping("admin/{id}")
 	public Stage findById(@PathVariable Long id) {
 		return this.stageService.findById(id);
 	}

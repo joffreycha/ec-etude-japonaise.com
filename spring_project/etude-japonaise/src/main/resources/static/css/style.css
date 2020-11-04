@@ -136,7 +136,7 @@ header a {
 	background: #6B89E6;
 	color: #212a47;
 	box-shadow: 0 1px 1px rgba(0,0,0, .2);
-	text-shadow: 0 1px 0 rgba(107,137,230, 1);
+	text-shadow: 0 1px 0 rgb(224, 227, 236)
 }
 
 /* sub levels link hover */
@@ -366,7 +366,7 @@ figcaption {
 	border-bottom: 1px solid #2B2B2C; /*gris foncé*/
 }
 
-.publication_content:first-letter, .blog_content:first-letter {
+.publication_content:first-letter {
 	font-size: 3.5em;
 	margin: .1em 0.15em 0 0;
 	float: left;
@@ -411,7 +411,7 @@ figcaption {
 	caption-side: bottom;
 }
 
-#planning td, th {
+#planning td, #planning th {
 	border: solid 1px #212a47;
 	width: 7vw;
 	height: 7vh;
@@ -537,7 +537,7 @@ figcaption {
 	font-weight: bold;
 }
 
-.stage_post .address {
+.stage_post {
 	margin-bottom: 1em;
 }
 
@@ -545,6 +545,11 @@ figcaption {
 	margin-bottom: 1em;
 	margin-right: 2em;
 	margin-left: 2em;
+}
+
+.stage_header {
+	display: flex;
+	justify-content: space-between;
 }
 
 .stage_container img {
@@ -557,6 +562,57 @@ figcaption {
 	flex-direction: row-reverse;
 	margin-top: 2em;
 }
+
+.stage_content:first-letter {
+	font-size: 3.5em;
+	margin: .1em 0.15em 0 0;
+	float: left;
+}
+
+.stage_img {
+	margin-right: 4vw;
+	max-width: 22vw;
+	max-height: 35vh
+}
+
+.btn_pdf {
+	text-align: right;
+}
+
+.btn_pdf a {
+	border: solid 1px #E71F1F;
+	color: #E71F1F;
+	background-color: #FFF;
+	border-radius: 15px;
+	padding: .5em 1em;
+	font-weight: bold;
+	text-align: center;
+	box-shadow: 0 3px 5px rgba(0, 0, 0, .8);
+}
+
+.stage_infos_table {
+	margin: auto;
+	width: 100%;
+	border-spacing: 1.8em 1em;
+	line-height: 1.6em;
+	text-align: left;
+}
+
+.stage_infos_table thead {
+	font-size: 1.2em;
+	color: #212a47;
+	font-weight: bold;
+}
+
+.stage_infos_table tr {
+	margin-bottom: 100px;
+}
+
+.stage_infos_table td {
+	vertical-align: top;
+	width: 25%;
+}
+
 
 /******************************************************/
 /****************** PARTNERS PAGE ********************/
