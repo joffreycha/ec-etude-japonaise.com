@@ -26,6 +26,12 @@ layout:decorate="layout">
 						<span class="error_msg" th:errors="*{title}"></span>
 					</h2>
 
+					<h2>
+						<label for="subtitle">Sous-titre* : </label>
+						<input type="text" name="subtitle" th:value="*{subtitle}"/>
+						<span class="error_msg" th:errors="*{subtitle}"></span>
+					</h2>
+
 					<label for="author">Auteur(s) : </label>
 					<input class="publication_infos" type="text" name="author" th:value="*{author}"/>
 

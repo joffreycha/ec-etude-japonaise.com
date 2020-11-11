@@ -41,6 +41,8 @@ layout:decorate="layout">
 
 				<h2><cite data-th-text=${p.title}></cite></h2>
 
+				<h3><cite data-th-text=${p?.subtitle}></cite></h3>
+
 				<p class="publication_infos" th:if="${p.author != null}" data-th-text="'De ' + ${p.author}"></p>
 
 				<p class="publication_info_comp" th:if="${p.infoComp != null}" data-th-text=${p.infoComp}></p>

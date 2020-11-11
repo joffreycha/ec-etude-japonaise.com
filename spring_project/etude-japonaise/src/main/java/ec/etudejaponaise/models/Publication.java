@@ -31,6 +31,7 @@ public class Publication implements Serializable {
 
 	@NotBlank
 	private String title;
+	private String subtitle;
 	
 	private String publisher;
 	private String year;	

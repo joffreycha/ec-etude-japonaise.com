@@ -408,13 +408,13 @@ header a {
 /***************** BIBLIOGRAPHY PAGE ******************/
 /******************************************************/
 
-#bloc_page article.publication_post h2 {
+#bloc_page article.publication_post h2, .publication_post h3 {
 	font-size: 1.2em;
 	color: #5255A6; /*bleu*/
 
 	font-weight: bold;
 	text-align: center;
-	margin-bottom: 6vh;
+	margin-bottom: 3vh;
 }
 
 #bloc_page article.publication_post h2 cite {
@@ -951,9 +951,7 @@ footer {
 		float: none;
 	}
 
-	#courses_container {
-		margin-top: 4vh;
-	}
+	#courses_container { margin-top: 4vh; }
 
 	.courses_thumb img {
 		width: 70vw;
@@ -968,6 +966,10 @@ footer {
 
 	.publication_container, .partner_container {
 		display: block;
+	}
+
+	.publication_img, .partner_img {
+		float: left;
 	}
 
 	.news_post, .publication_post, .partner_post, .stage_post {
@@ -1201,6 +1203,15 @@ footer {
 
 	.stage_infos {
 		flex-direction: column;
+	}
+
+
+	.publication_container, .partner_container {
+		display: flex;
+	}
+
+	.publication_img, .partner_img {
+		float: none;
 	}
 
 	
