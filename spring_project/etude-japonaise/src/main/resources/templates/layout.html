@@ -6,10 +6,11 @@
 <head>
 	<meta charset="UTF-8">
 	<meta name="description" content="Etude japonaise est une école d'aikido qui propose une approche à la fois physique et spirituelle des cultures du Japon. Enseignement de l'aikidô et du seitai (forme de yoga), étude des textes du fondateur Morihei Ueshiba">
-	<meta name="keywords" content="presentation,acceuil,ecole,club,etude,cours,entrainement,ascese,japonaise,japonais,japon,aikido,ki,chi,energie,taoisme,esprit,spirituel,spirituelle,âme,technique,corporelle,seitai,yoga,katsugen,undo,harmonie,bo,noguchi,haruchika,dojo,nord,roubaix,lens,universite,fac,faculte,recherche,geste,respiration,spontané,corps,structure,insconscient,sensei,morihei,ueshiba,voie,traversi,bruno,fondateur,ffab,takemusu,aiki,paix,art,martial,martiaux,traditionnel,kagura,mai,danse,bu,budo,edition,cenacle,psychique,psyche," lang="fr">
+	<meta name="keywords" content="presentation,accueil,ecole,club,etude,cours,entrainement,ascese,japonaise,japonais,japon,aikido,ki,chi,energie,taoisme,esprit,spirituel,spirituelle,âme,technique,corporelle,seitai,yoga,katsugen,undo,harmonie,bo,noguchi,haruchika,dojo,nord,roubaix,lens,universite,fac,faculte,recherche,geste,respiration,spontané,corps,structure,insconscient,sensei,morihei,ueshiba,voie,traversi,bruno,fondateur,ffab,takemusu,aiki,paix,art,martial,martiaux,traditionnel,kagura,mai,danse,bu,budo,edition,cenacle,psychique,psyche," lang="fr">
 	<meta name="author" content="Joffrey CHASSAT">
 	<link rel="shortcut icon" href="favicon.ico">
 	
+	<meta name="viewport" content="width=device-width,initial-scale=1">
 	<link href="../static/css/style.css" th:href="@{/css/style.css}" rel="stylesheet" type="text/css" title="Style par défaut">
 	
 	<title>Etude japonaise - Layout</title>
@@ -35,10 +36,10 @@
 		</div>
 
 		<div th:if="${#httpServletRequest.requestURI == '/accueil' or #httpServletRequest.requestURI == '/index' or #httpServletRequest.requestURI == '/'}">
-			<div id="cover"></div>
+			<div id="cover" class="not_mobile"></div>
 			
 			<a href="#menu">
-				<div class="page_down">
+				<div class="page_down not_mobile">
 					<img th:src="@{/images/arrow_up.png}" alt="Aller au site" title="Aller au menu">
 				</div>
 			</a>
@@ -56,20 +57,28 @@
 			<li><a th:href="@{/aikido}" title="Qu'est-ce que l'aïkido ?">Aikidô</a></li><!-- n1 -->
 			<li><a th:href="@{/enseignement}" title="Les enseignants, du fondateur à nos jours">Enseignement</a></li><!-- n1 -->
 	
-			<li><a th:href="@{/cours}" title="Notre offre de cours">Cours</a><!-- n1 -->
+			<!-- MENU LAPTOP ONLY -->
+			<li class="not_mobile"><a th:href="@{/cours}" title="Notre offre de cours">Cours</a><!-- n1 -->
 				<ul>				
 					<li><a th:href="@{/lille}" title="Club de Lille">Lille</a></li><!-- n2 -->
 					<li><a th:href="@{/lens}" title="Club de Lens">Lens</a></li><!-- n2 -->
 					<li><a th:href="@{/roubaix}" title="Club de Roubaix"> Roubaix</a></li><!-- n2 -->
 					<li><a th:href="@{/brest}" title="Stage de Brest">Brest</a></li><!-- n2 -->
-				</ul>
+				</ul>				
 			</li>
 	
+			<!-- MENU MOBILE ONLY -->
+			<li class="mobile_only"><a th:href="@{/lille}" title="Club de Lille">Club de Lille</a></li><!-- n2 -->
+			<li class="mobile_only"><a th:href="@{/lens}" title="Club de Lens">Club de Lens</a></li><!-- n2 -->
+			<li class="mobile_only"><a th:href="@{/roubaix}" title="Club de Roubaix">Club de Roubaix</a></li><!-- n2 -->
+			<li class="mobile_only"><a th:href="@{/brest}" title="Stage de Brest">Stage de Brest</a></li><!-- n2 -->
+		
+
 			<li><a th:href="@{/stages}" title="Stages et conférences en relation avec la pensée de Ueshiba Morihei">Stages et conférences</a></li><!-- n1 -->
 			
 			<li><a th:href="@{/bibliographie}" title="Publications autour de Ueshiba">Publications</a></li><!-- n1 -->
-			<li><a th:href="@{http://livres-aikido.blogspot.com/}" target="_blank" title="Blog de l'école">Blog</a></li><!-- n2 -->			
 			<li><a th:href="@{/partenaires}" title="Nos partenaires">Partenaires</a></li>
+			<li><a th:href="@{http://livres-aikido.blogspot.com/}" target="_blank" title="Blog de l'école">Blog</a></li><!-- n2 -->			
 		</ul>
 
 	</nav>

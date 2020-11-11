@@ -18,12 +18,19 @@ layout:decorate="layout">
 
 			<p class="covid">En raison de la pandémie de covid-19, les cours d'aikidô de nos clubs sont annulés jusqu'à nouvel ordre.</p>
 
-			<div class="center">
-				<img class="img_group" src="images/courses/salle_roubaix.jpg" title="Roubaix" alt="Photo aikido roubaix">
-			</div>		
+			<figure>
+				<img class="inside_img"
+					srcset="images/courses/inside/480w/salle_roubaix-480w.jpg 480w,
+							images/courses/inside/800w/salle_roubaix-800w.jpg 800w,
+							images/courses/inside/1200w/salle_roubaix-1200w.jpg 1200w"
+					sizes="60vw"
+					src="images/courses/inside/1200w/salle_roubaix-1200w.jpg" 
+					title="Dojo de Roubaix" 
+					alt="Photo Dojo de Roubaix">
+			</figure>
 
 			<p class="clear_float">
-				<a href="docs/courses/dossier_inscription_2018-2019.pdf" target="_blank">Télécharger le dossier d'inscription 2020-2021</a> (à compléter et à remettre directement au professeur)
+				<a href="docs/courses/dossier_inscription_2018-2019.pdf" target="_blank">Télécharger le dossier d'inscription 2018-2019</a> (à compléter et à remettre directement au professeur)
 			</p>
 
 			<h2>Horaires des cours d'aikidô</h2>
@@ -116,7 +123,17 @@ layout:decorate="layout">
 						Stations V'Lille Alfred Mongy et Charles de Gaulle à proximité
 					</p>
 
-					<p class="dojo"><img src="images/courses/dojo_roubaix.jpg" title="Dojo de Roubaix" alt="Photo Dojo de Roubaix"></p>
+					<figure>
+						<img class="outside_img"
+						srcset="images/courses/outside/480w/dojo_roubaix-480w.jpg 480w,
+								images/courses/outside/900w/dojo_roubaix-900w.jpg 900w"
+						sizes="(max-width: 600px) 60vw,
+								(max-width: 1200px) 25vw,
+								25vw"
+						src="images/courses/outside/900w/dojo_roubaix-900w.jpg" 
+						title="Dojo de Roubaix" 
+						alt="Photo Dojo de Roubaix">
+					</figure>
 				</div>
 				
 				<iframe class="map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2527.7909529860003!2d3.172191096949864!3d50.68670522889211!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x47c328f26d4113bb%3A0x3229cc454296db35!2sEcole%20d&#39;Aikido%20et%20de%20Yoga%20de%20Roubaix!5e0!3m2!1sfr!2sfr!4v1580234272421!5m2!1sfr!2sfr" frameborder="0" style="border:0;" allowfullscreen=""></iframe>

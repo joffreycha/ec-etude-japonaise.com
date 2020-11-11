@@ -18,9 +18,9 @@ layout:decorate="layout">
 
 			<p class="covid">En raison de la pandémie de covid-19, les cours d'aikidô de nos clubs sont annulés jusqu'à nouvel ordre.</p>
 
-			<h2>Les cours proposés dans nos clubs en un coup d'oeil</h2>
+			<h2 id="planning_title" class="not_mobile">Les cours proposés dans nos clubs en un coup d'oeil</h2>
 
-			<table id="planning">
+			<table id="planning" class="not_mobile">
 				<caption>*Les cours de Brest se présentent sous la forme d'un stage annuel (voir la page de Brest pour plus d'infos)</caption>
 				<thead>
 				  <tr>
@@ -91,21 +91,62 @@ layout:decorate="layout">
 
 				<div id="courses_container">
 					<div class="courses_thumb" onclick="location.href='lille'">
-						<div class="courses_img"><img src="images/courses/lille.jpg" title="Voir le Club de Lille" alt="Club de Lille"></div>
+						<div class="courses_img">
+							<img srcset="images/courses/club/480w/lille-480w.jpg 480w,
+										 images/courses/club/900w/lille-900w.jpg 900w"
+								sizes="(max-width: 600px) 80vw,
+									   (max-width: 1200px) 30vw,
+									   30vw"
+								src="images/courses/club/900w/lille-900w.jpg" 
+								title="Voir le Club de Lille" 
+								alt="Club de Lille">
+						</div>
+
 						<p><a href="lille">Club de Lille</a></p>
 					</div>
 
 					<div class="courses_thumb" onclick="location.href='lens'">
-						<div class="courses_img"><img src="images/courses/lens.jpg" title="Voir le Club de Lens" alt="Club de Lens"></div>
+						<div class="courses_img">
+							<img srcset="images/courses/club/480w/lens-480w.jpg 480w,
+										 images/courses/club/900w/lens-900w.jpg 900w"
+								sizes="(max-width: 600px) 80vw,
+									   (max-width: 1200px) 30vw,
+									   30vw"
+								src="images/courses/club/900w/lille-900w.jpg" 
+								title="Voir le Club de Lens" 
+								alt="Club de Lens">
+						</div>
+
 						<p><a href="lens">Club de Lens</a></p>
 					</div>
 
 					<div class="courses_thumb" onclick="location.href='roubaix'">
-						<div class="courses_img"><img src="images/courses/roubaix.jpg" title="Voir le Club de Roubaix" alt="Club de Roubaix"></div>
+						<div class="courses_img">
+							<img srcset="images/courses/club/480w/roubaix-480w.jpg 480w,
+										 images/courses/club/900w/roubaix-900w.jpg 900w"
+								sizes="(max-width: 600px) 80vw,
+									   (max-width: 1200px) 30vw,
+									   30vw"
+								src="images/courses/club/900w/roubaix-900w.jpg" 
+								title="Voir le Club de Roubaix" 
+								alt="Club de Roubaix">
+						</div>
+
 						<p><a href="roubaix">Club de Roubaix</a></p>
 					</div>
+
 					<div class="courses_thumb" onclick="location.href='brest'">
-						<div class="courses_img"><img src="images/courses/brest.jpg" title="Voir le Dojo de Brest" alt="Stage de Brest"></div>
+						<div class="courses_img">
+							<img srcset="images/courses/club/480w/brest-480w.jpg 480w,
+										 images/courses/club/900w/brest-900w.jpg 900w"
+								sizes="(max-width: 600px) 80vw,
+									   (max-width: 1200px) 30vw,
+									   30vw"
+								src="images/courses/club/900w/brest-900w.jpg" 
+								title="Voir le Club de Brest" 
+								alt="Club de Brest">
+						</div>
+
 						<p><a href="brest">Stage de Brest</a></p>
 					</div>
 				</div>

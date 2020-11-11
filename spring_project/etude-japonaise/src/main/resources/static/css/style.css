@@ -8,6 +8,8 @@ html {
 	scroll-behavior: smooth;
 }
 
+.mobile_only { display: none; }
+
 body {
 	background-color: #f0f3ff; /*light grey*/
 	margin: auto;
@@ -17,19 +19,20 @@ body {
 	color: #2B2B2C; /*dark grey*/	
 }
 
+body figure {
+	margin: auto;
+	text-align: center;
+}
+
 body img {
 	border-style: none;
 	box-shadow: 10px 10px 5px -2px rgba(0, 0, 0, 0.4);
 	border-radius: 3px;
 }
 
-.alert_msg {
-	color: red;
-}
+.alert_msg { color: red; }
 
-.fade_msg {
-	color: grey;
-}
+.fade_msg { color: grey; }
 
 .covid {
 	color: crimson;
@@ -39,21 +42,23 @@ body img {
 	padding: 1em 0;
 }
 
+
+
+
+
 /*************************************************/
 /******************** HEADER *********************/
 /*************************************************/
 
-#header {
-    background-color: #212a47;
-}
+#header { background-color: #212a47; }
 
 header h1 {
 	margin: 0;
 	padding: 1vw;
 	font-size: 2em;
 	text-align: left;
-	/*background-image: url('../images/banner.jpg');*/
-	background-repeat: no-repeat;
+	/*background-image: url('../images/banner.jpg');
+	background-repeat: no-repeat;*/
 }
 
 header a {
@@ -71,6 +76,8 @@ header a {
 	height: calc(100vh - 155px);
 	min-width: 450px;
 	min-height: 450px;
+	max-width: 100%;
+	max-height: 100%;
 	background-size: cover;
 }
 
@@ -89,9 +96,11 @@ header a {
 	box-shadow: none;
 }
 
-.page_down img:hover {
-	background: #6B89E6;
-}
+.page_down img:hover { background: #6B89E6; }
+
+
+
+
 
 
 /*************************************************/
@@ -101,7 +110,7 @@ header a {
 #menu {
 	font: normal .9em/0.7em Arial, Helvetica, sans-serif;
 	text-align: center;
-	background: #5255A6;
+	background: #212a47;/* #5255A6 surbrillance ?*/
 }
 
 #header_nav {
@@ -136,7 +145,6 @@ header a {
 	background: #6B89E6;
 	color: #212a47;
 	box-shadow: 0 1px 1px rgba(0,0,0, .2);
-	text-shadow: 0 1px 0 rgb(224, 227, 236)
 }
 
 /* sub levels link hover */
@@ -154,13 +162,11 @@ header a {
 }
 	
 /* dropdown */
-#header_nav li:hover > ul {
-	display: block;
-}
+#header_nav li:hover > ul { display: block; }
 
 
 /* level 2 list */
-#header_nav li ul {
+#header_nav li ul  {
 	display: none;
 	margin: 0;
 	padding: 0;
@@ -196,12 +202,20 @@ header a {
 }
 
 
+
+
+
+
+
+
 /*****************************************************/
 /*************** PAGE CONTENT SECTION ****************/
 /*****************************************************/
 
 #bloc_page {
-	margin: 4vh 0 10vh 0;
+	margin: auto;
+	max-width: 1920px;
+	/*min-width: 1200px;*/
 }
 
 /*titres des pages*/
@@ -209,12 +223,17 @@ header a {
 	font-family: Arial, "Monotype Corsiva", "Cataneo BT", Andalus, serif;
 	font-size: 1.9em;
 	font-weight: normal;
-	color: white; /*bleu*/
+	color: #FFF;
 	background-color: #212a47;
 	text-align: center;
 	margin: 6vh 0 4vh 0;
 	padding: 10px 0 10px 0;
 }
+
+
+
+
+
 
 
 /*****************************************************/
@@ -227,23 +246,21 @@ header a {
 	text-align: justify;
 }
 
-.bloc_content p {
-	line-height: 1.6em;
-	margin: 0;
-}
+.bloc_content p { line-height: 1.6em; }
 
 .bloc_content a {
 	color: #5255A6; /*blue*/
 	text-decoration: none;
 }
 
-.bloc_content a:visited {
-	color: #FF6600;/*dark orange*/
-}
+.bloc_content a:hover {	text-decoration: underline; }
 
-.img_group {
+.bloc_content a:visited { color: #FF6600;/*dark orange*/ }
+
+.inside_img {
 	max-width: 1200px;
-	width: 60%;
+	min-width: 450px;
+	margin: 6vh 0;
 }
 
 .pagination {
@@ -263,52 +280,98 @@ header a {
 	text-shadow: 0 1px 1px rgba(0,0,0, .3);
 }
 
+.pagination a:visited { color: #5255A6; }
+
 .pagination li:hover > a {
 	background: rgba(107, 137, 230, .7);
 	border-radius: 3px;
+	text-decoration: none;
 }
 
-.active {
-	background: #45599c;
-}
+.active { background: #45599c; }
 
-.active a {
-	color: #FFFFFF;
-}
+.active a { color: #FFFFFF; }
+
+
+
+
+
+
 
 
 /******************************************************/
 /******************** NEWS PAGE **********************/
 /******************************************************/
 
-#news h3 {
+/*titre*/
+.news_post h2 {
 	font-size: 1.2em;
-	font-style: italic;
+	color: #5255A6; /*bleu*/
+
+	font-weight: bold;
+	text-align: center;
+}
+
+/*cadre d'une news*/
+.news_post {
+	margin-top: 2.3em;
+	padding: 1em 2em;
+	margin-bottom: 1em;
+	padding-bottom: 4em;
+	border: #212a47 1px solid;
+	background-color: #f8f9fe;
+}
+
+.news_post p {
+	margin-bottom: 1em;
+	margin-right: 2em;
+	margin-left: 2em;
 }
 
 .news_container {
 	display: flex;
 	justify-content: space-between;
-	flex-direction: row-reverse;
+	flex-direction: row;
+	margin-top: 2em;
 }
+
+.news_container figure { margin: 0 2vw 0 1vw; }
 
 .news_img {
-	margin-left: 4vw;
+	max-width: 22vw;
+	max-height: 35vh
 }
 
-.news_post {
-	padding: 4vh 0 4vh 0;
-	border-bottom: 1px solid #2B2B2C; /*gris foncé*/
-}
+
+
+
+
+
+
 
 
 /******************************************************/
 /******************** AIKIDO PAGE *********************/
 /******************************************************/
 
-figcaption {
-	margin-top: .7em;
+.aikido_container {
+	display: flex;
+	flex-direction: column;
+	justify-content: space-between;
+	align-content: center;
 }
+
+.aikido_container figcaption { margin-top: .7em; text-align: center; }
+
+.aikido_container img {
+	max-width: 100%;
+	min-width: 100px;
+}
+
+
+
+
+
 
 
 /******************************************************/
@@ -333,8 +396,12 @@ figcaption {
 .portrait_img {
 	margin-right: 4vw;
 	width: 20vw;
-	max-width: 250px;
+	max-width: 15vw;
 }
+
+
+
+
 
 
 /******************************************************/
@@ -350,19 +417,26 @@ figcaption {
 	margin-bottom: 6vh;
 }
 
+#bloc_page article.publication_post h2 cite {
+	font-style: normal;
+}
+
 .publication_container {
     display: flex;
     justify-content: space-between;
     margin-top: 2em;
 }
 
-.publication_img {
+.publication_container figure {
 	margin-right: 4vw;
+}
+
+.publication_img {
 	width: 15vw;
 }
 
 .publication_post {
-	padding: 8vh 0 4vh 0;
+	padding: 6vh 0 6vh 0;
 	border-bottom: 1px solid #2B2B2C; /*gris foncé*/
 }
 
@@ -388,10 +462,15 @@ figcaption {
 }
 
 
+
+
+
+
 /*****************************************************/
 /******************* COURSES PAGE ********************/
 /*****************************************************/
 
+/****titre des sections****/
 #courses h2 {
 	font-size: 1.2em;
 	color: #212a47;
@@ -401,6 +480,11 @@ figcaption {
 	border: #212a47 1px solid;
 	font-weight: bold;
 }
+
+
+
+
+/****planning grid****/
 
 #planning {
 	border: solid black 1px;
@@ -422,28 +506,25 @@ figcaption {
 	vertical-align: middle;
 }
 
-#planning tbody {
-	vertical-align: middle;
-}
+#planning tbody { vertical-align: middle; }
 
-#planning tbody tr {
-	background-color: rgb(248, 236, 186);
-}
+#planning tbody tr { background-color: rgb(248, 236, 186); }
 
-#planning tbody tr:nth-child(even) {
-	background-color: rgb(207, 198, 158);
-}
+#planning tbody tr:nth-child(even) { background-color: rgb(207, 198, 158); }
 
-#planning caption {
-	text-align: left;
-}
+#planning caption { text-align: left; }
 
 #courses_container {
 	display: flex;
 	justify-content: space-evenly;
 	flex-wrap: wrap;
-	margin-top: 10vh;
+	margin-top: 8vh;
 }
+
+
+
+
+/****courses img thumb****/
 
 .courses_thumb {
 	margin: 0 1vw 3vh 1vw;
@@ -456,14 +537,12 @@ figcaption {
 	height: 40vh;
 }
 
-.courses_thumb:hover {
-	opacity: .8;
-}
+.courses_thumb:hover { opacity: .8; }
 
 .courses_thumb p {
 	position: absolute;
 	font-size: 3.2em;
-	top: 40%;
+	top: 45%;
 	width: 100%;
 	z-index: 1;
 	margin: auto;
@@ -473,16 +552,18 @@ figcaption {
 	line-height: 100%;
 }
 
-.courses_thumb a {
-	color: white;
-}
+.courses_thumb a { color: white; }
+
+.courses_thumb a:hover { text-decoration: none; }
+
 
 .map_container {
 	display: flex;
 	padding: 2vh 0;
 	justify-content: space-around;
 	background-color: rgb(241, 241, 241);
-	border: 2px solid #212a47;
+	border: 1px solid #212a47;
+	border-radius: 20px;
 }
 
 .map {
@@ -490,16 +571,24 @@ figcaption {
 	height: 70vh;
 }
 
-.dojo img {
+.outside_img {
 	width: 25vw;
 	margin-top: 2em;
 }
+
+
+
+
+
+
+
 
 
 /*****************************************************/
 /******************* CLUBS PAGES *********************/
 /*****************************************************/
 
+/*titres des sections*/
 .club h2 {
 	font-size: 1.2em;
 	text-align: left;
@@ -507,26 +596,35 @@ figcaption {
 }
 
 
+
+
+
+
+
 /*****************************************************/
 /******************* STAGES PAGES ********************/
 /*****************************************************/
 
+/*cadre d'un stage*/
 .stage_post {
-	margin-bottom: 4em;
-	padding-bottom: 4em;
-	
 	margin-top: 2.3em;
 	padding: 1em 2em;
+	margin-bottom: 1em;
+	padding-bottom: 4em;
 	border: #212a47 1px solid;
+	background-color: #f8f9fe;
 }
 
+/*titre et sous-titre*/
 .stage_post h2, h3 {
 	font-size: 1.2em;
-	color: #212a47;
-	text-align: center;
+	color: #5255A6; /*bleu*/
+
 	font-weight: bold;
+	text-align: center;
 }
 
+/*infos pratiques*/
 .stage_post h4 {
 	font-size: 1.2em;
 	color: #212a47;
@@ -537,23 +635,16 @@ figcaption {
 	font-weight: bold;
 }
 
-.stage_post {
-	margin-bottom: 1em;
-}
-
 .stage_post p {
 	margin-bottom: 1em;
 	margin-right: 2em;
 	margin-left: 2em;
 }
 
+/*date*/
 .stage_header {
 	display: flex;
 	justify-content: space-between;
-}
-
-.stage_container img {
-	margin-left: 2em;
 }
 
 .stage_container {
@@ -569,49 +660,50 @@ figcaption {
 	float: left;
 }
 
+.stage_container figure { margin: 0 2vw 0 1vw; }
+
 .stage_img {
-	margin-right: 4vw;
 	max-width: 22vw;
 	max-height: 35vh
 }
 
-.btn_pdf {
-	text-align: right;
+/*infos pratiques*/
+.stage_infos {
+	display: flex;
+	flex-direction: row;
+	justify-content: space-between;
+	margin: 0 .5vw;
 }
 
-.btn_pdf a {
-	border: solid 1px #E71F1F;
-	color: #E71F1F;
-	background-color: #FFF;
-	border-radius: 15px;
-	padding: .5em 1em;
-	font-weight: bold;
-	text-align: center;
-	box-shadow: 0 3px 5px rgba(0, 0, 0, .8);
-}
+/*une catégorie d'infos pratiques*/
+.stage_infos div { padding: 0 1.8em; }
 
-.stage_infos_table {
-	margin: auto;
-	width: 100%;
-	border-spacing: 1.8em 1em;
-	line-height: 1.6em;
-	text-align: left;
-}
-
-.stage_infos_table thead {
-	font-size: 1.2em;
+/*titres des infos pratiques*/
+.stage_infos h5 {
+	font-size: 1em;
 	color: #212a47;
 	font-weight: bold;
 }
 
-.stage_infos_table tr {
-	margin-bottom: 100px;
+.stage_infos p {
+	text-align: left;
+	margin: auto;
 }
 
-.stage_infos_table td {
-	vertical-align: top;
-	width: 25%;
+
+
+/*PDF button*/
+.btn_pdf img {
+	width: 3em;
+	height: auto;
+	border-radius: 50%;
+	box-shadow: 5px 5px 5px -2px rgba(0, 0, 0, 0.4);
+	;
 }
+
+
+
+
 
 
 /******************************************************/
@@ -635,6 +727,10 @@ figcaption {
 }
 
 
+
+
+
+
 /******************************************************/
 /****************** LOGIN PAGE ********************/
 /******************************************************/
@@ -642,7 +738,6 @@ figcaption {
 .login_page {
 	margin: auto;
 	text-align: center;
-
 }
 
 .login_container {
@@ -650,9 +745,7 @@ figcaption {
 	flex-direction: column;
 }
 
-.login_container div {
-	margin-bottom: 10px;
-}
+.login_container div { margin-bottom: 10px; }
 
 .login_field {
 	text-align: left;
@@ -660,6 +753,9 @@ figcaption {
 	font-size: 1.1em;
 	color: #5255A6;
 }
+
+
+
 
 
 /*****************************************************/
@@ -687,6 +783,7 @@ figcaption {
 {
 	font-variant: small-caps;
 }
+
 
 
 /******** FLOATING ********/
@@ -719,6 +816,9 @@ figcaption {
 }
 
 
+
+
+
 /*****************************************************/
 /********************* FOOTER ************************/
 /*****************************************************/
@@ -729,14 +829,15 @@ footer {
 	color: #FFFFFF;
 	background-color: #212a47;
 	padding-bottom: 1vh;
+	margin-top: 3em;
 }
 
 .page_up {
 	position: fixed;
 	right: 2.5%;
 	bottom: 2.5%;
-	width: 60px;
-	height: 60px;
+	width: 5em;
+	height: 5em;
 	border: none;
 	border-radius: 3px;
 	padding: 0;
@@ -746,27 +847,24 @@ footer {
 
 .page_up img {
 	background-color: rgba(155, 151, 151, 0.5);
-	width: 60px;
-	height: 60px;
+	width: 5em;
+	height: 5em;
 	box-shadow: none;
 	opacity: 0.7;
 }
 
-.page_up img:hover {
-	background-color: rgba(155, 151, 151, 1);
-}
+.page_up img:hover { background-color: rgba(155, 151, 151, 1); }
 
 #footer_nav {
 	display: flex;
 	justify-content: center;
 }
 
-#social {
-	margin-top: 6.5vh;
-}
+#social { margin-top: 6.5vh; }
 
-#social img {
-	width: 35px;
+#social img { 
+	width: 2.5em; 
+	margin-bottom: .4em;
 }
 
 #footer_nav li {
@@ -779,13 +877,9 @@ footer {
 	color: #E7E5E5;
 }
 
-#footer_nav a:hover {
-	text-decoration: underline;
-}
+#footer_nav a:hover { text-decoration: underline; }
 
-#social .fb {
-	border-radius: 50%;
-}
+#social .fb { border-radius: 50%; }
 
 #madeby {
 	text-align: center;
@@ -797,9 +891,27 @@ footer {
 	color: #E7E5E5;
 }
 
-#madeby a:hover {
-	text-decoration: underline;
-}
+#madeby a:hover { text-decoration: underline; }
+
+
+
+
+
+
+
+
+
+
+/*************************************************************************************************************/
+
+
+
+
+
+
+
+
+
 
 
 
@@ -810,38 +922,100 @@ footer {
 *************************************
 *************************************/
 
-@media screen and (480px <= width <= 1024px)
+@media screen and (min-device-width: 720px) and (max-device-width: 900px), (orientation: portrait)
 {
-	body {	
-		font-size: 1.6em;
-	}
+	.not_mobile { display: none; }
 
-	#cover, .page_down {
-		display: none;
-	}
+	.mobile_only { display: block; }
 
 	header h1 {
-		font-size: 1.4em;
+		font-size: 1.8em;
+		padding: 2vh 0 1vh 4vw;
 	}
+
+
+
+	#menu { font-size: 1.2em; }
+	
+	#header_nav { line-height: 1.2em; }
+
+	#header_nav ul.mobile_only { 
+		padding: 0;
+	}
+
+	#header_nav ul a { font-weight: normal; }
 
 	#header_nav li {
 		padding: 0;
+		margin: auto;
 		float: none;
-		font-size: 1em;
 	}
 
-	.news_container, .publication_container, .portrait_container, .partner_container, .stage_container, .login_container {
+	#courses_container {
+		margin-top: 4vh;
+	}
+
+	.courses_thumb img {
+		width: 70vw;
+		height: 30vh;
+		border-radius: 18px;
+	}
+
+
+	.portrait_container, .stage_container, .login_container {
 		flex-direction: column;
 	}
 
-	.news_container div, .publication_container div, .portrait_container article, .partner_container div, .stage_container div, .login_container div {
+	.publication_container, .partner_container {
+		display: block;
+	}
+
+	.news_post, .publication_post, .partner_post, .stage_post {
+		border: 1px solid #2B2B2C; /*gris foncé*/
+		border-radius: 20px;
+		padding: 1em;
+		margin: 1em 0;
+		background-color: #f8f9fe;
+	}
+
+	.news_container figure, .publication_container figure, .portrait_container figure, .partner_container figure, .stage_container figure {
 		margin: auto;
 	}
 		
-	.news_img, .publication_img, .portrait_img, .partner_img {
+	.publication_img, .portrait_img, .partner_img, .stage_img {
 		margin: auto;
 		width: 30vw;
-		max-width: none;
+		max-width: 60vw;
+		max-height: 100%;
+	}
+
+	.publication_img, .partner_img {
+		float: left;
+		margin-right: 2em;
+	}
+
+	.map_container {
+		flex-direction: column-reverse;
+		padding: 1em 2em;
+	}
+
+	.map {
+		width: auto;
+		height: 35vh;
+	}
+
+	.outside_img {
+		width: 60vw;
+		height: auto;
+		margin: 1vh auto;
+	}
+	
+	.stage_infos {
+		flex-direction: column;
+	}
+
+	#partners h2 {
+		text-align: center;
 	}
 
 	#footer_nav {
@@ -858,11 +1032,41 @@ footer {
 		height: 70px;
 	}
 
+	#social {
+		display: flex;
+		flex-direction: row;
+		margin: 40px auto 0;
+	}
+
 	#social img {
-		width: 60px;
+		width: 3em;
+		height: 3em;
+		margin: 0 .9em;
 	}
 
 }
+
+
+
+
+
+
+
+
+
+
+
+
+/*************************************************************************************************************/
+
+
+
+
+
+
+
+
+
 
 
 
@@ -873,59 +1077,168 @@ footer {
 *************************************
 *************************************/
 
-@media screen and (max-device-width: 480px), (orientation: portrait)
+@media screen and (max-device-width: 719px)
 {
-	body {	
-		font-size: 2.2em;
+	.not_mobile { display: none; }
+
+	.mobile_only { display: block; }
+
+	header h1 {	
+		font-size: 1.6em;
+		padding: 2vh 0 1vh 4vw;
 	}
 
-	#cover, .page_down {
-		display: none;
+
+	#menu { font-size: 1.2em; }
+	
+	#header_nav { line-height: 1.2em; }
+
+	#header_nav ul.mobile_only { 
+		padding: 0;
 	}
 
-	#header_nav {
-		line-height: normal;
-	}
+	#header_nav ul a { font-weight: normal; }
 
 	#header_nav li {
 		padding: 0;
+		margin: auto;
 		float: none;
 	}
 
+
+
+
+	.bloc_content {	max-width: 90vw; }
+	
+	.bloc_content p {
+		text-align: left;
+		line-height: 2em;
+		margin-top: 2em;
+	}
+
+
+
+	p.covid { 
+		padding: 1em; 
+		text-align: center;
+	}
+
+
+
 	#courses_container {
+		margin-top: 4vh;
 		flex-direction: column;
 		align-content: center;
 	}
 
-	.news_container, .publication_container, .portrait_container, .partner_container {
+	.courses_thumb img {
+		width: 80vw;
+		height: 28vh;
+		border-radius: 18px;
+	}
+
+	.courses_thumb p {
+		text-align: center;
+		font-size: 2.4em;
+		top: 3vh;
+	}
+
+
+	.inside_img {
+		min-width: 300px;
+	}
+
+	.map_container {
+		flex-direction: column-reverse;
+		padding: 1em 2em;
+	}
+
+	.map {
+		width: auto;
+		height: 35vh;
+	}
+
+	.address {
+		margin-top: 1em; 
+	}
+
+	.outside_img {
+		width: 60vw;
+		height: auto;
+		margin: auto;
+	}
+
+
+	.news_container, .publication_container, .portrait_container, .partner_container, .stage_container {
 		flex-direction: column;
 	}
 
-	.news_container div, .publication_container div, .portrait_container div, .partner_container div {
+	.news_post, .publication_post, .partner_post, .stage_post {
+		border: 1px solid #2B2B2C; /*gris foncé*/
+		border-radius: 20px;
+		padding: 1em;
+		margin: 1em 0;
+		background-color: #f8f9fe;
+	}
+
+	.news_container figure, .publication_container figure, .portrait_container figure, .partner_container figure, .stage_container figure {
 		margin: auto;
 	}
-		
-	.news_img, .publication_img, .portrait_img, .partner_img {
+
+	.news_img, .publication_img, .portrait_img, .partner_img, .stage_img {
 		margin: auto;
 		width: 60vw;
+		max-width: 60vw;
+		max-height: 100%;
 	}
+
+
+	.stage_post p { margin: 0; }
+
+	p.stage_content {
+		margin-top: 2em;
+	}
+
+	.stage_infos {
+		flex-direction: column;
+	}
+
+	
+	#partners h2 {
+		text-align: center;
+		margin-top: 1em;
+	}
+
 
 	#footer_nav {
 		flex-direction: column;
 	}
 	
+
 	.page_up {
-		width: 80px;
-		height: 80px;
+		width: 2.5em;
+		height: 2.5em;
 	}
 
 	.page_up img {
-		width: 80px;
-		height: 80px;
+		width: 2.5em;
+		height: 2.5em;
+	}
+
+
+
+	#social {
+		display: flex;
+		flex-direction: row;
+		margin: 40px auto 0;
 	}
 
 	#social img {
-		width: 80px;
+		width: 2.5em;
+		height: 2.5em;
+		margin: 0 .9em;
 	}
+	
 
+	#madeby { margin-top: 2vh; }
 }

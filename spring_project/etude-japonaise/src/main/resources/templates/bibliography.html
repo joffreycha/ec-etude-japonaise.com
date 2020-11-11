@@ -48,9 +48,9 @@ layout:decorate="layout">
 				<p class="publication_infos" data-th-text="${p?.publisher} + ', ' + ${p?.year} + ' (ISBN-13 : ' + ${p?.isbn} + ')'"></p>
 	
 				<div class="publication_container">	
-					<div>
+					<figure>
 						<img class="publication_img" data-th-src="@{/images/bibliography/{picture}/(picture=${ p.picture != null ? p.picture : 'no_img.png' })}" data-th-title="${p?.pictureName}" data-th-alt="${p?.pictureName}">
-					</div>
+					</figure>
 					
 					<div>
 						<p data-th-utext=${p?.summary} class="publication_content"></p>

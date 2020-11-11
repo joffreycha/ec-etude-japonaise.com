@@ -18,13 +18,15 @@ layout:decorate="layout">
 				
 			<p class="covid">En raison de la pandémie de covid-19, l'activité de nos clubs est suspendue.</p>
 			
-			<article data-th-each="n:${listNews}" class="news_post">		
-				<h3><span data-th-text="@{News du {date} ( date=${#temporals.format(n.date, 'dd-MMMM-YYY' )} )}" class="italic"></span></h3>
+			<article data-th-each="n:${listNews}" class="news_post">
+				<h2 data-th-utext="${n?.title}"></h2>
 				
-				<div class="news_container">
-					<div><img class="news_img" th:src="@{images/news/{picture}/(picture=${n.picture})}" data-th-title="${n.pictureName}" data-th-alt="${n.pictureName}"></div>
+				<p data-th-text="@{News du {date} ( date=${#temporals.format(n.date, 'dd-MMMM-YYY' )} )}" class="italic"></p>
 
-					<p data-th-utext="${n.content}"></p>					
+				<div class="news_container">
+					<p data-th-utext="${n.content}"></p>	
+					
+					<figure data-th-if="${n.picture != null && n.picture != ''}"><img class="news_img" th:src="@{images/news/{picture}/(picture=${n.picture})}" data-th-title="${n.pictureName}" data-th-alt="${n.pictureName}"></figure>
 				</div>
 			</article>
 			
