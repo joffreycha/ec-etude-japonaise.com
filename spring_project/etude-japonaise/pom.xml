@@ -96,7 +96,7 @@
 		    <artifactId>tinymce</artifactId>
 		    <version>4.7.9</version>
 		</dependency>
-		
+				
 		<!-- for tomcat -->		
 		<dependency>
 		   <groupId>org.springframework.boot</groupId>
@@ -110,8 +110,7 @@
 		   <artifactId>tomcat-embed-jasper</artifactId>
 		   <scope>provided</scope>
 		</dependency>
-		
-	</dependencies>
+			</dependencies>
 
 	<build>
 		<plugins>
