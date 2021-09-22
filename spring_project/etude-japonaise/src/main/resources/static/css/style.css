@@ -71,6 +71,14 @@ header a {
 	justify-content: space-between;
 }
 
+#cover {
+	background: url('../images/cover/cover-1200w.jpg') no-repeat;
+	height: calc(100vh - 155px);
+	min-width: 450px;
+	min-height: 450px;
+	background-size: cover;
+}
+
 .page_down {
 	background-color: rgb(82, 85, 166);
 	background-color: rgba(82, 85, 166, 0.8);
