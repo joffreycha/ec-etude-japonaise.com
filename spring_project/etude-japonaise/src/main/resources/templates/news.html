@@ -19,7 +19,7 @@ layout:decorate="layout">
 			<article data-th-each="n:${listNews}" class="news_post">
 				<h2 data-th-utext="${n?.title}"></h2>
 				
-				<p data-th-text="@{News du {date} ( date=${#temporals.format(n.date, 'dd-MMMM-YYY' )} )}" class="italic"></p>
+				<p data-th-text="@{Actualité du {date} ( date=${#temporals.format(n.date, 'dd-MMMM-YYY' )} )}" class="italic"></p>
 
 				<div class="news_container">
 					<p data-th-utext="${n.content}"></p>	
